@@ -1,0 +1,3417 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<metadata>
+  <idinfo>
+    <citation>
+      <citeinfo>
+        <origin>Erin K. Poor</origin>
+        <origin>Kurt Carpenter</origin>
+        <pubdate>20240301</pubdate>
+        <title>Plankton taxonomy and water quality in the Tualatin River Basin to the west of Portland, Oregon, during the summers of 2018-21</title>
+        <edition>1</edition>
+        <geoform>spreadsheet</geoform>
+        <onlink>https://doi.org/10.5066/P9HJ8JH5</onlink>
+        <lworkcit>
+          <citeinfo>
+            <origin>Kurt Carpenter</origin>
+            <origin>Erin K Poor</origin>
+            <pubdate>20240930</pubdate>
+            <title>Water-Quality and Plankton Conditions at the Fernhill Wetlands Natural Wastewater Treatment System, 2018-2020</title>
+            <geoform>publication</geoform>
+          </citeinfo>
+        </lworkcit>
+      </citeinfo>
+    </citation>
+    <descript>
+      <abstract>Water-quality data and plankton samples were collected at multiple locations within the Fernhill Natural Treatment wetland and along the Tualatin River, located to the west of Portland, Oregon, during the summers of 2018, 2019 and 2020. Water quality parameters collected include water temperature, specific conductance, dissolved oxygen, pH, turbidity, chlorophyll, and blue green algae. Data were collected to better understand how water discharged from the upstream natural treatment wetland (Fernhill Wetlands) affect algal species and water quality in the Tualatin River.</abstract>
+      <purpose>This data release provides supporting information for the associated publication. Results can be used to help natural resource managers better understand the connection between their management practices and water quality conditions in the Fernhill Natural Treatment wetland and downstream in the Tualatin River.</purpose>
+    </descript>
+    <timeperd>
+      <timeinfo>
+        <rngdates>
+          <begdate>20180706</begdate>
+          <enddate>20210717</enddate>
+        </rngdates>
+      </timeinfo>
+      <current>ground condition</current>
+    </timeperd>
+    <status>
+      <progress>Complete</progress>
+      <update>None planned</update>
+    </status>
+    <spdom>
+      <descgeog>Fernhill Natural Treatment Wetlands</descgeog>
+      <bounding>
+        <westbc>-123.1554</westbc>
+        <eastbc>-122.6558</eastbc>
+        <northbc>45.5391</northbc>
+        <southbc>45.3369</southbc>
+      </bounding>
+    </spdom>
+    <keywords>
+      <theme>
+        <themekt>ISO 19115 Topic Category</themekt>
+        <themekey>inlandWaters</themekey>
+        <themekey>biota</themekey>
+        <themekey>environment</themekey>
+      </theme>
+      <theme>
+        <themekt>USGS Thesaurus</themekt>
+        <themekey>water quality</themekey>
+        <themekey>aquatic biology</themekey>
+        <themekey>surface water quality</themekey>
+      </theme>
+      <theme>
+        <themekt>USGS Metadata Identifier</themekt>
+        <themekey>USGS:63c9a6bad34e06fef14f3a82</themekey>
+      </theme>
+      <place>
+        <placekt>Common geographic areas</placekt>
+        <placekey>Oregon</placekey>
+        <placekey>Washington County</placekey>
+      </place>
+    </keywords>
+    <taxonomy>
+      <keywtax>
+        <taxonkt>USGS Biocomplexity Thesaurus</taxonkt>
+        <taxonkey>Algae</taxonkey>
+      </keywtax>
+      <taxoncl>
+        <taxonrn>Kingdom</taxonrn>
+        <taxonrv>Chromista</taxonrv>
+      </taxoncl>
+    </taxonomy>
+    <accconst>None.  Please see 'Distribution Info' for details.</accconst>
+    <useconst>None.  Users are advised to read the dataset's metadata thoroughly to understand appropriate use and data limitations.</useconst>
+    <ptcontac>
+      <cntinfo>
+        <cntperp>
+          <cntper>Erin K. Poor</cntper>
+          <cntorg>U.S. Geological Survey</cntorg>
+        </cntperp>
+        <cntpos>Hydrologist</cntpos>
+        <cntaddr>
+          <addrtype>mailing and physical</addrtype>
+          <address>601 SW Second Ave, Suite 1950</address>
+          <city>Portland</city>
+          <state>OR</state>
+          <postal>97204</postal>
+          <country>USA</country>
+        </cntaddr>
+        <cntvoice>971-201-5978</cntvoice>
+        <cntemail>gs-w-or_sciencebase@usgs.gov</cntemail>
+      </cntinfo>
+    </ptcontac>
+  </idinfo>
+  <dataqual>
+    <attracc>
+      <attraccr>Standard USGS quality control procedures from USGS TM 1-D3 were used during field work to ensure that the water-quality measured by the sondes met criteria established by the USGS. Calibration checks were performed for water temperature, pH and dissolved oxygen. 
+(a) Water temperature: The temperature probe on the sonde cannot be calibrated but is checked against a NIST traceable thermometer. The sensors performance was checked in the lab within 24 hours prior to each synoptic event and the sensor was reading within 0.2 deg C of the NIST thermistor when it was checked.
+(b) pH: The accuracies of the pH measurements were assured by checking the sensor in 3 pH standards (pH 4, pH 7, pH 10). Calibration was performed when the sonde readings differed by more than +/- 0.2 pH units. When a calibration was required a two-point pH calibration was conducted using pH 7 and 10 standards, followed by a check with a pH 4 standard. The sensors performance was checked in the lab within 24 hours prior to each synoptic event.
+(c) Dissolved oxygen: The accuracies of the dissolved oxygen measurements were checked by comparing the results from the sondes to 100 percent water saturation conditions using a bucket of water that was infused with oxygen using a bubbler. When the sonde readings differed from the table value by +/- 0.15 mg/l, the sensor was calibrated to 100% saturation based on barometric pressure and water temperature. The sensors performance was checked in the lab within 24 hours prior to each synoptic event.
+(d) Specific conductance: The accuracies of the specific conductance measurements were checked by comparing the results from the sondes to three calibration standards that bracketed the expected in-situ values for this parameter: 74 us/cm, 147 us/cm, and 360 us/cm. If the sonde readings differed by more than +/- 3 percent from the value for a standard, then the sonde sensor was calibrated to the 360 us/cm standard and checked against the 147 and 74 us/cm standards. The sensors performance was checked in the lab within 24 hours prior to each synoptic event.
+(e) Turbidity: The accuracies of the turbidity measurements were checked by comparing the sonde results to 0 FNU (DIW), 10 FNU (formazin), and 100 FNU (formazin) standards. The sensor was calibrated when the sonde readings differed by more than +/- 5 percent. The turbidity calibration is a two-point calibration to 0 and 100 FNU. The probe is calibrated with deionized water for the 0 FNU standard and with Stablecal formazin standard of 100 FNU.  Stablecal formazin standard of 10 FNU were used to check the calibration. The sensors performance was checked in the lab within 24 hours prior to each synoptic event.
+(f) Chlorophyll: The accuracies of the chlorophyll a measurements were checked by comparing the sonde results to 0 (DI) and a rhodamine fluorescent tracer dye standard of around 66 ug/L (at 22 degrees Celsius). The sensors performance was checked in the lab within 24 hours prior to each synoptic event.
+(g) Phycocyanin: The accuracies of the blue-green algae measurements were checked by comparing the sonde results to 0 (DI) and a rhodamine fluorescent tracer dye standard of around 16 ug/L (at 22 degrees Celsius). The sensors performance was checked in the lab within 24 hours prior to each synoptic event.</attraccr>
+    </attracc>
+    <logic>Scatter plots of the data were used to identify measurements that likely didn't represent in-situ conditions. Knowledge of the sites were important in this case because water-quality conditions within the natural treatment wetland were fairly different from conditions in local streams. Extreme outliers were removed from the data set.</logic>
+    <complete>Data were collected on various days during the algae growing season to better understand the algae species that populate the Tualatin Basin and how the algal community influences water quality. The data is considered complete.</complete>
+    <posacc>
+      <horizpa>
+        <horizpar>The latitude and longitude for the data collection points within Fernhill Natural Treatment Wetland were determined using Google Earth Pro, which has an accuracy of +/- 20 meters. The data collection points along the Tualatin River were established in NWIS prior to this study. Existing sites used NAD27 datum, while newly established sites used NAD 83.</horizpar>
+      </horizpa>
+      <vertacc>
+        <vertaccr>n/a</vertaccr>
+      </vertacc>
+    </posacc>
+    <lineage>
+      <srcinfo>
+        <srccite>
+          <citeinfo>
+            <origin>Richard J. Wagner</origin>
+            <origin>Robert W. Boulger</origin>
+            <origin>Carolyn J. Oblinger</origin>
+            <origin>Brett A. Smith</origin>
+            <pubdate>2006</pubdate>
+            <title>Guidelines and standard procedures for continuous water-quality monitors: Station operation, record computation, and data reporting</title>
+            <geoform>publication</geoform>
+            <pubinfo>
+              <pubplace>n/a</pubplace>
+              <publish>US Geological Survey</publish>
+            </pubinfo>
+            <onlink>https://doi.org/10.3133/tm1D3</onlink>
+          </citeinfo>
+        </srccite>
+        <typesrc>Digital and/or Hardcopy</typesrc>
+        <srctime>
+          <timeinfo>
+            <rngdates>
+              <begdate>20190507</begdate>
+              <enddate>20210717</enddate>
+            </rngdates>
+          </timeinfo>
+          <srccurr>ground condition</srccurr>
+        </srctime>
+        <srccitea>USGS TM 1-D3</srccitea>
+        <srccontr>Used to inform calibration of water quality sonde.</srccontr>
+      </srcinfo>
+      <procstep>
+        <procdesc>Plankton samples at the Fernhill Natural Treatment Wetland (NTS) and in the Tualatin River were collected at each site with a 6” diameter, 80-µm plankton net, using 10 ft. linear distance tows to concentrate both phytoplankton, zooplankton, and various other plant and animal organisms. Concentrates were transferred into clear glass 40-mL vials and placed on ice.</procdesc>
+        <procdate>20190507</procdate>
+      </procstep>
+      <procstep>
+        <procdesc>Live plankton samples were analyzed with a Leica DM1000 compound light microscope, typically viewing 2-3 wet mounts per sample for 5-10 minutes each. Organisms were photographed using a Zeiss Axiocam 208 camera mounted to the microscope, and their presence, dominance or co-dominance was recorded using 0 for absent, 1 for present, and 2 for dominant/co-dominant taxa. Results for each sample were tabulated in Microsoft Excel and sums for each of the major algal divisions were derived.</procdesc>
+        <procdate>20190507</procdate>
+      </procstep>
+      <procstep>
+        <procdesc>QC samples analyzed by Phycotech were net tow samples preserved with 0.25% gluteraldehyde, and analyzed for 30 minutes to obtain dominance counts.</procdesc>
+        <procdate>20190507</procdate>
+      </procstep>
+      <procstep>
+        <procdesc>Concurrent water quality measurements were collected using a fully calibrated YSI EXO 2 sonde. Eight parameters were measured including (1) water temperature, (2) pH, (3) dissolved oxygen, (4) turbidity, (5) specific conductance, (6) phycocyanin, (7) Chlorophyll a (8) percent oxygen saturation.</procdesc>
+        <procdate>20190507</procdate>
+      </procstep>
+    </lineage>
+  </dataqual>
+  <eainfo>
+    <detailed>
+      <enttyp>
+        <enttypl>Water_Quality_Data.csv</enttypl>
+        <enttypd>Discrete water quality measurements collected from Fernhill Wetlands and the Tualatin River.</enttypd>
+        <enttypds>Producer Defined</enttypds>
+      </enttyp>
+      <attr>
+        <attrlabl>Site_Number</attrlabl>
+        <attrdef>Site identification number permanently assigned to a site by the U.S. Geological Survey (USGS) and recorded in National Water Information System (NWIS), a national computer database maintained by USGS.</attrdef>
+        <attrdefs>U.S. Geological Survey</attrdefs>
+        <attrdomv>
+          <codesetd>
+            <codesetn>USGS National Water Information System</codesetn>
+            <codesets>https://waterdata.usgs.gov/nwis</codesets>
+          </codesetd>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Date</attrlabl>
+        <attrdef>Date of data collection.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>20190507</rdommin>
+            <rdommax>20210717</rdommax>
+            <attrunit>YYYYMMDD</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Time</attrlabl>
+        <attrdef>Time of data collection in Pacific Daylight Time (PDT).</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>3:53</rdommin>
+            <rdommax>20:37</rdommax>
+            <attrunit>HH:MM</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Parameter</attrlabl>
+        <attrdef>Parameter measured.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>Phycocyanin</edomv>
+            <edomvd>Phycocyanin in microgram per liter.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Chlorophyll a</edomv>
+            <edomvd>Chlorophyll a in microsiemens per centimeter</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Turbidity</edomv>
+            <edomvd>Turbidity in Formazin Nephelometric Units</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>pH</edomv>
+            <edomvd>pH in standard units</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Dissolved Oxygen</edomv>
+            <edomvd>dissolved oxygen on micrograms per liter</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Water Temperature</edomv>
+            <edomvd>Water temperature, in degrees Celsius</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Oxygen Saturation</edomv>
+            <edomvd>Percent oxygen saturation</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Specific Conductance</edomv>
+            <edomvd>Specific conductance, lab, in microsiemens per centimeter at 25 degrees Celsius</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Unit</attrlabl>
+        <attrdef>Unit of measurement.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>μg/L</edomv>
+            <edomvd>microgram per liter</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>FNU</edomv>
+            <edomvd>Formazin Nephelometric Unit</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>standard units</edomv>
+            <edomvd>standard units for pH</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>mg/l</edomv>
+            <edomvd>milligrams per liter</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>°C</edomv>
+            <edomvd>degrees Celsius</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>percent</edomv>
+            <edomvd>percent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>uS/cm</edomv>
+            <edomvd>Microsiemens per centimeter</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Result</attrlabl>
+        <attrdef>Result of parameter measured.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>-0.02</rdommin>
+            <rdommax>581.0</rdommax>
+            <attrunit>Defined in column titled "Unit."</attrunit>
+            <attrmres>0.01</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+    </detailed>
+    <detailed>
+      <enttyp>
+        <enttypl>Phytoplankton_Enumeration_Data.csv</enttypl>
+        <enttypd>Samples collected by USGS staff in Fernhill Natural Treatment Wetland and the Tualatin River. Samples were processed by PhycoTech Inc.</enttypd>
+        <enttypds>Producer Defined</enttypds>
+      </enttyp>
+      <attr>
+        <attrlabl>Site_Number</attrlabl>
+        <attrdef>Site identification number permanently assigned to a site by the U.S. Geological Survey (USGS) and recorded in National Water Information System (NWIS), a national computer database maintained by USGS.</attrdef>
+        <attrdefs>U.S. Geological Survey</attrdefs>
+        <attrdomv>
+          <codesetd>
+            <codesetn>USGS National Water Information System</codesetn>
+            <codesets>https://waterdata.usgs.gov/nwis</codesets>
+          </codesetd>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Date</attrlabl>
+        <attrdef>Date of data collection.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>20190618</rdommin>
+            <rdommax>20200801</rdommax>
+            <attrunit>YYYYMMDD</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Taxon_Name</attrlabl>
+        <attrdef>The name of the taxonomic grouping.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>Phytoplankton taxonomic name.</edomv>
+            <edomvd>Phytoplankton were identified and the  taxonomy name are listed in this column.</edomvd>
+            <edomvds>ITIS</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Division</attrlabl>
+        <attrdef>PhycoTech Inc. refers to phylum as division. Phylum/division is the taxonomic category below kingdom.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>Phytoplankton division.</edomv>
+            <edomvd>Phytoplankton were identified and the  taxonomy name are listed in this column.</edomvd>
+            <edomvds>ITIS</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Class</attrlabl>
+        <attrdef>Class of phytoplankton. Class is the taxonomic category below division.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>No data</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Phytoplankton class.</edomv>
+            <edomvd>Phytoplankton were identified and the  taxonomy class are listed in this column.</edomvd>
+            <edomvds>ITIS</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Order</attrlabl>
+        <attrdef>Order of phytoplankton. Order is the taxonomic category below class.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>No Data</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Phytoplankton order.</edomv>
+            <edomvd>Phytoplankton were identified and the taxonomy order are listed in this column.</edomvd>
+            <edomvds>ITIS</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Family</attrlabl>
+        <attrdef>Family of phytoplankton. Family is the taxonomic category below order.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>No Data</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Phytoplankton family.</edomv>
+            <edomvd>Phytoplankton were identified and the taxonomy family are listed in this column.</edomvd>
+            <edomvds>ITIS</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Genus</attrlabl>
+        <attrdef>Genus of phytoplankton. Genus is the taxonomic category below family.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>No Data</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Phytoplankton genus.</edomv>
+            <edomvd>Phytoplankton were identified and the taxonomy genus are listed in this column.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Species</attrlabl>
+        <attrdef>Species of phytoplankton. Species is the taxonomic category below family.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>No Data</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Phytoplankton species.</edomv>
+            <edomvd>Phytoplankton were identified and the taxonomy species are listed in this column.</edomvd>
+            <edomvds>ITIS</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Subspecies</attrlabl>
+        <attrdef>Subspecies of phytoplankton.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>No Data</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Phytoplankton subspecies.</edomv>
+            <edomvd>Phytoplankton were identified and the taxonomy subspecies are listed in this column.</edomvd>
+            <edomvds>ITIS</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Variety</attrlabl>
+        <attrdef>Variety of phytoplankton. Variety is the taxonomic category below species.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>No Data</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>Phytoplankton variety.</edomv>
+            <edomvd>Phytoplankton were identified and the taxonomy variety are listed in this column.</edomvd>
+            <edomvds>ITIS</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Morph</attrlabl>
+        <attrdef>Morphology of phytoplankton.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>No Data</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <udom>A description of the size and/or shape of the phytoplankton.</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Taxonomic_Authority</attrlabl>
+        <attrdef>The taxonomist credited with naming the taxon.</attrdef>
+        <attrdefs>Phycotech</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>n/a</edomv>
+            <edomvd>No Data</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <udom>If the taxonomic authority could not be determined or was not specified, it is indicated with "n/a"</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Total_Biovolume</attrlabl>
+        <attrdef>Volume of cells in a cubic microns per millilitre.</attrdef>
+        <attrdefs>Not specified.</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>4</rdommin>
+            <rdommax>2,757,225</rdommax>
+            <attrunit>cubic um per ml</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Relative_Total_Biovolume</attrlabl>
+        <attrdef>Relative total biovolume in percent.</attrdef>
+        <attrdefs>Not specified.</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.002</rdommin>
+            <rdommax>95.38</rdommax>
+            <attrunit>percent</attrunit>
+            <attrmres>0.01</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Algal_Cell_Concentration</attrlabl>
+        <attrdef>The number of cells of each phytoplankton taxa per milliliter; data were calculated by PhycoTech, Inc.</attrdef>
+        <attrdefs>Not specified.</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0</rdommin>
+            <rdommax>17009</rdommax>
+            <attrunit>cells per milliliter</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Relative_Algal_Cell_Concentration</attrlabl>
+        <attrdef>Concentration of algal cells in relation to the sample.</attrdef>
+        <attrdefs>Not specified.</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.001</rdommin>
+            <rdommax>77.7</rdommax>
+            <attrunit>percent</attrunit>
+            <attrmres>0.1</attrmres>
+          </rdom>
+        </attrdomv>
+      </attr>
+    </detailed>
+    <detailed>
+      <enttyp>
+        <enttypl>Taxa_Descriptions.csv</enttypl>
+        <enttypd>Taxonomic descriptions of the various taxa included in this data release.</enttypd>
+        <enttypds>Producer Defined</enttypds>
+      </enttyp>
+      <attr>
+        <attrlabl>Taxon_Group</attrlabl>
+        <attrdef>The name of the organisms taxonomic grouping.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <udom>Four taxon groups were identified and listen in this column.</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Taxon_Type</attrlabl>
+        <attrdef>The name of the organisms taxon type.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <udom>Seven taxon types were identified and and listed in this column.</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Kingdom</attrlabl>
+        <attrdef>The name of the organisms kingdom.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <udom>Six kingdoms were identified and listed in this column.</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Division</attrlabl>
+        <attrdef>PhycoTech Inc. refers to phylum as division. This column shows the name of the organisms division.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Not identified to this level.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <udom>Seventeen divisions were identified and listed in this column.</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Class</attrlabl>
+        <attrdef>The name of the organisms class.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Not identified to this level.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <udom>Sixteen classes were identified and listed in this column.</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Order</attrlabl>
+        <attrdef>The name of the organisms order.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Not identified to this level.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <udom>Forty-four orders were identified and listed in this column.</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Family</attrlabl>
+        <attrdef>The name of the organisms family.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Not identified to this level.</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <udom>Fifty families were identified and listed in this column.</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Genus_Taxon_Name</attrlabl>
+        <attrdef>The name of the organisms genus/taxon.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <udom>Eighty-six taxon names were identified and listed in this column.</udom>
+        </attrdomv>
+      </attr>
+    </detailed>
+    <detailed>
+      <enttyp>
+        <enttypl>Community_Composition_Data.csv</enttypl>
+        <enttypd>Results from plankton tow net samples, showing presence, dominance and absence of cyanobacteria and invertebrates from select sampling sites.</enttypd>
+        <enttypds>Producer Defined</enttypds>
+      </enttyp>
+      <attr>
+        <attrlabl>Site_Number</attrlabl>
+        <attrdef>Site identification number permanently assigned to a site by the U.S. Geological Survey (USGS) and recorded in National Water Information System (NWIS), a national computer database maintained by USGS.</attrdef>
+        <attrdefs>U.S. Geological Survey</attrdefs>
+        <attrdomv>
+          <codesetd>
+            <codesetn>USGS National Water Information System</codesetn>
+            <codesets>https://waterdata.usgs.gov/nwis</codesets>
+          </codesetd>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Date</attrlabl>
+        <attrdef>Date of data collection.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>20180706</rdommin>
+            <rdommax>20200831</rdommax>
+            <attrunit>YYYYMMDD</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Anabaena</attrlabl>
+        <attrdef>This column shows the number of anabaena found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Sphaerospermopsis</attrlabl>
+        <attrdef>This column shows the number of sphaerospermopsis found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Aphanizomenon</attrlabl>
+        <attrdef>This column shows the number of aphanizomenon found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Dolichospermum</attrlabl>
+        <attrdef>This column shows the number of dolichospermum found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Merismopedia</attrlabl>
+        <attrdef>This column shows the number of merismopedia found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Phormidium_Microcoleus</attrlabl>
+        <attrdef>This column shows the number of phormidium/microcoleus found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Microcystis</attrlabl>
+        <attrdef>This column shows the number of microcystis found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Nostoc</attrlabl>
+        <attrdef>This column shows the number of nostoc found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Oscillatoria</attrlabl>
+        <attrdef>This column shows the number of oscillatoria found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Woronichinia</attrlabl>
+        <attrdef>This column shows the number ofworonichinia found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Planktothrix</attrlabl>
+        <attrdef>This column shows the number planktothrix found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Pseudanabaena</attrlabl>
+        <attrdef>This column shows the number pseudanabaena found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Dinobryon</attrlabl>
+        <attrdef>This column shows the number dinobryon found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Synura</attrlabl>
+        <attrdef>This column shows the number synura found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Achnanthidium</attrlabl>
+        <attrdef>This column shows the number achnanthidium found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Asterionella</attrlabl>
+        <attrdef>This column shows the number asterionella found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Aulacoseira</attrlabl>
+        <attrdef>This column shows the number aulacoseira found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Bacillaria_Paradoxa</attrlabl>
+        <attrdef>This column shows the number Bacillaria paradoxa found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Cocconeis</attrlabl>
+        <attrdef>This column shows the number oocconeis found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Cyclotella</attrlabl>
+        <attrdef>This column shows the number cyclotella found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Cymbella</attrlabl>
+        <attrdef>This column shows the number cymbella found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Diatomella</attrlabl>
+        <attrdef>This column shows the number diatomella found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Epithemia</attrlabl>
+        <attrdef>This column shows the number of epithemia found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Fragilaria_Sp.1_Unicellular_Long_Thin</attrlabl>
+        <attrdef>This column shows the number Fragilaria sp. 1  found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Fragilaria_Sp.2_Filamentous_Long_Thin</attrlabl>
+        <attrdef>This column shows the number of  Fragilaria sp. 2 found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Fragilaria_Crotonensis</attrlabl>
+        <attrdef>This column shows the number of fragilaria crotonensis found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Fragilaria_Intermedia</attrlabl>
+        <attrdef>This column shows the number of fragilaria intermedia found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Gomphoneis</attrlabl>
+        <attrdef>This column shows the number of gomphoneis found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Gomphonema</attrlabl>
+        <attrdef>This column shows the number of gomphonema found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Gyrosigma</attrlabl>
+        <attrdef>This column shows the number of gyrosigma found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Melosira</attrlabl>
+        <attrdef>This column shows the number of melosira found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Navicula_Lanceolata</attrlabl>
+        <attrdef>This column shows the number of navicula lanceolata found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Navicula</attrlabl>
+        <attrdef>This column shows the number of navicula found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Nitzschia</attrlabl>
+        <attrdef>This column shows the number of nitzschia found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Pinnularia</attrlabl>
+        <attrdef>This column shows the number of pinnularia found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Rhopalodia</attrlabl>
+        <attrdef>This column shows the number of rhopalodia found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Stephanodiscus</attrlabl>
+        <attrdef>This column shows the number of stephanodiscus found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Surirella</attrlabl>
+        <attrdef>This column shows the number of surirella found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Synedra</attrlabl>
+        <attrdef>This column shows the number of synedra found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Unknown_Diatom_Bottle_Shaped</attrlabl>
+        <attrdef>This column shows the number of UKN diatoms that are bottle shaped and motile or epiphytic are found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Ulnaria</attrlabl>
+        <attrdef>This column shows the number of ulnaria found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Ankistrodesmus</attrlabl>
+        <attrdef>This column shows the number of ankistrodesmus found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Botryococcus</attrlabl>
+        <attrdef>This column shows the number of botryococcus found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Chlamydomonas</attrlabl>
+        <attrdef>This column shows the number of chlamydomonas found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Cladophora</attrlabl>
+        <attrdef>This column shows the number of cladophora found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Closterium</attrlabl>
+        <attrdef>This column shows the number of closterium found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Cosmarium</attrlabl>
+        <attrdef>This column shows the number of cosmarium found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Eudorina</attrlabl>
+        <attrdef>This column shows the number of eudorina found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Hydrodictyon</attrlabl>
+        <attrdef>This column shows the number of hydrodictyon found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Mougeotia</attrlabl>
+        <attrdef>This column shows the number of mougeotia found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Oedogonium</attrlabl>
+        <attrdef>This column shows the number of oedogonium found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Pandorina</attrlabl>
+        <attrdef>This column shows the number of pandorina found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Pediastrum</attrlabl>
+        <attrdef>This column shows the number of pediastrum found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Scenedesmus</attrlabl>
+        <attrdef>This column shows the number of scenedesmus found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Spirogyra</attrlabl>
+        <attrdef>This column shows the number of spirogyra found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Staurastrum</attrlabl>
+        <attrdef>This column shows the number of staurastrum found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Stigeoclonium</attrlabl>
+        <attrdef>This column shows the number of stigeoclonium found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Volvox</attrlabl>
+        <attrdef>This column shows the number of volvox found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Zygnema</attrlabl>
+        <attrdef>This column shows the number of zygnema found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Unknown_Colonial_Green</attrlabl>
+        <attrdef>This column shows the number of UKN colonial green, flagellated galaxy are found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Unknown_Colonial_Green</attrlabl>
+        <attrdef>This column shows the number of UKN colonial green (12 cells) are found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Unknown_Filamentous_Green_Algae</attrlabl>
+        <attrdef>This column shows the number of UKN filamentous green algae, stout rectangular cells with mucilage are found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Unknown_Colonial_Green_Algae</attrlabl>
+        <attrdef>This column shows the number of UKN colonial green alga, brain like, with flagella are found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Unknown_Colonial_Green_Algae</attrlabl>
+        <attrdef>This column shows the number of UKN colonial green alga, in sheath are found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Tribonema</attrlabl>
+        <attrdef>This column shows the number of tribonema found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Cryptomonas</attrlabl>
+        <attrdef>This column shows the number of cryptomonas found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Rhodomonas</attrlabl>
+        <attrdef>This column shows the number of rhodomonas found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Ceratium</attrlabl>
+        <attrdef>This column shows the number of ceratium found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Unknown_Dinoflagellate</attrlabl>
+        <attrdef>This column shows the number of UKN dinoflagellate found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Unknown_Flagellates_Small</attrlabl>
+        <attrdef>This column shows the number of UKN flagellates small  found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Trachelomonas</attrlabl>
+        <attrdef>This column shows the number of trachelomonas found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Unknown_Amoeba</attrlabl>
+        <attrdef>This column shows the number of UKN amoeba, round grey are found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Euglena</attrlabl>
+        <attrdef>This column shows the number of euglena found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Strombomonas</attrlabl>
+        <attrdef>This column shows the number of strombomonas found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Phacus</attrlabl>
+        <attrdef>This column shows the number of phacus found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Unknown_Ciliates</attrlabl>
+        <attrdef>This column shows the number of UKN ciliates found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Cladocera</attrlabl>
+        <attrdef>This column shows the number of cladocera found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Copepod</attrlabl>
+        <attrdef>This column shows the number of copepod found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Ostracod</attrlabl>
+        <attrdef>This column shows the number of ostracod found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Rotifer</attrlabl>
+        <attrdef>This column shows the number of rotifer found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Snail</attrlabl>
+        <attrdef>This column shows the number of snails found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Zooplankton</attrlabl>
+        <attrdef>This column shows the number of Zooplankton early instars (nauplii) are found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Aquatic_Annalid</attrlabl>
+        <attrdef>This column shows the number of aquatic annalid (segmented worm) are found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Unknown_Freshwater_Sponge</attrlabl>
+        <attrdef>This column shows the number of UKN freshwater sponge are found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Midge_Larvae</attrlabl>
+        <attrdef>This column shows the number of Midge larvae are found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Lethocerus</attrlabl>
+        <attrdef>This column shows the number of Lethocerus (aquatic beetle) are found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Diving_Beetle</attrlabl>
+        <attrdef>This column shows the number of Diving beetles are found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Planaria_Flat_Worm_1</attrlabl>
+        <attrdef>This column shows the number of Planaria (flat worm)  found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Planaria_Flat_Worm_2</attrlabl>
+        <attrdef>This column shows the number of Planaria (flat worm)  found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Gammarus_Scuds</attrlabl>
+        <attrdef>This column shows the number of Gammarus (scuds) are found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Hydra</attrlabl>
+        <attrdef>This column shows the number of hydra are found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Mosquito_Larvae</attrlabl>
+        <attrdef>This column shows the number of mosquito larvae are found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Nematode_Round_Worm</attrlabl>
+        <attrdef>This column shows the number of Nematode (round worm) are found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Odonate_Larvae</attrlabl>
+        <attrdef>This column shows the number of Odonate larvae found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Tardigrade_Water_Bears</attrlabl>
+        <attrdef>This column shows the number of tardigrade (water bears) found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Testae_Amoeba</attrlabl>
+        <attrdef>This column shows the number of testae amoeba found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Leech</attrlabl>
+        <attrdef>This column shows the number of leech found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Water_Mite</attrlabl>
+        <attrdef>This column shows the number of water mites found in each sample.</attrdef>
+        <attrdefs>ITIS</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>&lt;&lt; empty cell &gt;&gt;</edomv>
+            <edomvd>Empty cell=absent</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>1</edomv>
+            <edomvd>1=Present</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>2</edomv>
+            <edomvd>2=Dominant/co-dominant</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+    </detailed>
+    <detailed>
+      <enttyp>
+        <enttypl>Site_Information.csv</enttypl>
+        <enttypd>Information describing the sample sites.</enttypd>
+        <enttypds>Producer Defined</enttypds>
+      </enttyp>
+      <attr>
+        <attrlabl>Site_Number</attrlabl>
+        <attrdef>Site identification number permanently assigned to a site by the U.S. Geological Survey (USGS) and recorded in National Water Information System (NWIS), a national computer database maintained by USGS.</attrdef>
+        <attrdefs>U.S. Geological Survey</attrdefs>
+        <attrdomv>
+          <codesetd>
+            <codesetn>USGS National Water Information System</codesetn>
+            <codesets>https://waterdata.usgs.gov/nwis</codesets>
+          </codesetd>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Site_Name</attrlabl>
+        <attrdef>Site identification name permanently assigned to a site by the U.S. Geological Survey (USGS) and recorded in National Water Information System (NWIS), a national computer database maintained by USGS.</attrdef>
+        <attrdefs>U.S. Geological Survey</attrdefs>
+        <attrdomv>
+          <codesetd>
+            <codesetn>USGS National Water Information System</codesetn>
+            <codesets>https://waterdata.usgs.gov/nwis</codesets>
+          </codesetd>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Latitude</attrlabl>
+        <attrdef>Latitude of the data collection site.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <udom>Latitude of the data collection site.</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Longitude</attrlabl>
+        <attrdef>Longitude of the data collection site.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <udom>Longitude of the data collection site.</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Datum</attrlabl>
+        <attrdef>Datum of the latitude and longitude.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>NAD83</edomv>
+            <edomvd>North American Datum of 1983</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>NAD27</edomv>
+            <edomvd>North American Datum of 1927</edomvd>
+            <edomvds>Producer defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+    </detailed>
+  </eainfo>
+  <distinfo>
+    <distrib>
+      <cntinfo>
+        <cntorgp>
+          <cntorg>U.S. Geological Survey</cntorg>
+          <cntper>GS ScienceBase</cntper>
+        </cntorgp>
+        <cntaddr>
+          <addrtype>mailing address</addrtype>
+          <address>Denver Federal Center, Building 810, Mail Stop 302</address>
+          <city>Denver</city>
+          <state>CO</state>
+          <postal>80225</postal>
+          <country>United States</country>
+        </cntaddr>
+        <cntvoice>1-888-275-8747</cntvoice>
+        <cntemail>sciencebase@usgs.gov</cntemail>
+      </cntinfo>
+    </distrib>
+    <distliab>Unless otherwise stated, all data, metadata and related materials are considered to satisfy the quality standards relative to the purpose for which the data were collected. Although these data and associated metadata have been reviewed for accuracy and completeness and approved for release by the U.S. Geological Survey (USGS), no warranty expressed or implied is made regarding the display or utility of the data for other purposes, nor on all computer systems, nor shall the act of distribution constitute any such warranty.</distliab>
+    <stdorder>
+      <digform>
+        <digtinfo>
+          <formname>Digital Data</formname>
+        </digtinfo>
+        <digtopt>
+          <onlinopt>
+            <computer>
+              <networka>
+                <networkr>https://www.sciencebase.gov/catalog/item/63c9a6bad34e06fef14f3a82</networkr>
+              </networka>
+            </computer>
+          </onlinopt>
+        </digtopt>
+      </digform>
+      <fees>None</fees>
+    </stdorder>
+  </distinfo>
+  <metainfo>
+    <metd>20240301</metd>
+    <metc>
+      <cntinfo>
+        <cntperp>
+          <cntper>Erin Poor</cntper>
+          <cntorg>U.S. Geological Survey</cntorg>
+        </cntperp>
+        <cntpos>Hydrologist</cntpos>
+        <cntaddr>
+          <addrtype>mailing and physical</addrtype>
+          <address>601 SW Second Ave, Suite 1950</address>
+          <city>Portland</city>
+          <state>OR</state>
+          <postal>97204</postal>
+          <country>USA</country>
+        </cntaddr>
+        <cntvoice>971-201-5978</cntvoice>
+        <cntemail>gs-w-or_sciencebase@usgs.gov</cntemail>
+      </cntinfo>
+    </metc>
+    <metstdn>FGDC Biological Data Profile of the Content Standard for Digital Geospatial Metadata</metstdn>
+    <metstdv>FGDC-STD-001.1-1999</metstdv>
+  </metainfo>
+</metadata>

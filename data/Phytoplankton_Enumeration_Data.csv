@@ -1,0 +1,718 @@
+Site_Number,Date,Taxon_Name,Division,Class,Order,Family,Genus,Species,Subspecies,Variety,Morph,Taxonomic_Authority,Total_Biovolume,Relative_Total_Biovolume,Algal_Cell_Concentration ,Relative_Algal_Cell_Concentration
+USGS_453016123052401,20190618,Botryococcus braunii,Chlorophyta,Chlorophyceae,Chlorococcales,Dictyosphaeriaceae,Botryococcus,braunii,,,,Kuetzing,99377,11.75,762,24
+USGS_453016123052401,20190618,Chlamydomonas spx,Chlorophyta,Chlorophyceae,Volvocales,Chlamydomonadaceae,Chlamydomonas,,,,,Ehrenberg,4022,0.48,15,0.5
+USGS_453016123052401,20190618,Chlorococcaceae (unk - > 1 um ovoid),Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,> 1 um ovoid,(Brandt) Beijerinck,1477,0.17,15,0.5
+USGS_453016123052401,20190618,Chlorococcaceae (unk - 2-9.9 um spherical),Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,2-9.9 um spherical,n/a,904,0.11,61,1.9
+USGS_453016123052401,20190618,Chlorophyta (unk - Microflagellate),Chlorophyta,,,,,,,,microflagellate,n/a,103,0.01,15,0.5
+USGS_453016123052401,20190618,Chroococcaceae (unk - <1 um spherical),Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,,,,,<1 um spherical,n/a,410,0.05,1531,48.3
+USGS_453016123052401,20190618,Chroococcus minimus,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Chroococcus,minimus,,,,(Keis.) Lemmermann,66,0.01,31,1
+USGS_453016123052401,20190618,Chrysochromulina parva,Haptophyta,Prymnesiophyceae,Prymnesiales,Chromulinaceae,Chrysochromulina,parva,,,,Lackey,493,0.06,15,0.5
+USGS_453016123052401,20190618,Chrysophyceae (unk),Chrysophyta,Chrysophyceae,,,,,,,,Cienkowski,1868,0.22,230,7.2
+USGS_453016123052401,20190618,Cocconeis placentula var. lineata,Bacillariophyta,Bacillariophyceae,Achnanthales,Cocconiedaceae,Cocconeis,placentula,,lineata,,(Ehrenb.) Van Heurck,26069,3.08,15,0.5
+USGS_453016123052401,20190618,Cryptomonas erosa,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Cryptomonas,erosa,,,,Ehrenberg,22981,2.72,15,0.5
+USGS_453016123052401,20190618,Gomphonema spx,Bacillariophyta,Bacillariophyceae,Cymbellales,Gomphonemataceae,Gomphonema,,,,,C. Agardh,2113,0.25,31,1
+USGS_453016123052401,20190618,Miscellaneous (unk - Microflagellate),Miscellaneous,,,,,,,,microflagellate,n/a,1477,0.17,15,0.5
+USGS_453016123052401,20190618,Monomastix minuta,Chlorophyta,Prasinophyceae,Prasinocladales,Pedinomonadaceae,Monomastix,minuta,,,,n/a,164,0.02,15,0.5
+USGS_453016123052401,20190618,Navicula cryptotenella,Bacillariophyta,Bacillariophyceae,Naviculales,Naviculaceae,Navicula,cryptotenella,,,,Lange-Bert.,1924,0.23,15,0.5
+USGS_453016123052401,20190618,Nitzschia linearis,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,linearis,,,,(C. Agardh) W. Sm.,13303,1.57,17,0.5
+USGS_453016123052401,20190618,Nitzschia spx,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,,,,,Hassall,2129,0.25,8,0.3
+USGS_453016123052401,20190618,Oedogonium spx,Chlorophyta,Chlorophyceae,Oedogoniales,Oedogoniaceae,Oedogonium,,,,,De Bary,69901,8.27,9,0.3
+USGS_453016123052401,20190618,Synechococcus sp. 1 < 1um ovoid,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,sp. 1,,,< 1um ovoid,Nageli,123,0.01,306,9.7
+USGS_453016123052401,20190618,Synechocystis (unk - >1 um spherical),Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechocystis,,,,>1 um spherical,n/a,27,0,15,0.5
+USGS_453016123052401,20190618,Ulnaria ulna,Bacillariophyta,Fragilariophyceae,Fragilariales,Fragilariaceae,Ulnaria,ulna,,,,(Nitzsch) Ehrenb.,596488,70.56,34,1.1
+USGS_453016123052401,20190627,Chlamydomonas spx,Chlorophyta,Chlorophyceae,Volvocales,Chlamydomonadaceae,Chlamydomonas,,,,,Ehrenberg,1604,1.14,38,1.7
+USGS_453016123052401,20190627,Chlorococcaceae (unk - 2-9.9 um spherical),Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,2-9.9 um spherical,n/a,173,0.12,38,1.7
+USGS_453016123052401,20190627,Chroococcaceae (unk - <1 um spherical),Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,,,,,<1 um spherical,n/a,376,0.27,1403,63.5
+USGS_453016123052401,20190627,Chroococcus minutus,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Chroococcus,minutus,,,,(Kuetzing) Naegeli,438,0.31,51,2.3
+USGS_453016123052401,20190627,Chrysophyceae (unk),Chrysophyta,Chrysophyceae,,,,,,,,n/a,2626,1.86,13,0.6
+USGS_453016123052401,20190627,Chrysophyceae (unk),Chrysophyta,Chrysophyceae,,,,,,,,Cienkowski,2736,1.94,128,5.8
+USGS_453016123052401,20190627,Cryptomonas erosa,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Cryptomonas,erosa,,,,Ehrenberg,23922,16.97,102,4.6
+USGS_453016123052401,20190627,Euglena spx,Euglenophyta,Euglenophyceae,Euglenales,Euglenaceae,Euglena,,,,,Ehrenberg,4324,3.07,7,0.3
+USGS_453016123052401,20190627,Gomphonema olivaceum,Bacillariophyta,Bacillariophyceae,Cymbellales,Gomphonemataceae,Gomphonema,olivaceum,,,,(Lyngbye) Desmazieres,1312,0.93,0,0.02
+USGS_453016123052401,20190627,Leptolyngbya spx,Cyanophyta,Cyanophyceae,Nostocales,Oscillatoriaceae,Leptolyngbya,,,,,(Gom.) Anag. and Komar,39,0.03,64,2.9
+USGS_453016123052401,20190627,Mallomonas spx,Chrysophyta,Chrysophyceae,Ochromonadales,Synuraceae,Mallomonas,,,,,Perty,21955,15.58,26,1.2
+USGS_453016123052401,20190627,Miscellaneous (unk - Microflagellate),Miscellaneous,,,,,,,,microflagellate,n/a,1190,0.84,51,2.3
+USGS_453016123052401,20190627,Monoraphidium arcuatum,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,arcuatum,,,monoraphidiod,(Corda)  Ralfs,803,0.57,13,0.6
+USGS_453016123052401,20190627,Monoraphidium griffithii,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,griffithii,,,straight,(Corda)  Ralfs,277,0.2,13,0.6
+USGS_453016123052401,20190627,Navicula spx,Bacillariophyta,Bacillariophyceae,Naviculales,Naviculaceae,Navicula,,,,,Bory,2245,1.59,7,0.3
+USGS_453016123052401,20190627,Nitzschia linearis,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,linearis,,,,(C. Agardh) W. Sm.,428,0.3,0,0.02
+USGS_453016123052401,20190627,Nitzschia palea,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,palea,,,,(K》z.) W. Sm.,1164,0.83,7,0.3
+USGS_453016123052401,20190627,Nitzschia recta,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,recta,,,,Hantzsch,3206,2.27,13,0.6
+USGS_453016123052401,20190627,Plagioselmis minuta var. nannoplanctica,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Rhodomonas,minuta,,nannoplanctica,,Skuja,2992,2.12,89,4
+USGS_453016123052401,20190627,Rhodomonas minuta,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Rhodomonas,minuta,,,,Skuja,1202,0.85,13,0.6
+USGS_453016123052401,20190627,Synechococcus elongatus,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,elongatus,,,,Nageli,21,0.02,13,0.6
+USGS_453016123052401,20190627,Synechococcus sp. 1 < 1um ovoid,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,sp. 1,,,< 1um ovoid,Nageli,10,0.01,26,1.2
+USGS_453016123052401,20190627,Synechocystis (unk - >1 um spherical),Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechocystis,,,,>1 um spherical,n/a,22,0.02,13,0.6
+USGS_453016123052401,20190627,Synura spx,Chrysophyta,Chrysophyceae,Ochromonadales,Synuraceae,Synura,,,,,Ehrenberg,15685,11.13,77,3.5
+USGS_453016123052401,20190627,Ulnaria ulna,Bacillariophyta,Fragilariophyceae,Fragilariales,Fragilariaceae,Ulnaria,ulna,,,,(Nitzsch) Ehrenb.,52182,37.03,7,0.3
+USGS_453016123052401,20190716,Anabaena spx,Cyanophyta,Cyanophyceae,Nostocales,Nostocaceae,Anabaena,,,,,Bory,1200,0.6,124,1.5
+USGS_453016123052401,20190716,Aphanocapsa (unk - <1 um spherical),Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Aphanocapsa,,,,<1 um spherical,West & West,3024,1.52,2315,27
+USGS_453016123052401,20190716,Chlamydomonas spx,Chlorophyta,Chlorophyceae,Volvocales,Chlamydomonadaceae,Chlamydomonas,,,,,Ehrenberg,551,0.28,38,0.4
+USGS_453016123052401,20190716,Chlorococcaceae (unk - 2-9.9 um spherical),Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,2-9.9 um spherical,n/a,1525,0.77,115,1.3
+USGS_453016123052401,20190716,Chroococcaceae (unk - <1 um spherical),Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,,,,,<1 um spherical,n/a,513,0.26,1913,22.3
+USGS_453016123052401,20190716,Chrysophyceae (unk),Chrysophyta,Chrysophyceae,,,,,,,,Cienkowski,828,0.42,239,2.8
+USGS_453016123052401,20190716,Closterium spx,Chlorophyta,Chlorophyceae,Zygnematales,Desmidiaceae,Closterium,,,,straight,n/a,22272,11.19,0,0
+USGS_453016123052401,20190716,Cocconeis placentula var. lineata,Bacillariophyta,Bacillariophyceae,Achnanthales,Cocconiedaceae,Cocconeis,placentula,,lineata,, (Ehrenb.) Van Heurck,2993,1.5,5,0.1
+USGS_453016123052401,20190716,Cryptomonas erosa,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Cryptomonas,erosa,,,,Ehrenberg,10526,5.29,38,0.4
+USGS_453016123052401,20190716,Cyclotella meneghiniana >8 um,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,meneghiniana,,,>8 um,n/a,6492,3.26,10,0.1
+USGS_453016123052401,20190716,Euglena spx,Euglenophyta,Euglenophyceae,Euglenales,Euglenaceae,Euglena,,,,,Ehrenberg,13050,6.56,10,0.1
+USGS_453016123052401,20190716,Eunotia spx,Bacillariophyta,Bacillariophyceae,Eunotiales,Eunotiaceae,Eunotia,,,,,Norpell-Schempp & Lange-Bert. in Lange-Bert.,3293,1.65,5,0.1
+USGS_453016123052401,20190716,Fragilaria crotonensis,Bacillariophyta,Fragilariophyceae,Fragilariales,Fragilariaceae,Fragilaria,crotonensis,,,,Kitton,899,0.45,1,0.01
+USGS_453016123052401,20190716,Gomphonema spx,Bacillariophyta,Bacillariophyceae,Cymbellales,Gomphonemataceae,Gomphonema,,,,,C. Agardh,2363,1.19,19,0.2
+USGS_453016123052401,20190716,Lepocinclis glabra,Euglenophyta,Euglenophyceae,Euglenales,Euglenaceae,Lepocinclis,glabra,,,,n/a,17028,8.56,5,0.1
+USGS_453016123052401,20190716,Monoraphidium capricornutum,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,capricornutum,,,,(Printz) Nygaard,149,0.07,19,0.2
+USGS_453016123052401,20190716,Navicula cf. lacunolaciniata,Bacillariophyta,Bacillariophyceae,Naviculales,Naviculaceae,Navicula,cf. lacunolaciniata,,,,Lange-Bertalot & Bonik,139,0.07,10,0.1
+USGS_453016123052401,20190716,Nitzschia gracilis,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,gracilis,,,,Hantzsch,5845,2.94,16,0.2
+USGS_453016123052401,20190716,Nitzschia linearis,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,linearis,,,,(C. Agardh) W. Sm.,642,0.32,1,0.01
+USGS_453016123052401,20190716,Nitzschia palea,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,palea,,,,(K》z.) W. Sm.,1390,0.7,19,0.2
+USGS_453016123052401,20190716,Nitzschia spx,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,,,,,Hassall,225,0.11,0,0
+USGS_453016123052401,20190716,Ochromonas spx,Chrysophyta,Chrysophyceae,Ochromonadales,Ochromonadaceae,Ochromonas,,,,,Wyssotzki,385,0.19,10,0.1
+USGS_453016123052401,20190716,Phacus spx,Euglenophyta,Euglenophyceae,Euglenales,Euglenaceae,Phacus,,,,,Dujardin,15521,7.8,5,0.1
+USGS_453016123052401,20190716,Phormidium spx,Cyanophyta,Cyanophyceae,Nostocales,Oscillatoriaceae,Phormidium,,,,,Lemmermann,77561,38.97,2143,25
+USGS_453016123052401,20190716,Pseudanabaena limnetica,Cyanophyta,Cyanophyceae,Nostocales,Nostocaceae,Pseudanabaena,limnetica,,,,Lemmermann,404,0.2,57,0.7
+USGS_453016123052401,20190716,Rhodomonas minuta,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Rhodomonas,minuta,,,,Skuja,902,0.45,10,0.1
+USGS_453016123052401,20190716,Sphaerocystis schroeteri,Chlorophyta,Chlorophyceae,Tetrasporales,Palmellopsidaceae,Sphaerocystis,schroeteri,,,,Chodat,444,0.22,134,1.6
+USGS_453016123052401,20190716,Synechococcus elongatus,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,elongatus,,,,Nageli,641,0.32,383,4.5
+USGS_453016123052401,20190716,Synechococcus sp. 1 < 1um ovoid,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,sp. 1,,,< 1um ovoid,Nageli,115,0.06,287,3.4
+USGS_453016123052401,20190716,Synechocystis (unk - >1 um spherical),Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechocystis,,,,>1 um spherical,n/a,1006,0.51,574,6.7
+USGS_453016123052401,20190716,Synura spx,Chrysophyta,Chrysophyceae,Ochromonadales,Synuraceae,Synura,,,,,Ehrenberg,842,0.42,10,0.1
+USGS_453016123052401,20190716,Tetrastrum spx,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Tetrastrum,,,,,Playfair,160,0.08,38,0.4
+USGS_453016123052401,20190716,Trachelomonas spx,Euglenophyta,Euglenophyceae,Euglenales,Euglenaceae,Trachelomonas,,,,,Ehrenberg,3326,1.67,5,0.1
+USGS_453016123052401,20190716,Trachelomonas volvocina,Euglenophyta,Euglenophyceae,Euglenales,Euglenaceae,Trachelomonas,volvocina,,,,Ehrnb,2772,1.39,5,0.1
+USGS_453016123052401,20200721,Anabaena  ,Cyanophyta,Cyanophyceae,Nostocales,Nostocaceae,Anabaena,,,,,Bory,2485,4.59,367,7.1
+USGS_453016123052401,20200721,Chlorococcaceae,Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,2-9.9 um spherical,n/a,639,1.18,46,0.9
+USGS_453016123052401,20200721,Chroococcaceae,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,,,,,<1 um spherical,n/a,780,1.44,2908,56.1
+USGS_453016123052401,20200721,Chrysophyceae,Chrysophyta,Chrysophyceae,,,,,,,,Cienkowski,3248,6,421,8.1
+USGS_453016123052401,20200721,Cocconeis placentula var. lineata,Bacillariophyta,Bacillariophyceae,Achnanthales,Cocconiedaceae,Cocconeis,placentula,,lineata,,(Ehrenb.) Van Heurck,617,1.14,1,0.01
+USGS_453016123052401,20200721,Cryptomonas erosa ,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Cryptomonas,erosa,,,,Ehrenberg,3131,5.79,8,0.2
+USGS_453016123052401,20200721,Cyclotella meneghiniana ,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,meneghiniana,,,>8 um,n/a,4563,8.43,4,0.1
+USGS_453016123052401,20200721,Cyclotella ocellata ,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,ocellata,,,,Pant.,4223,7.8,8,0.1
+USGS_453016123052401,20200721,Monoraphidium capricornutum ,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,capricornutum,,,,(Printz) Nygaard,46,0.08,8,0.1
+USGS_453016123052401,20200721,Nitzschia palea ,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,palea,,,,(K》z.) W. Sm.,3809,7.04,38,0.7
+USGS_453016123052401,20200721,Ochromonas  ,Chrysophyta,Chrysophyceae,Ochromonadales,Ochromonadaceae,Ochromonas,,,,,Wyssotzki,4022,7.43,15,0.3
+USGS_453016123052401,20200721,Plagioselmis minuta var. nannoplanctica,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Plagioselmis,minuta,,nannoplanctica,,Skuja,256,0.47,8,0.1
+USGS_453016123052401,20200721,Planothidium frequentissimum var. frequentissima,Bacillariophyta,Bacillariophyceae,Achnanthales,Achnanthaceae,Planothidium,frequentissimum,,frequentissima,,Lange-Bertalot,4925,9.1,15,0.3
+USGS_453016123052401,20200721,Pseudanabaena  ,Cyanophyta,Cyanophyceae,Nostocales,Nostocaceae,Pseudanabaena,,,,,Lauterborn,156,0.29,54,1
+USGS_453016123052401,20200721,Pseudanabaena limnetica ,Cyanophyta,Cyanophyceae,Nostocales,Nostocaceae,Pseudanabaena,limnetica,,,,Lemmermann,763,1.41,108,2.1
+USGS_453016123052401,20200721,Scenedesmus opoliensis var. carinatus,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Scenedesmus,opoliensis,,carinatus,,Lemmermann,788,1.46,31,0.6
+USGS_453016123052401,20200721,Synechococcus elongatus ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,elongatus,,,,Nageli,32,0.06,31,0.6
+USGS_453016123052401,20200721,Synechococcus sp. 1 ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,sp. 1,,,< 1um ovoid,Nageli,431,0.8,1072,20.7
+USGS_453016123052401,20200721,Synechocystis  ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechocystis,,,,>=2 um spherical,n/a,187,0.35,15,0.1
+USGS_453016123052401,20200721,Synechocystis  ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechocystis,,,,>1 um spherical,n/a,13,0.02,8,0.3
+USGS_453016123052401,20200721,Trachelomonas  ,Euglenophyta,Euglenophyceae,Euglenales,Euglenaceae,Trachelomonas,,,,,Ehrenberg,665,1.23,8,0.2
+USGS_453016123052401,20200721,Ulnaria ulna ,Bacillariophyta,Fragilariophyceae,Fragilariales,Fragilariaceae,Ulnaria,ulna,,,,(Nitzsch) Ehrenb.,18340,33.89,8,0.1
+USGS_14206960,20190618,Aphanothece nidulans,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Aphanothece,nidulans,,,,P. Richter,1603,0.28,1531,5.9
+USGS_14206960,20190618,Aulacoseira pusilla,Bacillariophyta,Coscinodiscophyceae,Aulacoseirales,Aulacoseriaceae,Aulacoseira,pusilla,,,,(Ehrenb.) Simonsen,3725,0.65,42,0.2
+USGS_14206960,20190618,Chlamydomonas spx,Chlorophyta,Chlorophyceae,Volvocales,Chlamydomonadaceae,Chlamydomonas,,,,,Ehrenberg,10863,1.91,128,0.5
+USGS_14206960,20190618,Chlorococcaceae (unk - > 1 um ovoid),Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,> 1 um ovoid,(Brandt) Beijerinck,821,0.14,43,0.2
+USGS_14206960,20190618,Chlorococcaceae (unk - 2-9.9 um spherical),Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,2-9.9 um spherical,n/a,9392,1.65,893,3.4
+USGS_14206960,20190618,Chroococcaceae (unk - <1 um spherical),Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,,,,,<1 um spherical,n/a,1539,0.27,5740,22
+USGS_14206960,20190618,Chrysochromulina parva,Haptophyta,Prymnesiophyceae,Prymnesiales,Chromulinaceae,Chrysochromulina,parva,,,,Lackey,4105,0.72,128,0.5
+USGS_14206960,20190618,Chrysococcus minutus,Chrysophyta,Chrysophyceae,Chromalinales,Chrysococcaceae,Chrysococcus,minutus,,,,(Fritsch) Nygaard,1368,0.24,43,0.2
+USGS_14206960,20190618,Chrysophyceae (unk),Chrysophyta,Chrysophyceae,,,,,,,,Cienkowski,11726,2.06,8292,31.8
+USGS_14206960,20190618,Cryptomonas erosa,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Cryptomonas,erosa,,,,Ehrenberg,7184,1.26,11,0.04
+USGS_14206960,20190618,Cyclotella atomus,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,atomus,,,,Hust.,489645,85.95,7016,26.9
+USGS_14206960,20190618,Cyclotella meneghiniana,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,meneghiniana,,,,Kutzing,4377,0.77,43,0.2
+USGS_14206960,20190618,Desmodesmus denticulatus,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Desmodesmus,denticulatus,,,,Lagerhiem,5587,0.98,42,0.2
+USGS_14206960,20190618,Kephyrion spirale,Chrysophyta,Chrysophyceae,Chromalinales,Chrysococcaceae,Kephyrion,spirale,,,,(Lackey) Conrad,694,0.12,43,0.2
+USGS_14206960,20190618,Lagerheimia genevensis,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Lagerheimia,genevensis,,,,(Chodat) Chodat 1895,1129,0.2,85,0.3
+USGS_14206960,20190618,Monomastix minuta,Chlorophyta,Prasinophyceae,Prasinocladales,Pedinomonadaceae,Monomastix,minuta,,,,n/a,256,0.05,43,0.2
+USGS_14206960,20190618,Monoraphidium arcuatum,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,arcuatum,,,monoraphidiod,(Corda)  Ralfs,224,0.04,11,0.04
+USGS_14206960,20190618,Monoraphidium capricornutum,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,capricornutum,,,,(Printz) Nygaard,7436,1.31,957,3.7
+USGS_14206960,20190618,Nitzschia acicularis,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,acicularis,,,,(Kutzing) W. Smith,333,0.06,11,0.04
+USGS_14206960,20190618,Scenedesmus serratus,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Scenedesmus,serratus,,,,(Corda) Bohlin,570,0.1,85,0.3
+USGS_14206960,20190618,Scenedesmus verrucosus,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Scenedesmus,verrucosus,,,,Roll,2234,0.39,170,0.7
+USGS_14206960,20190618,Schroederia judayi,Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,Schroederia,judayi,,,,G. M. Smith,478,0.08,43,0.2
+USGS_14206960,20190618,Stephanodiscus parvus,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Stephanodiscus,parvus,,,,Stoermer & H�k.,4157,0.73,11,0.04
+USGS_14206960,20190618,Synechococcus sp. 1 < 1um ovoid,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,sp. 1,,,< 1um ovoid,Nageli,256,0.05,638,2.4
+USGS_14206960,20200730,Aphanocapsa elachista ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Aphanocapsa,elachista,,,,West & West,269,0.24,152,0.8
+USGS_14206960,20200730,Aphanothece nidulans ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Aphanothece,nidulans,,,,P. Richter,451,0.41,1123,6
+USGS_14206960,20200730,Aulacoseira pusilla ,Bacillariophyta,Coscinodiscophyceae,Aulacoseirales,Aulacoseriaceae,Aulacoseira,pusilla,,,,(Ehrenb.) Simonsen,231,0.21,1,0.01
+USGS_14206960,20200730,Chlorococcaceae,Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,2-9.9 um spherical,n/a,438,0.39,204,0.1
+USGS_14206960,20200730,Chlorococcaceae,Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,> 1 um ovoid,(Brandt) Beijerinck,109,0.1,26,1.1
+USGS_14206960,20200730,Chroococcaceae,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,,,,,<1 um spherical,n/a,1368,1.23,5103,27.2
+USGS_14206960,20200730,Chrysophyceae,Chrysophyta,Chrysophyceae,,,,,,,,Cienkowski,274,0.25,102,0.5
+USGS_14206960,20200730,Cryptomonas erosa ,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Cryptomonas,erosa,,,,Ehrenberg,50974,45.76,77,0.4
+USGS_14206960,20200730,Cyclotella atomus ,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,atomus,,,,Hust.,16438,14.76,434,2.3
+USGS_14206960,20200730,Cymbella tumida ,Bacillariophyta,Bacillariophyceae,Cymbellales,Cymbellaceae,Cymbella,tumida,,,,(BrＣ.) Van Heurck,1227,1.1,0,0
+USGS_14206960,20200730,Lagerheimia genevensis ,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Lagerheimia,genevensis,,,,(Chodat) Chodat 1895,308,0.28,26,0.1
+USGS_14206960,20200730,Monomastix minuta ,Chlorophyta,Prasinophyceae,Prasinocladales,Pedinomonadaceae,Monomastix,minuta,,,,n/a,107,0.1,26,0.1
+USGS_14206960,20200730,Monoraphidium arcuatum ,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,arcuatum,,,monoraphidiod,(Corda)  Ralfs,651,0.58,26,0.1
+USGS_14206960,20200730,Monoraphidium capricornutum ,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,capricornutum,,,,(Printz) Nygaard,991,0.89,128,0.7
+USGS_14206960,20200730,Monoraphidium griffithii ,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,griffithii,,,straight,(Corda)  Ralfs,4,0,4,0.02
+USGS_14206960,20200730,Mucidosphaerium pulchellum ,Chlorophyta,Chlorophyceae,Chlorococcales,Dictyosphaeriaceae,Mucidosphaerium,pulchellum,,,,"C.Bock, Proschold & Krienitz, 2011",346,0.31,179,1
+USGS_14206960,20200730,Pandorina morum ,Chlorophyta,Chlorophyceae,Volvocales,Volvocaceae,Pandorina,morum,,,,(O. Muller) Bory De St Vincent,225,0.2,2,0.01
+USGS_14206960,20200730,Pinnularia subcapitata var. elongata,Bacillariophyta,Bacillariophyceae,Naviculales,Pinnulariaceae,Pinnularia,subcapitata,,elongata,,Krammer,2061,1.85,0,0
+USGS_14206960,20200730,Plagioselmis minuta var. nannoplanctica,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Plagioselmis,minuta,,nannoplanctica,,Skuja,5130,4.6,153,0.8
+USGS_14206960,20200730,Pyramichlamys dissecta ,Chlorophyta,Chlorophyceae,Volvocales,Chlamydomonadaceae,Pyramichlamys,dissecta,,,,(Tiffana) Ettl,7095,6.37,17,0.1
+USGS_14206960,20200730,Rhodomonas minuta ,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Rhodomonas,minuta,,,,Skuja,2405,2.16,26,0.1
+USGS_14206960,20200730,Scenedesmus intermedius ,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Scenedesmus,intermedius,,,,Chodat,513,0.46,102,0.5
+USGS_14206960,20200730,Scenedesmus opoliensis var. carinatus,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Scenedesmus,opoliensis,,carinatus,,Lemmermann,284,0.25,8,0.05
+USGS_14206960,20200730,Skeletonema potamos ,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Skeletonemaceae,Skeletonema,potamos,,,,(Weber) Hasle in Hasle & Evensen,1437,1.29,34,0.2
+USGS_14206960,20200730,Spermatozopsis exsultans ,Chlorophyta,Chlorophyceae,Volvocales,Dunaliellaceae,Spermatozopsis,exsultans,,,,n/a,6303,5.66,612,3.3
+USGS_14206960,20200730,Sphaerocystis schroeteri ,Chlorophyta,Chlorophyceae,Tetrasporales,Palmellopsidaceae,Sphaerocystis,schroeteri,,,,Chodat,2955,2.65,1378,7.3
+USGS_14206960,20200730,Synechococcus elongatus ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,elongatus,,,,Nageli,150,0.13,179,1
+USGS_14206960,20200730,Synechococcus sp. 1 ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,sp. 1,,,< 1um ovoid,Nageli,1949,1.75,4847,25.8
+USGS_14206960,20200730,Synechocystis  ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechocystis,,,,>1 um spherical,n/a,6709,6.02,3827,20.4
+USGS_14206241,20190618,Achnanthidium minutissima,Bacillariophyta,Bacillariophyceae,Achnanthales,Achnanthaceae,Achnanthidium,minutissima,,,,Kutzing,231,0.17,13,0.3
+USGS_14206241,20190618,Aphanocapsa delicatissima,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Aphanocapsa,delicatissima,,,,West & West,80,0.06,153,3.5
+USGS_14206241,20190618,Aulacoseira pusilla,Bacillariophyta,Coscinodiscophyceae,Aulacoseirales,Aulacoseriaceae,Aulacoseira,pusilla,,,,(Ehrenb.) Simonsen,402,0.29,0,0.01
+USGS_14206241,20190618,Chlorococcaceae (unk - 2-9.9 um spherical),Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,2-9.9 um spherical,n/a,985,0.72,51,1.2
+USGS_14206241,20190618,Chroococcaceae (unk - <1 um spherical),Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,,,,,<1 um spherical,n/a,479,0.35,1786,41.3
+USGS_14206241,20190618,Chrysophyceae (unk),Chrysophyta,Chrysophyceae,,,,,,,,Cienkowski,5301,3.89,1276,29.5
+USGS_14206241,20190618,Cyclostephanos invisitatus,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclostephanos,invisitatus,,,,"(M. H. Hohn & Hellerm.) Theriot, Stoermer & Hakansson",5745,4.22,51,1.2
+USGS_14206241,20190618,Cyclotella pseudostelligera,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,pseudostelligera,,,,(Hustedt) Houk and Klee,875,0.64,26,0.6
+USGS_14206241,20190618,Cyclotella sp. 1,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,sp. 1,,,,(Kutzing) de Brebisson,2478,1.82,64,1.5
+USGS_14206241,20190618,Gomphonema parvulum,Bacillariophyta,Bacillariophyceae,Cymbellales,Gomphonemataceae,Gomphonema,parvulum,,,,(K》z.) K》z.,1242,0.91,7,0.2
+USGS_14206241,20190618,Microcystis aeruginosa,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Microcystis,aeruginosa,,,,Kutzing,16035,11.77,413,0.2
+USGS_14206241,20190618,Microcystis aeruginosa,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Microcystis,aeruginosa,,,,(Kutzing) Lemmermann,286,0.21,9,9.6
+USGS_14206241,20190618,Monoraphidium capricornutum,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,capricornutum,,,,(Printz) Nygaard,397,0.29,51,1.2
+USGS_14206241,20190618,Navicula spx,Bacillariophyta,Bacillariophyceae,Naviculales,Naviculaceae,Navicula,,,,,Bory,4257,3.13,7,0.2
+USGS_14206241,20190618,Nitzschia palea,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,palea,,,,(K》z.) W. Sm.,3052,2.24,38,0.9
+USGS_14206241,20190618,Oocystis parva,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Oocystis,parva,,,,West & West,1077,0.79,13,0.3
+USGS_14206241,20190618,Phormidium spx,Cyanophyta,Cyanophyceae,Nostocales,Oscillatoriaceae,Phormidium,,,,,Lemmermann,1806,1.33,51,1.2
+USGS_14206241,20190618,Scenedesmus serratus,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Scenedesmus,serratus,,,,(Corda) Bohlin,185,0.14,26,0.6
+USGS_14206241,20190618,Stephanodiscus niagarae,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Stephanodiscus,niagarae,,,,Ehrenberg,90818,66.69,7,0.2
+USGS_14206241,20190618,Synechococcus sp. 1 < 1um ovoid,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,sp. 1,,,< 1um ovoid,Nageli,103,0.08,255,5.9
+USGS_14206241,20190618,Synechocystis spx >=2 um spherical,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechocystis,,,,>=2 um spherical,n/a,353,0.26,26,0.6
+USGS_14206241,20200722,Aphanocapsa  ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Aphanocapsa,,,,<1 um spherical,West & West,36,0.03,136,1.9
+USGS_14206241,20200722,Aulacoseira pusilla ,Bacillariophyta,Coscinodiscophyceae,Aulacoseirales,Aulacoseriaceae,Aulacoseira,pusilla,,,,(Ehrenb.) Simonsen,2955,2.6,23,0.3
+USGS_14206241,20200722,Caloneis bacillaris ,Bacillariophyta,Bacillariophyceae,Naviculales,Pinnulariaceae,Caloneis,bacillaris,,,,(W. Greg.) Cleve,3283,2.89,11,0.2
+USGS_14206241,20200722,Chlamydomonas  ,Chlorophyta,Chlorophyceae,Volvocales,Chlamydomonadaceae,Chlamydomonas,,,,,Ehrenberg,1067,0.94,45,0.6
+USGS_14206241,20200722,Chlorococcaceae,Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,2-9.9 um spherical,n/a,971,0.85,79,1.1
+USGS_14206241,20200722,Chroococcaceae,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,,,,,<1 um spherical,n/a,775,0.68,2891,41.4
+USGS_14206241,20200722,Chroococcus minimus ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Chroococcus,minimus,,,,(Keis.) Lemmermann,97,0.09,45,0.6
+USGS_14206241,20200722,Chrysocapsaceae,Chrysophyta,Chrysophyceae,Chrysocapsales,Chrysocapsaceae,,,,,>1 um spherical,n/a,380,0.33,11,0.2
+USGS_14206241,20200722,Chrysochromulina parva ,Haptophyta,Prymnesiophyceae,Prymnesiales,Chromulinaceae,Chrysochromulina,parva,,,,Lackey,442,0.39,23,0.3
+USGS_14206241,20200722,Cryptomonas erosa ,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Cryptomonas,erosa,,,,Ehrenberg,5392,4.75,11,0.2
+USGS_14206241,20200722,Cyanogranis ferruginea ,Cyanophyta,Cyanophyceae,Chroococcales,Synechococcaceae,Cyanogranis,ferruginea,,,,Hindak,216,0.19,794,11.4
+USGS_14206241,20200722,Cyclotella sp. 1 ,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,sp. 1,,,,(Kutzing) de Brebisson,285,0.25,11,0.2
+USGS_14206241,20200722,Didymogenes anomala ,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Didymogenes,anomala,,,,(Kirchn.) Chodat,114,0.1,23,0.3
+USGS_14206241,20200722,Gomphonema  ,Bacillariophyta,Bacillariophyceae,Cymbellales,Gomphonemataceae,Gomphonema,,,,,C. Agardh,1776,1.56,11,0.2
+USGS_14206241,20200722,Lindavia radiosa ,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Lindavia,radiosa,,,,(Grunow) De Toni and Forti 1900,61557,54.17,11,0.2
+USGS_14206241,20200722,Melosira varians ,Bacillariophyta,Coscinodiscophyceae,Melosirales,Melosiraceae,Melosira,varians,,,,C. A. Agardh (for genus),2193,1.93,0,0.01
+USGS_14206241,20200722,Microcystis aeruginosa ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Microcystis,aeruginosa,,,,Kutzing,2280,2.01,68,0.3
+USGS_14206241,20200722,Microcystis aeruginosa ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Microcystis,aeruginosa,,,,(Kutzing) Lemmermann,1478,1.3,23,1
+USGS_14206241,20200722,Monoraphidium capricornutum ,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,capricornutum,,,,(Printz) Nygaard,176,0.16,23,0.3
+USGS_14206241,20200722,Navicula  ,Bacillariophyta,Bacillariophyceae,Naviculales,Naviculaceae,Navicula,,,,,Bory,807,0.71,23,0.3
+USGS_14206241,20200722,Navicula cryptocephala ,Bacillariophyta,Bacillariophyceae,Naviculales,Naviculaceae,Navicula,cryptocephala,,,,K》z.,2626,2.31,11,0.2
+USGS_14206241,20200722,Navicula cryptotenella ,Bacillariophyta,Bacillariophyceae,Naviculales,Naviculaceae,Navicula,cryptotenella,,,,Lange-Bert.,1642,1.44,11,0.2
+USGS_14206241,20200722,Navicula gregaria ,Bacillariophyta,Bacillariophyceae,Naviculales,Naviculaceae,Navicula,gregaria,,,,Donkin,10031,8.83,11,0.2
+USGS_14206241,20200722,Nitzschia fossilis ,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,fossilis,,,,Grunow,1710,1.5,11,0.2
+USGS_14206241,20200722,Nitzschia inconspicua ,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,inconspicua,,,,Grunow,103,0.09,23,0.3
+USGS_14206241,20200722,Nitzschia palea ,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,palea,,,,(K》z.) W. Sm.,912,0.8,11,0.2
+USGS_14206241,20200722,Nitzschia recta ,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,recta,,,,Hantzsch,5676,4.99,6,0.1
+USGS_14206241,20200722,Plagioselmis minuta var. nannoplanctica,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Plagioselmis,minuta,,nannoplanctica,,Skuja,760,0.67,23,0.3
+USGS_14206241,20200722,Pseudanabaena  ,Cyanophyta,Cyanophyceae,Nostocales,Nostocaceae,Pseudanabaena,,,,,Lauterborn,191,0.17,68,1
+USGS_14206241,20200722,Pseudanabaena limnetica ,Cyanophyta,Cyanophyceae,Nostocales,Nostocaceae,Pseudanabaena,limnetica,,,,Lemmermann,848,0.75,121,1.7
+USGS_14206241,20200722,Scenedesmus acutus ,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Scenedesmus,acutus,,,,Hortobagyi 1941,61,0.05,23,0.3
+USGS_14206241,20200722,Scenedesmus opoliensis var. carinatus,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Scenedesmus,opoliensis,,carinatus,,Lemmermann,383,0.34,45,0.6
+USGS_14206241,20200722,Sphaerocystis schroeteri ,Chlorophyta,Chlorophyceae,Tetrasporales,Palmellopsidaceae,Sphaerocystis,schroeteri,,,,Chodat,82,0.07,91,1.3
+USGS_14206241,20200722,Synechococcus elongatus ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,elongatus,,,,Nageli,85,0.07,45,0.6
+USGS_14206241,20200722,Synechococcus sp. 1 ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,sp. 1,,,< 1um ovoid,Nageli,752,0.66,1871,26.8
+USGS_14206241,20200722,Synechocystis  ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechocystis,,,,>=2 um spherical,n/a,142,0.13,34,0.5
+USGS_14206241,20200722,Synechocystis  ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechocystis,,,,>1 um spherical,n/a,842,0.74,283,4.1
+USGS_14206241,20200722,Tetraedron muticum ,Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,Tetraedron,muticum,,,,(A. Braun) Hansgirg,36,0.03,11,0.2
+USGS_14206241,20200722,Tetrastrum glabrum ,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Tetrastrum,glabrum,,,,(Roll) Ahlstrom and Tiffany,473,0.42,23,0.3
+USGS_452355122470500,20190618,Aphanothece nidulans,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Aphanothece,nidulans,,,,P. Richter,712,0.06,680,1.4
+USGS_452355122470500,20190618,Aulacoseira granulata,Bacillariophyta,Coscinodiscophyceae,Aulacoseirales,Aulacoseriaceae,Aulacoseira,granulata,,,straight,(Ehrenberg) Simonsen,41868,3.49,18,0.04
+USGS_452355122470500,20190618,Aulacoseira pusilla,Bacillariophyta,Coscinodiscophyceae,Aulacoseirales,Aulacoseriaceae,Aulacoseira,pusilla,,,,(Ehrenb.) Simonsen,3326,0.28,28,0.1
+USGS_452355122470500,20190618,Chlamydomonas spx,Chlorophyta,Chlorophyceae,Volvocales,Chlamydomonadaceae,Chlamydomonas,,,,,Ehrenberg,27571,2.3,340,0.7
+USGS_452355122470500,20190618,Chlorococcaceae (unk - > 1 um ovoid),Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,> 1 um ovoid,(Brandt) Beijerinck,988,0.08,170,0.3
+USGS_452355122470500,20190618,Chlorococcaceae (unk - 2-9.9 um spherical),Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,2-9.9 um spherical,n/a,32606,2.72,4847,9.7
+USGS_452355122470500,20190618,Chroococcaceae (unk - <1 um spherical),Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,,,,,<1 um spherical,n/a,3420,0.28,12757,25.4
+USGS_452355122470500,20190618,Chrysophyceae (unk),Chrysophyta,Chrysophyceae,,,,,,,,Cienkowski,50914,4.24,17009,33.9
+USGS_452355122470500,20190618,Cryptomonas erosa,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Cryptomonas,erosa,,,,Ehrenberg,140760,11.72,283,0.6
+USGS_452355122470500,20190618,Cyclotella atomus,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,atomus,,,,Hust.,724487,60.33,6463,12.9
+USGS_452355122470500,20190618,Cyclotella meneghiniana,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,meneghiniana,,,,Kutzing,9746,0.81,113,0.2
+USGS_452355122470500,20190618,Cyclotella pseudostelligera,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,pseudostelligera,,,,(Hustedt) Houk and Klee,2462,0.21,57,0.1
+USGS_452355122470500,20190618,Cyclotella sp. 1,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,sp. 1,,,,(Kutzing) de Brebisson,11781,0.98,510,1
+USGS_452355122470500,20190618,Desmodesmus denticulatus,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Desmodesmus,denticulatus,,,,Lagerhiem,2365,0.2,56,0.1
+USGS_452355122470500,20190618,Gomphonema spx,Bacillariophyta,Bacillariophyceae,Cymbellales,Gomphonemataceae,Gomphonema,,,,,C. Agardh,4469,0.37,57,0.1
+USGS_452355122470500,20190618,Gymnodinium sp. 1,Pyrrhophyta,Dinophyceae,Gymnodinales,Gymnodiniaceae,Gymnodinium,sp. 1,,,,Stein,66876,5.57,57,0.1
+USGS_452355122470500,20190618,Lagerheimia genevensis,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Lagerheimia,genevensis,,,,(Chodat) Chodat 1895,7042,0.59,283,0.6
+USGS_452355122470500,20190618,Monoraphidium arcuatum,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,arcuatum,,,monoraphidiod,(Corda)  Ralfs,2878,0.24,170,0.3
+USGS_452355122470500,20190618,Monoraphidium capricornutum,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,capricornutum,,,,(Printz) Nygaard,15863,1.32,2041,4.1
+USGS_452355122470500,20190618,Monoraphidium griffithii,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,griffithii,,,straight,(Corda)  Ralfs,1324,0.11,14,0.03
+USGS_452355122470500,20190618,Navicula cf. lacunolaciniata,Bacillariophyta,Bacillariophyceae,Naviculales,Naviculaceae,Navicula,cf. lacunolaciniata,,,,Lange-Bertalot & Bonik,1459,0.12,57,0.1
+USGS_452355122470500,20190618,Nitzschia acicularis,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,acicularis,,,,(Kutzing) W. Smith,2661,0.22,14,0.03
+USGS_452355122470500,20190618,Nitzschia gracilis,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,gracilis,,,,Hantzsch,2661,0.22,14,0.03
+USGS_452355122470500,20190618,Oocystis parva,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Oocystis,parva,,,,West & West,1945,0.16,57,0.1
+USGS_452355122470500,20190618,Polygoniochloris circularis,Chrysophyta,Chrysophyceae,Mischococcales,Pleurochlororidaceae,Polygoniochloris,circularis,,,, Lemmermann,9240,0.77,57,0.1
+USGS_452355122470500,20190618,Pyramichlamys dissecta,Chlorophyta,Chlorophyceae,Volvocales,Chlamydomonadaceae,Pyramichlamys,dissecta,,,,(Tiffana) Ettl,23749,1.98,57,0.1
+USGS_452355122470500,20190618,Schroederia judayi,Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,Schroederia,judayi,,,,G. M. Smith,4339,0.36,283,0.6
+USGS_452355122470500,20190618,Synechococcus sp. 1 < 1um ovoid,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,sp. 1,,,< 1um ovoid,Nageli,1368,0.11,3402,6.8
+USGS_452355122470500,20190618,Tetrastrum glabrum,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Tetrastrum,glabrum,,,,(Roll) Ahlstrom and Tiffany,473,0.04,227,0.5
+USGS_452355122470500,20190618,Trachelomonas spx,Euglenophyta,Euglenophyceae,Euglenales,Euglenaceae,Trachelomonas,,,,,Ehrenberg,1459,0.12,57,0.1
+USGS_452355122470500,20190627,Chlamydomonas spx,Chlorophyta,Chlorophyceae,Volvocales,Chlamydomonadaceae,Chlamydomonas,,,,,Ehrenberg,925,0.2,57,0.2
+USGS_452355122470500,20190627,Chlorococcaceae (unk - > 1 um ovoid),Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,> 1 um ovoid,(Brandt) Beijerinck,243,0.05,57,0.2
+USGS_452355122470500,20190627,Chlorococcaceae (unk - 2-9.9 um spherical),Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,2-9.9 um spherical,n/a,2808,0.62,567,1.8
+USGS_452355122470500,20190627,Chroococcaceae (unk - <1 um spherical),Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,,,,,<1 um spherical,n/a,4104,0.9,15308,47.4
+USGS_452355122470500,20190627,Chrysochromulina parva,Haptophyta,Prymnesiophyceae,Prymnesiales,Chromulinaceae,Chrysochromulina,parva,,,,Lackey,11523,2.54,5953,18.4
+USGS_452355122470500,20190627,Chrysophyceae (unk),Chrysophyta,Chrysophyceae,,,,,,,,Cienkowski,3298,0.73,2211,6.9
+USGS_452355122470500,20190627,Cyclostephanos invisitatus,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclostephanos,invisitatus,,,,"(M. H. Hohn & Hellerm.) Theriot, Stoermer & Hakansson",19698,4.33,57,0.2
+USGS_452355122470500,20190627,Cyclotella atomus,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,atomus,,,,Hust.,301852,66.43,4592,14.2
+USGS_452355122470500,20190627,Cyclotella comensis,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,comensis,,,,Grunow,2462,0.54,57,0.2
+USGS_452355122470500,20190627,Gomphonema spx,Bacillariophyta,Bacillariophyceae,Cymbellales,Gomphonemataceae,Gomphonema,,,,,C. Agardh,74880,16.48,57,0.2
+USGS_452355122470500,20190627,Gyrosigma spenceri,Bacillariophyta,Bacillariophyceae,Naviculales,Pleurosigmataceae,Gyrosigma,spenceri,,,,(W. Smith) Cleve,5235,1.15,1,0
+USGS_452355122470500,20190627,Lagerheimia quadriseta,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Lagerheimia,quadriseta,,,,(Lemmermann)  G.M. Smith,1459,0.32,57,0.2
+USGS_452355122470500,20190627,Monoraphidium arcuatum,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,arcuatum,,,monoraphidiod,(Corda)  Ralfs,4175,0.92,170,0.5
+USGS_452355122470500,20190627,Monoraphidium capricornutum,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,capricornutum,,,,(Printz) Nygaard,2203,0.48,283,0.9
+USGS_452355122470500,20190627,Mucidosphaerium pulchellum,Chlorophyta,Chlorophyceae,Chlorococcales,Dictyosphaeriaceae,Mucidosphaerium,pulchellum,,,,"C.Bock, Proschold & Krienitz, 2011",633,0.14,510,1.6
+USGS_452355122470500,20190627,Nitzschia acicularis,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,acicularis,,,,(Kutzing) W. Smith,456,0.1,57,0.2
+USGS_452355122470500,20190627,Nitzschia recta,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,recta,,,,Hantzsch,4434,0.98,14,0.04
+USGS_452355122470500,20190627,Plagioselmis minuta var. nannoplanctica,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Rhodomonas,minuta,,nannoplanctica,,Skuja,3800,0.84,113,0.4
+USGS_452355122470500,20190627,Scenedesmus abundans,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Scenedesmus,abundans,,,,(Kirchn.) Chodat,2918,0.64,227,0.7
+USGS_452355122470500,20190627,Scenedesmus bijuga,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Scenedesmus,bijuga,,,,(Turpin) Lagerh.,3040,0.67,227,0.7
+USGS_452355122470500,20190627,Schroederia judayi,Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,Schroederia,judayi,,,,G. M. Smith,850,0.19,57,0.2
+USGS_452355122470500,20190627,Synechococcus elongatus,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,elongatus,,,,Nageli,178,0.04,170,0.5
+USGS_452355122470500,20190627,Synechococcus sp. 1 < 1um ovoid,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,sp. 1,,,< 1um ovoid,Nageli,410,0.09,1021,3.2
+USGS_452355122470500,20190627,Synechocystis (unk - >1 um spherical),Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechocystis,,,,>1 um spherical,n/a,398,0.09,227,0.7
+USGS_452355122470500,20190627,Tetrastrum glabrum,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Tetrastrum,glabrum,,,,(Roll) Ahlstrom and Tiffany,2432,0.54,227,0.7
+USGS_452355122470500,20190709,Chlorococcaceae (unk - 2-9.9 um spherical),Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,2-9.9 um spherical,n/a,4155,1.65,255,1.8
+USGS_452355122470500,20190709,Chroococcaceae (unk - <1 um spherical),Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,,,,,<1 um spherical,n/a,1710,0.68,6378,45.5
+USGS_452355122470500,20190709,Chrysococcus minutus,Chrysophyta,Chrysophyceae,Chromalinales,Chrysococcaceae,Chrysococcus,minutus,,,,(Fritsch) Nygaard,88,0.03,21,0.2
+USGS_452355122470500,20190709,Chrysophyceae (unk),Chrysophyta,Chrysophyceae,,,,,,,,Cienkowski,3108,1.23,1021,7.3
+USGS_452355122470500,20190709,Cryptomonas erosa,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Cryptomonas,erosa,,,,Ehrenberg,14722,5.83,11,0.1
+USGS_452355122470500,20190709,Cyclostephanos invisitatus,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclostephanos,invisitatus,,,,"(M. H. Hohn & Hellerm.) Theriot, Stoermer & Hakansson",34198,13.54,21,0.2
+USGS_452355122470500,20190709,Cyclotella atomus,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,atomus,,,,Hust.,107654,42.63,1616,11.5
+USGS_452355122470500,20190709,Cyclotella sp. 1,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,sp. 1,,,,(Kutzing) de Brebisson,2189,0.87,21,0.2
+USGS_452355122470500,20190709,Kephyrion spirale,Chrysophyta,Chrysophyceae,Chromalinales,Chrysococcaceae,Kephyrion,spirale,,,,(Lackey) Conrad,205,0.08,21,0.2
+USGS_452355122470500,20190709,Lindavia intermedia,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Lindavia,intermedia,,,,(Manguin ex Kociolek and Reviers) Nakov et al. ex Daniels et al. 2016,57471,22.76,11,0.1
+USGS_452355122470500,20190709,Miscellaneous (unk - Microflagellate),Miscellaneous,,,,,,,,microflagellate,n/a,3571,1.41,64,0.5
+USGS_452355122470500,20190709,Monoraphidium capricornutum,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,capricornutum,,,,(Printz) Nygaard,1652,0.65,213,1.5
+USGS_452355122470500,20190709,Mucidosphaerium pulchellum,Chlorophyta,Chlorophyceae,Chlorococcales,Dictyosphaeriaceae,Mucidosphaerium,pulchellum,,,,"C.Bock, Proschold & Krienitz, 2011",961,0.38,397,2.8
+USGS_452355122470500,20190709,Navicula cf. lacunolaciniata,Bacillariophyta,Bacillariophyceae,Naviculales,Naviculaceae,Navicula,cf. lacunolaciniata,,,,Lange-Bertalot & Bonik,778,0.31,43,0.3
+USGS_452355122470500,20190709,Plagioselmis minuta var. nannoplanctica,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Rhodomonas,minuta,,nannoplanctica,,Skuja,2137,0.85,64,0.5
+USGS_452355122470500,20190709,Pseudostaurosira brevistriata,Bacillariophyta,Fragilariophyceae,Fragilariales,Fragilariaceae,Pseudostaurosira,brevistriata,,,,(Grunow in Van Heurck) Williams & Round 1987,935,0.37,5,0.04
+USGS_452355122470500,20190709,Schroederia judayi,Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,Schroederia,judayi,,,,G. M. Smith,638,0.25,43,0.3
+USGS_452355122470500,20190709,Skeletonema potamos,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Skeletonemaceae,Skeletonema,potamos,,,,(Weber) Hasle in Hasle & Evensen,14534,5.76,128,0.9
+USGS_452355122470500,20190709,Sphaerocystis schroeteri,Chlorophyta,Chlorophyceae,Tetrasporales,Palmellopsidaceae,Sphaerocystis,schroeteri,,,,Chodat,365,0.14,170,1.2
+USGS_452355122470500,20190709,Synechococcus sp. 1 < 1um ovoid,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,sp. 1,,,< 1um ovoid,Nageli,1411,0.56,3508,25
+USGS_452355122470500,20190709,Synechocystis (unk - >1 um spherical),Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechocystis,,,,>1 um spherical,n/a,37,0.01,21,0.2
+USGS_452355122470500,20190716,Chlamydomonas spx,Chlorophyta,Chlorophyceae,Volvocales,Chlamydomonadaceae,Chlamydomonas,,,,,Ehrenberg,11833,2.67,128,0.9
+USGS_452355122470500,20190716,Chlorococcaceae (unk - 2-9.9 um spherical),Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,2-9.9 um spherical,n/a,3459,0.78,510,3.5
+USGS_452355122470500,20190716,Chroococcaceae (unk - <1 um spherical),Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,,,,,<1 um spherical,n/a,2223,0.5,8292,56.5
+USGS_452355122470500,20190716,Chrysophyceae (unk),Chrysophyta,Chrysophyceae,,,,,,,,Cienkowski,4847,1.09,1913,13
+USGS_452355122470500,20190716,Cyclostephanos invisitatus,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclostephanos,invisitatus,,,,"(M. H. Hohn & Hellerm.) Theriot, Stoermer & Hakansson",14774,3.33,43,0.3
+USGS_452355122470500,20190716,Cyclotella atomus,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,atomus,,,,Hust.,326841,73.75,2849,19.4
+USGS_452355122470500,20190716,Cyclotella meneghiniana >8 um,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,meneghiniana,,,>8 um,n/a,11408,2.57,11,0.1
+USGS_452355122470500,20190716,Cyclotella sp. 1,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,sp. 1,,,,(Kutzing) de Brebisson,547,0.12,43,0.3
+USGS_452355122470500,20190716,Fragilaria filiformis,Bacillariophyta,Fragilariophyceae,Fragilariales,Fragilariaceae,Fragilaria,filiformis,,,,Grunow,3811,0.86,11,0.1
+USGS_452355122470500,20190716,Miscellaneous (unk - Microflagellate),Miscellaneous,,,,,,,,microflagellate,n/a,1368,0.31,43,0.3
+USGS_452355122470500,20190716,Monomastix minuta,Chlorophyta,Prasinophyceae,Prasinocladales,Pedinomonadaceae,Monomastix,minuta,,,,n/a,57,0.01,43,0.3
+USGS_452355122470500,20190716,Monoraphidium arcuatum,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,arcuatum,,,monoraphidiod,(Corda)  Ralfs,209,0.05,11,0.1
+USGS_452355122470500,20190716,Monoraphidium capricornutum,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,capricornutum,,,,(Printz) Nygaard,330,0.07,43,0.3
+USGS_452355122470500,20190716,Mucidosphaerium pulchellum,Chlorophyta,Chlorophyceae,Chlorococcales,Dictyosphaeriaceae,Mucidosphaerium,pulchellum,,,,"C.Bock, Proschold & Krienitz, 2011",1036,0.23,340,2.3
+USGS_452355122470500,20190716,Nitzschia acicularis,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,acicularis,,,,(Kutzing) W. Smith,449,0.1,11,0.1
+USGS_452355122470500,20190716,Nitzschia gracilis,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,gracilis,,,,Hantzsch,38302,8.64,43,0.3
+USGS_452355122470500,20190716,Nitzschia palea,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,palea,,,,(K》z.) W. Sm.,3557,0.8,43,0.3
+USGS_452355122470500,20190716,Plagioselmis minuta var. nannoplanctica,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Rhodomonas,minuta,,nannoplanctica,,Skuja,4275,0.96,128,0.9
+USGS_452355122470500,20190716,Skeletonema potamos,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Skeletonemaceae,Skeletonema,potamos,,,,(Weber) Hasle in Hasle & Evensen,13748,3.1,85,0.6
+USGS_452355122470500,20190716,Synechococcus elongatus,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,elongatus,,,,Nageli,107,0.02,85,0.6
+USGS_452355122470500,20200729,Aulacoseira pusilla ,Bacillariophyta,Coscinodiscophyceae,Aulacoseirales,Aulacoseriaceae,Aulacoseira,pusilla,,,,(Ehrenb.) Simonsen,9578,0.55,42,0.1
+USGS_452355122470500,20200729,Chlamydomonas  ,Chlorophyta,Chlorophyceae,Volvocales,Chlamydomonadaceae,Chlamydomonas,,,,,Ehrenberg,23995,1.38,408,1.4
+USGS_452355122470500,20200729,Chlorococcaceae,Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,2-9.9 um spherical,n/a,20283,1.17,1735,5.9
+USGS_452355122470500,20200729,Chroococcaceae,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,,,,,<1 um spherical,n/a,2326,0.13,8674,29.7
+USGS_452355122470500,20200729,Chrysochromulina parva ,Haptophyta,Prymnesiophyceae,Prymnesiales,Chromulinaceae,Chrysochromulina,parva,,,,Lackey,1642,0.09,51,0.2
+USGS_452355122470500,20200729,Chrysococcus minutus ,Chrysophyta,Chrysophyceae,Chromalinales,Chrysococcaceae,Chrysococcus,minutus,,,,(Fritsch) Nygaard,256,0.01,8,0.03
+USGS_452355122470500,20200729,Chrysophyceae,Chrysophyta,Chrysophyceae,,,,,,,,Cienkowski,62,0,51,0.2
+USGS_452355122470500,20200729,Cryptomonas erosa ,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Cryptomonas,erosa,,,,Ehrenberg,167393,9.65,306,1
+USGS_452355122470500,20200729,Cyanogranis ferruginea ,Cyanophyta,Cyanophyceae,Chroococcales,Synechococcaceae,Cyanogranis,ferruginea,,,,Hindak,164,0.01,408,1.4
+USGS_452355122470500,20200729,Cyclotella atomus ,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,atomus,,,,Hust.,55097,3.18,1429,4.9
+USGS_452355122470500,20200729,Cyclotella ocellata ,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,ocellata,,,,Pant.,5253,0.3,51,0.2
+USGS_452355122470500,20200729,Dimorphococcus lunatus ,Chlorophyta,Chlorophyceae,Chlorococcales,Dictyosphaeriaceae,Dimorphococcus,lunatus,,,,A. Braun,426,0.02,34,0.1
+USGS_452355122470500,20200729,Lagerheimia genevensis ,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Lagerheimia,genevensis,,,,(Chodat) Chodat 1895,3940,0.23,153,0.5
+USGS_452355122470500,20200729,Monomastix minuta ,Chlorophyta,Prasinophyceae,Prasinocladales,Pedinomonadaceae,Monomastix,minuta,,,,n/a,1806,0.1,153,0.5
+USGS_452355122470500,20200729,Monoraphidium arcuatum ,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,arcuatum,,,monoraphidiod,(Corda)  Ralfs,1850,0.11,102,0.3
+USGS_452355122470500,20200729,Monoraphidium capricornutum ,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,capricornutum,,,,(Printz) Nygaard,6742,0.39,867,3
+USGS_452355122470500,20200729,Monoraphidium griffithii ,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,griffithii,,,straight,(Corda)  Ralfs,765,0.04,51,0.2
+USGS_452355122470500,20200729,Mucidosphaerium pulchellum ,Chlorophyta,Chlorophyceae,Chlorococcales,Dictyosphaeriaceae,Mucidosphaerium,pulchellum,,,,"C.Bock, Proschold & Krienitz, 2011",1546,0.09,612,2.1
+USGS_452355122470500,20200729,Navicula cryptotenella ,Bacillariophyta,Bacillariophyceae,Naviculales,Naviculaceae,Navicula,cryptotenella,,,,Lange-Bert.,5643,0.33,51,0.2
+USGS_452355122470500,20200729,Plagioselmis minuta var. nannoplanctica,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Plagioselmis,minuta,,nannoplanctica,,Skuja,8550,0.49,255,0.9
+USGS_452355122470500,20200729,Pyramichlamys dissecta ,Chlorophyta,Chlorophyceae,Volvocales,Chlamydomonadaceae,Pyramichlamys,dissecta,,,,(Tiffana) Ettl,1367926,78.84,3266,11.2
+USGS_452355122470500,20200729,Rhoicosphenia curvata ,Bacillariophyta,Bacillariophyceae,Cymbellales,Rhoicospheniaceae,Rhoicosphenia,curvata,,,,(kutzing) Grunow,19103,1.1,51,0.2
+USGS_452355122470500,20200729,Scenedesmus bijuga ,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Scenedesmus,bijuga,,,,(Turpin) Lagerh.,985,0.06,102,0.3
+USGS_452355122470500,20200729,Scenedesmus serratus ,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Scenedesmus,serratus,,,,(Corda) Bohlin,513,0.03,102,0.3
+USGS_452355122470500,20200729,Skeletonema potamos ,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Skeletonemaceae,Skeletonema,potamos,,,,(Weber) Hasle in Hasle & Evensen,11162,0.64,204,0.7
+USGS_452355122470500,20200729,Spermatozopsis exsultans ,Chlorophyta,Chlorophyceae,Volvocales,Dunaliellaceae,Spermatozopsis,exsultans,,,,n/a,525,0.03,51,0.2
+USGS_452355122470500,20200729,Sphaerocystis schroeteri ,Chlorophyta,Chlorophyceae,Tetrasporales,Palmellopsidaceae,Sphaerocystis,schroeteri,,,,Chodat,2020,0.12,195,0.7
+USGS_452355122470500,20200729,Synechococcus sp. 1 ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,sp. 1,,,< 1um ovoid,Nageli,1641,0.09,4082,14
+USGS_452355122470500,20200729,Synechocystis  ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechocystis,,,,>1 um spherical,n/a,9839,0.57,5613,19.2
+USGS_452355122470500,20200729,Uroglena  ,Chrysophyta,Chrysophyceae,Ochromonadales,Ochromonadaceae,Uroglena,,,,,Calkins,4104,0.24,102,0.3
+USGS_14207200,20190618,Aulacoseira granulata,Bacillariophyta,Coscinodiscophyceae,Aulacoseirales,Aulacoseriaceae,Aulacoseira,granulata,,,straight,(Ehrenberg) Simonsen,1439,0.78,3,0.04
+USGS_14207200,20190618,Chlamydomonas spx,Chlorophyta,Chlorophyceae,Volvocales,Chlamydomonadaceae,Chlamydomonas,,,,,Ehrenberg,5204,2.81,31,0.4
+USGS_14207200,20190618,Chlorococcaceae (unk - 2-9.9 um spherical),Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,2-9.9 um spherical,n/a,230,0.12,107,1.5
+USGS_14207200,20190618,Chlorogonium spx,Chlorophyta,Chlorophyceae,Volvocales,Chlamydomonadaceae,Chlorogonium,,,,,Dang.,886,0.48,15,0.2
+USGS_14207200,20190618,Chroococcaceae (unk - <1 um spherical),Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,,,,,<1 um spherical,n/a,328,0.18,1225,16.9
+USGS_14207200,20190618,Chrysochromulina parva,Haptophyta,Prymnesiophyceae,Prymnesiales,Chromulinaceae,Chrysochromulina,parva,,,,Lackey,493,0.27,15,0.2
+USGS_14207200,20190618,Chrysococcus minutus,Chrysophyta,Chrysophyceae,Chromalinales,Chrysococcaceae,Chrysococcus,minutus,,,,(Fritsch) Nygaard,256,0.14,8,0.1
+USGS_14207200,20190618,Chrysophyceae (unk),Chrysophyta,Chrysophyceae,,,,,,,,Cienkowski,2187,1.18,2449,33.7
+USGS_14207200,20190618,Cryptomonas erosa,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Cryptomonas,erosa,,,,Ehrenberg,35894,19.39,92,1.3
+USGS_14207200,20190618,Cyclotella atomus,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,atomus,,,,Hust.,80028,43.23,2334,32.2
+USGS_14207200,20190618,Cyclotella meneghiniana >8 um,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,meneghiniana,,,>8 um,n/a,21077,11.39,31,0.4
+USGS_14207200,20190618,Lagerheimia genevensis,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Lagerheimia,genevensis,,,,(Chodat) Chodat 1895,985,0.53,46,0.6
+USGS_14207200,20190618,Monoraphidium arcuatum,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,arcuatum,,,monoraphidiod,(Corda)  Ralfs,646,0.35,31,0.4
+USGS_14207200,20190618,Monoraphidium capricornutum,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,capricornutum,,,,(Printz) Nygaard,1071,0.58,138,1.9
+USGS_14207200,20190618,Mucidosphaerium pulchellum,Chlorophyta,Chlorophyceae,Chlorococcales,Dictyosphaeriaceae,Mucidosphaerium,pulchellum,,,,"C.Bock, Proschold & Krienitz, 2011",541,0.29,92,1.3
+USGS_14207200,20190618,Nitzschia gracilis,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,gracilis,,,,Hantzsch,5757,3.11,1,0.01
+USGS_14207200,20190618,Oocystis pusilla,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Oocystis,pusilla,,,,Hansgirg,92,0.05,61,0.8
+USGS_14207200,20190618,Plagioselmis minuta var. nannoplanctica,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Rhodomonas,minuta,,nannoplanctica,,Skuja,513,0.28,15,0.2
+USGS_14207200,20190618,Skeletonema potamos,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Skeletonemaceae,Skeletonema,potamos,,,,(Weber) Hasle in Hasle & Evensen,23324,12.6,230,3.2
+USGS_14207200,20190618,Synechococcus sp. 1 < 1um ovoid,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,sp. 1,,,< 1um ovoid,Nageli,123,0.07,306,4.2
+USGS_14207200,20190618,Synura spx,Chrysophyta,Chrysophyceae,Ochromonadales,Synuraceae,Synura,,,,,Ehrenberg,4046,2.19,31,0.4
+USGS_14207200,20200801,Chlamydomonas  ,Chlorophyta,Chlorophyceae,Volvocales,Chlamydomonadaceae,Chlamydomonas,,,,,Ehrenberg,28293,1.43,425,1.3
+USGS_14207200,20200801,Chlorococcaceae,Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,2-9.9 um spherical,n/a,20975,1.06,638,2
+USGS_14207200,20200801,Chroococcaceae,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,,,,,<1 um spherical,n/a,2736,0.14,10205,31.6
+USGS_14207200,20200801,Chrysochromulina parva ,Haptophyta,Prymnesiophyceae,Prymnesiales,Chromulinaceae,Chrysochromulina,parva,,,,Lackey,1368,0.07,43,0.1
+USGS_14207200,20200801,Chrysophyceae,Chrysophyta,Chrysophyceae,,,,,,,,Cienkowski,38032,1.93,2679,8.3
+USGS_14207200,20200801,Cryptomonas erosa ,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Cryptomonas,erosa,,,,Ehrenberg,58346,2.96,113,0.3
+USGS_14207200,20200801,Cyanogranis ferruginea ,Cyanophyta,Cyanophyceae,Chroococcales,Synechococcaceae,Cyanogranis,ferruginea,,,,Hindak,51,0,128,0.4
+USGS_14207200,20200801,Cyclotella atomus ,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,atomus,,,,Hust.,34260,1.74,765,2.4
+USGS_14207200,20200801,Monoraphidium capricornutum ,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,capricornutum,,,,(Printz) Nygaard,991,0.05,128,0.4
+USGS_14207200,20200801,Mucidosphaerium pulchellum ,Chlorophyta,Chlorophyceae,Chlorococcales,Dictyosphaeriaceae,Mucidosphaerium,pulchellum,,,,"C.Bock, Proschold & Krienitz, 2011",82,0,43,0.1
+USGS_14207200,20200801,Plagioselmis minuta var. nannoplanctica,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Plagioselmis,minuta,,nannoplanctica,,Skuja,2850,0.14,85,0.3
+USGS_14207200,20200801,Pyramichlamys dissecta ,Chlorophyta,Chlorophyceae,Volvocales,Chlamydomonadaceae,Pyramichlamys,dissecta,,,,(Tiffana) Ettl,1745530,88.5,4167,12.9
+USGS_14207200,20200801,Skeletonema potamos ,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Skeletonemaceae,Skeletonema,potamos,,,,(Weber) Hasle in Hasle & Evensen,7660,0.39,128,0.4
+USGS_14207200,20200801,Spermatozopsis exsultans ,Chlorophyta,Chlorophyceae,Volvocales,Dunaliellaceae,Spermatozopsis,exsultans,,,,n/a,6840,0.35,425,1.3
+USGS_14207200,20200801,Synechococcus elongatus ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,elongatus,,,,Nageli,1603,0.08,850,2.6
+USGS_14207200,20200801,Synechococcus sp. 1 ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,sp. 1,,,< 1um ovoid,Nageli,2223,0.11,5528,17.1
+USGS_14207200,20200801,Synechocystis  ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechocystis,,,,>1 um spherical,n/a,10436,0.53,5953,18.4
+USGS_14207200,20200801,Ulnaria ulna ,Bacillariophyta,Fragilariophyceae,Fragilariales,Fragilariaceae,Ulnaria,ulna,,,,(Nitzsch) Ehrenb.,7600,0.39,1,0
+USGS_14207200,20200801,Uroglena  ,Chrysophyta,Chrysophyceae,Ochromonadales,Ochromonadaceae,Uroglena,,,,,Calkins,2381,0.12,43,0.1
+USGS_14206694,20190618,Achnanthidium minutissima,Bacillariophyta,Bacillariophyceae,Achnanthales,Achnanthaceae,Achnanthidium,minutissima,,,,Kutzing,569,1.11,13,0.4
+USGS_14206694,20190618,Chlamydomonas spx,Chlorophyta,Chlorophyceae,Volvocales,Chlamydomonadaceae,Chlamydomonas,,,,,Ehrenberg,8980,17.51,25,0.8
+USGS_14206694,20190618,Chlorococcaceae (unk - > 1 um ovoid),Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,> 1 um ovoid,(Brandt) Beijerinck,81,0.16,25,0.8
+USGS_14206694,20190618,Chlorococcaceae (unk - 2-9.9 um spherical),Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,2-9.9 um spherical,n/a,1966,3.83,139,4.7
+USGS_14206694,20190618,Chroococcaceae (unk - <1 um spherical),Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,,,,,<1 um spherical,n/a,342,0.67,1276,42.8
+USGS_14206694,20190618,Chrysochromulina parva,Haptophyta,Prymnesiophyceae,Prymnesiales,Chromulinaceae,Chrysochromulina,parva,,,,Lackey,813,1.59,25,0.8
+USGS_14206694,20190618,Chrysophyceae (unk),Chrysophyta,Chrysophyceae,,,,,,,,Cienkowski,759,1.48,306,10.3
+USGS_14206694,20190618,Crucigenia apiculata,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Crucigenia,apiculata,,,,(Lemmermann) Schmidle,366,0.71,51,1.7
+USGS_14206694,20190618,Cryptomonas erosa,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Cryptomonas,erosa,,,,Ehrenberg,2602,5.07,14,0.5
+USGS_14206694,20190618,Cyclostephanos invisitatus,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclostephanos,invisitatus,,,,"(M. H. Hohn & Hellerm.) Theriot, Stoermer & Hakansson",4632,9.03,38,1.3
+USGS_14206694,20190618,Cyclotella atomus,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,atomus,,,,Hust.,6211,12.11,101,3.4
+USGS_14206694,20190618,Cyclotella meneghiniana >8 um,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,meneghiniana,,,>8 um,n/a,7982,15.56,7,0.2
+USGS_14206694,20190618,Cyclotella sp. 1,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,sp. 1,,,,(Kutzing) de Brebisson,10251,19.99,328,11
+USGS_14206694,20190618,Dolichospermum spx,Cyanophyta,Cyanophyceae,Nostocales,Nostocaceae,Dolichospermum,,,,,Ralfs ex BoRnet et flahault,325,0.63,13,0.4
+USGS_14206694,20190618,Lagerheimia genevensis,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Lagerheimia,genevensis,,,,(Chodat) Chodat 1895,271,0.53,13,0.4
+USGS_14206694,20190618,Monoraphidium arcuatum,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,arcuatum,,,monoraphidiod,(Corda)  Ralfs,352,0.69,13,0.4
+USGS_14206694,20190618,Monoraphidium capricornutum,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,capricornutum,,,,(Printz) Nygaard,491,0.96,63,2.1
+USGS_14206694,20190618,Mucidosphaerium pulchellum,Chlorophyta,Chlorophyceae,Chlorococcales,Dictyosphaeriaceae,Mucidosphaerium,pulchellum,,,,"C.Bock, Proschold & Krienitz, 2011",98,0.19,51,1.7
+USGS_14206694,20190618,Nitzschia acicularis,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,acicularis,,,,(Kutzing) W. Smith,229,0.45,13,0.4
+USGS_14206694,20190618,Pinnularia saprophila,Bacillariophyta,Bacillariophyceae,Naviculales,Pinnulariaceae,Pinnularia,saprophila,,,,"Lange-Bert., H.Kobayasi and Krammer 2000",2677,5.22,0,0.01
+USGS_14206694,20190618,Plagioselmis minuta var. nannoplanctica,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Rhodomonas,minuta,,nannoplanctica,,Skuja,423,0.83,13,0.4
+USGS_14206694,20190618,Scenedesmus serratus,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Scenedesmus,serratus,,,,(Corda) Bohlin,30,0.06,7,0.2
+USGS_14206694,20190618,Synechococcus elongatus,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,elongatus,,,,Nageli,13,0.03,13,0.4
+USGS_14206694,20190618,Synechococcus sp. 1 < 1um ovoid,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,sp. 1,,,< 1um ovoid,Nageli,103,0.2,255,8.6
+USGS_14206694,20190618,Synechocystis (unk - >1 um spherical),Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechocystis,,,,>1 um spherical,n/a,221,0.43,126,4.2
+USGS_14206694,20190618,Synechocystis spx >=2 um spherical,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechocystis,,,,>=2 um spherical,n/a,54,0.11,25,0.8
+USGS_14206694,20190618,Tetrastrum staurogeniaeforme,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Tetrastrum,staurogeniaeforme,,,,(Schroeder) Lemm.,449,0.88,28,0.9
+USGS_14206694,20190627,Bacillaria paxillifera,Bacillariophyta,Bacillariophyceae,Bacillariales,Bacillariaceae,Bacillaria,paxillifera,,,,(O.F.M�ller) T.Marsson,30473,41.58,23,2
+USGS_14206694,20190627,Chlorococcaceae (unk - 2-9.9 um spherical),Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,2-9.9 um spherical,n/a,1850,2.52,107,9.5
+USGS_14206694,20190627,Chroococcaceae (unk - <1 um spherical),Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,,,,,<1 um spherical,n/a,82,0.11,306,27.1
+USGS_14206694,20190627,Chrysophyceae (unk),Chrysophyta,Chrysophyceae,,,,,,,,Cienkowski,106,0.14,46,4.1
+USGS_14206694,20190627,Cyclostephanos tholiformis,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclostephanos,tholiformis,,,,Stoermer H�k. & Theriot,3324,4.54,23,2
+USGS_14206694,20190627,Cyclotella atomus,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,atomus,,,,Hust.,7675,10.47,84,7.4
+USGS_14206694,20190627,Cyclotella meneghiniana >8 um,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,meneghiniana,,,>8 um,n/a,19550,26.68,23,2
+USGS_14206694,20190627,Cyclotella sp. 1,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,sp. 1,,,,(Kutzing) de Brebisson,2868,3.91,92,8.1
+USGS_14206694,20190627,Mallomonas spx,Chrysophyta,Chrysophyceae,Ochromonadales,Synuraceae,Mallomonas,,,,,Perty,1313,1.79,8,0.7
+USGS_14206694,20190627,Microcystis aeruginosa,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Microcystis,aeruginosa,,,,Kutzing,513,0.7,15,1.4
+USGS_14206694,20190627,Monoraphidium capricornutum,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,capricornutum,,,,(Printz) Nygaard,416,0.57,54,4.7
+USGS_14206694,20190627,Navicula capitata v. capitata,Bacillariophyta,Bacillariophyceae,Naviculales,Naviculaceae,Navicula,capitata,,capitata,,Ehrenberg,2874,3.92,4,0.4
+USGS_14206694,20190627,Navicula spx,Bacillariophyta,Bacillariophyceae,Naviculales,Naviculaceae,Navicula,,,,,Bory,831,1.13,4,0.4
+USGS_14206694,20190627,Nitzschia inconspicua,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,inconspicua,,,,Grunow,693,0.94,23,2
+USGS_14206694,20190627,Schroederia judayi,Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,Schroederia,judayi,,,,G. M. Smith,80,0.11,4,0.4
+USGS_14206694,20190627,Sphaerocystis schroeteri,Chlorophyta,Chlorophyceae,Tetrasporales,Palmellopsidaceae,Sphaerocystis,schroeteri,,,,Chodat,224,0.31,54,4.7
+USGS_14206694,20190627,Synechococcus sp. 1 < 1um ovoid,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,sp. 1,,,< 1um ovoid,Nageli,92,0.13,230,20.3
+USGS_14206694,20190627,Synechocystis (unk - >1 um spherical),Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechocystis,,,,>1 um spherical,n/a,40,0.05,23,2
+USGS_14206694,20190627,Synechocystis spx >=2 um spherical,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechocystis,,,,>=2 um spherical,n/a,284,0.39,8,0.7
+USGS_14206694,20190716,Aulacoseira pusilla,Bacillariophyta,Coscinodiscophyceae,Aulacoseirales,Aulacoseriaceae,Aulacoseira,pusilla,,,,(Ehrenb.) Simonsen,1994,1.49,15,0.5
+USGS_14206694,20190716,Bitrichia ochridana,Chrysophyta,Chrysophyceae,Hibberdiales,Stylococcaceae,Bitrichia,ochridana,,,,(Fott) Fott,639,0.48,4,0.1
+USGS_14206694,20190716,Chlamydomonas spx,Chlorophyta,Chlorophyceae,Volvocales,Chlamydomonadaceae,Chlamydomonas,,,,,Ehrenberg,2577,1.93,15,0.5
+USGS_14206694,20190716,Chlorococcaceae (unk - > 1 um ovoid),Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,> 1 um ovoid,(Brandt) Beijerinck,591,0.44,8,0.3
+USGS_14206694,20190716,Chlorococcaceae (unk - 2-9.9 um spherical),Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,2-9.9 um spherical,n/a,669,0.5,54,1.8
+USGS_14206694,20190716,Chroococcaceae (unk - <1 um spherical),Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,,,,,<1 um spherical,n/a,451,0.34,1684,56.1
+USGS_14206694,20190716,Chrysophyceae (unk),Chrysophyta,Chrysophyceae,,,,,,,,Cienkowski,18,0.01,15,0.5
+USGS_14206694,20190716,Cyclostephanos tholiformis,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclostephanos,tholiformis,,,,Stoermer H�k. & Theriot,5381,4.03,23,0.8
+USGS_14206694,20190716,Cyclotella atomus,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,atomus,,,,Hust.,50018,37.45,574,19.1
+USGS_14206694,20190716,Cyclotella sp. 1,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,sp. 1,,,,(Kutzing) de Brebisson,5713,4.28,210,7
+USGS_14206694,20190716,Fragilaria elliptica,Bacillariophyta,Fragilariophyceae,Fragilariales,Fragilariaceae,Fragilaria,elliptica,,,,Schumann,751,0.56,15,0.5
+USGS_14206694,20190716,Fragilaria tenera,Bacillariophyta,Fragilariophyceae,Fragilariales,Fragilariaceae,Fragilaria,tenera,,,,W. Sm.,1829,1.37,4,0.1
+USGS_14206694,20190716,Lagerheimia genevensis,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Lagerheimia,genevensis,,,,(Chodat) Chodat 1895,111,0.08,8,0.3
+USGS_14206694,20190716,Lindavia intermedia,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Lindavia,intermedia,,,,(Manguin ex Kociolek and Reviers) Nakov et al. ex Daniels et al. 2016,24046,18.01,8,0.3
+USGS_14206694,20190716,Microcystis aeruginosa,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Microcystis,aeruginosa,,,,Kutzing,1282,0.96,38,1.3
+USGS_14206694,20190716,Monoraphidium capricornutum,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,capricornutum,,,,(Printz) Nygaard,59,0.04,8,0.3
+USGS_14206694,20190716,Monoraphidium convolutus,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,convolutus,,,,Corda,90,0.07,4,0.1
+USGS_14206694,20190716,Mucidosphaerium pulchellum,Chlorophyta,Chlorophyceae,Chlorococcales,Dictyosphaeriaceae,Mucidosphaerium,pulchellum,,,,"C.Bock, Proschold & Krienitz, 2011",95,0.07,23,0.8
+USGS_14206694,20190716,Navicula cf. lacunolaciniata,Bacillariophyta,Bacillariophyceae,Naviculales,Naviculaceae,Navicula,cf. lacunolaciniata,,,,Lange-Bertalot & Bonik,48,0.04,8,0.3
+USGS_14206694,20190716,Navicula lanceolata,Bacillariophyta,Bacillariophyceae,Naviculales,Naviculaceae,Navicula,lanceolata,,,,(C. Agardh) K》z.,21114,15.81,8,0.3
+USGS_14206694,20190716,Nitzschia acicularis,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,acicularis,,,,(Kutzing) W. Smith,851,0.64,4,0.1
+USGS_14206694,20190716,Nitzschia palea,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,palea,,,,(K》z.) W. Sm.,277,0.21,8,0.3
+USGS_14206694,20190716,Nitzschia subacicularis,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,subacicularis,,,,Hust.,194,0.15,8,0.3
+USGS_14206694,20190716,Scenedesmus acutus v. alternans,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Scenedesmus,acutus,alternans,alternans,,Hortobagyi 1941,7879,5.9,31,1
+USGS_14206694,20190716,Scenedesmus intermedius,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Scenedesmus,intermedius,,,,Chodat,460,0.34,31,1
+USGS_14206694,20190716,Stephanodiscus medius,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Stephanodiscus,medius,,,,Hakansson,4223,3.16,8,0.3
+USGS_14206694,20190716,Surirella minuta,Bacillariophyta,Bacillariophyceae,Surirellales,Surirellaceae,Surirella,minuta,,,,Breb. in Kutz.,2075,1.55,4,0.1
+USGS_14206694,20190716,Synechococcus elongatus,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,elongatus,,,,Nageli,8,0.01,8,0.3
+USGS_14206694,20190716,Synechococcus sp. 1 < 1um ovoid,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,sp. 1,,,< 1um ovoid,Nageli,62,0.05,153,5.1
+USGS_14206694,20190716,Synechocystis spx >=2 um spherical,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechocystis,,,,>=2 um spherical,n/a,40,0.03,23,0.8
+USGS_14206694,20200724,Aphanizomenon flos-aquae ,Cyanophyta,Cyanophyceae,Nostocales,Nostocaceae,Aphanizomenon,flos-aquae,,,,(L.) Ralfs,1013,3.3,25,0.8
+USGS_14206694,20200724,Aphanocapsa delicatissima ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Aphanocapsa,delicatissima,,,,West & West,32,0.1,61,1.9
+USGS_14206694,20200724,Aulacoseira granulata ,Bacillariophyta,Coscinodiscophyceae,Aulacoseirales,Aulacoseriaceae,Aulacoseira,granulata,,,straight,(Ehrenberg) Simonsen,2544,8.27,4,0.1
+USGS_14206694,20200724,Chlamydomonas  ,Chlorophyta,Chlorophyceae,Volvocales,Chlamydomonadaceae,Chlamydomonas,,,,,Ehrenberg,616,2,15,0.5
+USGS_14206694,20200724,Chlorococcaceae,Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,2-9.9 um spherical,n/a,877,2.85,107,3.4
+USGS_14206694,20200724,Chlorophyta,Chlorophyta,,,,,,,,microflagellate,n/a,1026,3.34,15,0.5
+USGS_14206694,20200724,Chroococcaceae,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,,,,,<1 um spherical,n/a,113,0.37,421,13.2
+USGS_14206694,20200724,Chrysochromulina parva ,Haptophyta,Prymnesiophyceae,Prymnesiales,Chromulinaceae,Chrysochromulina,parva,,,,Lackey,248,0.81,8,0.3
+USGS_14206694,20200724,Chrysophyceae,Chrysophyta,Chrysophyceae,,,,,,,,Cienkowski,3091,10.05,1110,34.9
+USGS_14206694,20200724,Crucigenia tetrapedia ,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Crucigenia,tetrapedia,,,,(Kirch.) W. West and G. S. West,498,1.62,33,1
+USGS_14206694,20200724,Cyclotella atomus ,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,atomus,,,,Hust.,1440,4.68,31,1
+USGS_14206694,20200724,Cyclotella meneghiniana ,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,meneghiniana,,,>8 um,n/a,5562,18.09,8,0.3
+USGS_14206694,20200724,Microcystis aeruginosa ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Microcystis,aeruginosa,,,,Kutzing,1026,3.34,31,1
+USGS_14206694,20200724,Monoraphidium capricornutum ,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,capricornutum,,,,(Printz) Nygaard,952,3.1,122,3.9
+USGS_14206694,20200724,Nitzschia palea ,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,palea,,,,(K》z.) W. Sm.,4432,14.41,15,0.5
+USGS_14206694,20200724,Plagioselmis minuta var. nannoplanctica,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Plagioselmis,minuta,,nannoplanctica,,Skuja,513,1.67,15,0.5
+USGS_14206694,20200724,Planothidium frequentissimum var. frequentissima,Bacillariophyta,Bacillariophyceae,Achnanthales,Achnanthaceae,Planothidium,frequentissimum,,frequentissima,,Lange-Bertalot,4944,16.08,8,0.3
+USGS_14206694,20200724,Synechococcus elongatus ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,elongatus,,,,Nageli,192,0.63,115,3.6
+USGS_14206694,20200724,Synechococcus leopoliensis ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,leopoliensis,,,,(Racib.) Komarek,192,0.63,153,4.8
+USGS_14206694,20200724,Synechococcus sp. 1 ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,sp. 1,,,< 1um ovoid,Nageli,31,0.1,77,2.4
+USGS_14206694,20200724,Synechocystis  ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechocystis,,,,>1 um spherical,n/a,1409,4.58,804,25.3
+USGS_14206295,20190618,Aulacoseira granulata curled,Bacillariophyta,Coscinodiscophyceae,Aulacoseirales,Aulacoseriaceae,Aulacoseira,granulata,,,curled,(Ehrenberg) Simonsen,12472,38.46,41,1.1
+USGS_14206295,20190618,Chlamydomonas spx,Chlorophyta,Chlorophyceae,Volvocales,Chlamydomonadaceae,Chlamydomonas,,,,,Ehrenberg,1328,4.1,48,1.3
+USGS_14206295,20190618,Chlorococcaceae (unk - 2-9.9 um spherical),Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,2-9.9 um spherical,n/a,522,1.61,67,1.8
+USGS_14206295,20190618,Chroococcaceae (unk - <1 um spherical),Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,,,,,<1 um spherical,n/a,667,2.06,2488,66.2
+USGS_14206295,20190618,Chrysophyceae (unk),Chrysophyta,Chrysophyceae,,,,,,,,Cienkowski,1029,3.17,144,3.8
+USGS_14206295,20190618,Cyclotella pseudostelligera,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,pseudostelligera,,,,(Hustedt) Houk and Klee,1838,5.67,29,0.8
+USGS_14206295,20190618,Cyclotella sp. 1,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,sp. 1,,,,(Kutzing) de Brebisson,2982,9.2,57,1.5
+USGS_14206295,20190618,Dolichospermum circinale,Cyanophyta,Cyanophyceae,Nostocales,Nostocaceae,Dolichospermum,circinale,,,,Rabenhorst,2036,6.28,94,2.5
+USGS_14206295,20190618,Dolichospermum lemmermannii,Cyanophyta,Cyanophyceae,Nostocales,Nostocaceae,Dolichospermum,lemmermannii,,,,P. Richter,277,0.85,19,0.5
+USGS_14206295,20190618,Mallomonas spx,Chrysophyta,Chrysophyceae,Ochromonadales,Synuraceae,Mallomonas,,,,,Perty,246,0.76,10,0.3
+USGS_14206295,20190618,Monomastix minuta,Chlorophyta,Prasinophyceae,Prasinocladales,Pedinomonadaceae,Monomastix,minuta,,,,n/a,24,0.07,10,0.3
+USGS_14206295,20190618,Monoraphidium capricornutum,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,capricornutum,,,,(Printz) Nygaard,74,0.23,10,0.3
+USGS_14206295,20190618,Nitzschia acicularis,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,acicularis,,,,(Kutzing) W. Smith,166,0.51,5,0.1
+USGS_14206295,20190618,Nitzschia recta,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,recta,,,,Hantzsch,5963,18.39,19,0.5
+USGS_14206295,20190618,Planothidium frequentissimum var. frequentissima,Bacillariophyta,Bacillariophyceae,Achnanthales,Achnanthaceae,Planothidium,frequentissimum,,frequentissima,,Lange-Bertalot,333,1.03,5,0.1
+USGS_14206295,20190618,Polygoniochloris circularis,Chrysophyta,Chrysophyceae,Mischococcales,Pleurochlororidaceae,Polygoniochloris,circularis,,,, Lemmermann,1629,5.02,19,0.5
+USGS_14206295,20190618,Scenedesmus bijuga,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Scenedesmus,bijuga,,,,(Turpin) Lagerh.,139,0.43,19,0.5
+USGS_14206295,20190618,Schroederia judayi,Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,Schroederia,judayi,,,,G. M. Smith,100,0.31,5,0.1
+USGS_14206295,20190618,Sphaerocystis schroeteri,Chlorophyta,Chlorophyceae,Tetrasporales,Palmellopsidaceae,Sphaerocystis,schroeteri,,,,Chodat,240,0.74,57,1.5
+USGS_14206295,20190618,Synechococcus elongatus,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,elongatus,,,,Nageli,20,0.06,19,0.5
+USGS_14206295,20190618,Synechococcus sp. 1 < 1um ovoid,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,sp. 1,,,< 1um ovoid,Nageli,231,0.71,574,15.3
+USGS_14206295,20190618,Synechocystis spx >=2 um spherical,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechocystis,,,,>=2 um spherical,n/a,109,0.34,19,0.5
+USGS_14206295,20200723,Aphanocapsa delicatissima ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Aphanocapsa,delicatissima,,,,West & West,20,0.01,38,0.5
+USGS_14206295,20200723,Aulacoseira muzzanensis ,Bacillariophyta,Coscinodiscophyceae,Aulacoseirales,Aulacoseriaceae,Aulacoseira,muzzanensis,,,,(Meister) Krammer,20434,10.98,8,0.1
+USGS_14206295,20200723,Chlorococcaceae,Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,2-9.9 um spherical,n/a,16,0.01,8,0.1
+USGS_14206295,20200723,Chroococcaceae,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,,,,,<1 um spherical,n/a,1190,0.64,4439,55.2
+USGS_14206295,20200723,Chrysophyceae,Chrysophyta,Chrysophyceae,,,,,,,,Cienkowski,9,0.01,8,0.1
+USGS_14206295,20200723,Colonial  ,Chlorophyta,Chlorophyceae,,,Colonial,,,,,n/a,479,0.26,34,0.4
+USGS_14206295,20200723,Crucigenia apiculata ,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Crucigenia,apiculata,,,,(Lemmermann) Schmidle,375,0.2,100,1.2
+USGS_14206295,20200723,Cryptomonas erosa ,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Cryptomonas,erosa,,,,Ehrenberg,2257,1.21,8,0.1
+USGS_14206295,20200723,Cyanogranis ferruginea ,Cyanophyta,Cyanophyceae,Chroococcales,Synechococcaceae,Cyanogranis,ferruginea,,,,Hindak,303,0.16,1125,14
+USGS_14206295,20200723,Cyclotella sp. 1 ,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,sp. 1,,,,(Kutzing) de Brebisson,3257,1.75,61,0.8
+USGS_14206295,20200723,Desmodesmus subspicatus ,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Desmodesmus,subspicatus,,,,Chodat,369,0.2,31,0.4
+USGS_14206295,20200723,Didymogenes anomala ,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Didymogenes,anomala,,,,(Kirchn.) Chodat,18,0.01,15,0.2
+USGS_14206295,20200723,Epithemia turgida ,Bacillariophyta,Bacillariophyceae,Rhopalodiales,Rhopalodiaceae,Epithemia,turgida,,,,(Ehrenb.) K》z.,6806,3.66,0,0
+USGS_14206295,20200723,Gomphonema  ,Bacillariophyta,Bacillariophyceae,Cymbellales,Gomphonemataceae,Gomphonema,,,,,C. Agardh,1389,0.75,4,0.1
+USGS_14206295,20200723,Gonium  ,Chlorophyta,Chlorophyceae,Volvocales,Volvocaceae,Gonium,,,,,Paschcer,3580,1.92,34,0.4
+USGS_14206295,20200723,Lagerheimia genevensis ,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Lagerheimia,genevensis,,,,(Chodat) Chodat 1895,92,0.05,8,0.1
+USGS_14206295,20200723,Lindavia intermedia ,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Lindavia,intermedia,,,,(Manguin ex Kociolek and Reviers) Nakov et al. ex Daniels et al. 2016,9698,5.21,4,0.1
+USGS_14206295,20200723,Merismopedia warmingiana ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Merismopedia,warmingiana,,,,Lagerheim,8,0,31,0.4
+USGS_14206295,20200723,Microcystis aeruginosa ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Microcystis,aeruginosa,,,,Kutzing,513,0.28,15,0.2
+USGS_14206295,20200723,Monoraphidium arcuatum ,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,arcuatum,,,monoraphidiod,(Corda)  Ralfs,207,0.11,15,0.2
+USGS_14206295,20200723,Monoraphidium capricornutum ,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,capricornutum,,,,(Printz) Nygaard,297,0.16,38,0.5
+USGS_14206295,20200723,Mucidosphaerium pulchellum ,Chlorophyta,Chlorophyceae,Chlorococcales,Dictyosphaeriaceae,Mucidosphaerium,pulchellum,,,,"C.Bock, Proschold & Krienitz, 2011",237,0.13,122,1.5
+USGS_14206295,20200723,Navicula  ,Bacillariophyta,Bacillariophyceae,Naviculales,Naviculaceae,Navicula,,,,,Bory,443,0.24,8,0.1
+USGS_14206295,20200723,Oocystis parva ,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Oocystis,parva,,,,West & West,369,0.2,31,0.4
+USGS_14206295,20200723,Pseudanabaena limnetica ,Cyanophyta,Cyanophyceae,Nostocales,Nostocaceae,Pseudanabaena,limnetica,,,,Lemmermann,538,0.29,77,1
+USGS_14206295,20200723,Skeletonema potamos ,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Skeletonemaceae,Skeletonema,potamos,,,,(Weber) Hasle in Hasle & Evensen,788,0.42,15,0.2
+USGS_14206295,20200723,Surirella brebissonii ,Bacillariophyta,Bacillariophyceae,Surirellales,Surirellaceae,Surirella,brebissonii,,,,Krammer & Lange-Bertalot,2770,1.49,8,0.1
+USGS_14206295,20200723,Synechococcus elongatus ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,elongatus,,,,Nageli,29,0.02,8,0.1
+USGS_14206295,20200723,Synechococcus sp. 1 ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,sp. 1,,,< 1um ovoid,Nageli,677,0.36,1684,20.9
+USGS_14206295,20200723,Synechocystis  ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechocystis,,,,>=2 um spherical,n/a,55,0.03,8,0.1
+USGS_14206295,20200723,Tetraedron minimum ,Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,Tetraedron,minimum,,,,(Braun) Hansgirg,60,0.03,8,0.1
+USGS_14206295,20200723,Tetraedron muticum ,Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,Tetraedron,muticum,,,,(A. Braun) Hansgirg,35,0.02,8,0.1
+USGS_14206295,20200723,Tetrastrum heteracanthum ,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Tetrastrum,heteracanthum,,,,(Nordstedt) Chodat,190,0.1,31,0.4
+USGS_14206295,20200723,Tryblionella levidensis ,Bacillariophyta,Bacillariophyceae,Bacillariales,Bacillariaceae,Tryblionella,levidensis,,,,W. Sm.,18467,9.93,8,0.1
+USGS_14206295,20200723,Ulnaria ulna ,Bacillariophyta,Fragilariophyceae,Fragilariales,Fragilariaceae,Ulnaria,ulna,,,,(Nitzsch) Ehrenb.,110040,59.16,8,0.1
+USGS_14207050,20190618,Aulacoseira pusilla,Bacillariophyta,Coscinodiscophyceae,Aulacoseirales,Aulacoseriaceae,Aulacoseira,pusilla,,,,(Ehrenb.) Simonsen,6866,2.71,14,0.1
+USGS_14207050,20190618,Chlamydomonas spx,Chlorophyta,Chlorophyceae,Volvocales,Chlamydomonadaceae,Chlamydomonas,,,,,Ehrenberg,13679,5.4,28,0.2
+USGS_14207050,20190618,Chlorococcaceae (unk - 2-9.9 um spherical),Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,2-9.9 um spherical,n/a,973,0.38,57,0.5
+USGS_14207050,20190618,Chroococcaceae (unk - <1 um spherical),Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,,,,,<1 um spherical,n/a,1824,0.72,6804,59.2
+USGS_14207050,20190618,Chrysococcus minutus,Chrysophyta,Chrysophyceae,Chromalinales,Chrysococcaceae,Chrysococcus,minutus,,,,(Fritsch) Nygaard,462,0.18,28,0.2
+USGS_14207050,20190618,Chrysophyceae (unk),Chrysophyta,Chrysophyceae,,,,,,,,Cienkowski,722,0.29,510,4.4
+USGS_14207050,20190618,Crucigenia crucifera,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Crucigenia,crucifera,,,,(Wolle) Collins,386,0.15,27,0.2
+USGS_14207050,20190618,Cryptomonas erosa,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Cryptomonas,erosa,,,,Ehrenberg,8240,3.26,14,0.1
+USGS_14207050,20190618,Cyclotella atomus,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,atomus,,,,Hust.,164959,65.17,3402,29.6
+USGS_14207050,20190618,Cyclotella meneghiniana,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,meneghiniana,,,,Kutzing,14135,5.58,170,1.5
+USGS_14207050,20190618,Cyclotella meneghiniana >8 um,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,meneghiniana,,,>8 um,n/a,9849,3.89,28,0.2
+USGS_14207050,20190618,Gymnodinium sp. 2,Pyrrhophyta,Dinophyceae,Gymnodinales,Gymnodiniaceae,Gymnodinium,sp. 2,,,,Stein,4120,1.63,7,0.1
+USGS_14207050,20190618,Lagerheimia genevensis,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Lagerheimia,genevensis,,,,(Chodat) Chodat 1895,274,0.11,28,0.2
+USGS_14207050,20190618,Monoraphidium capricornutum,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,capricornutum,,,,(Printz) Nygaard,661,0.26,85,0.7
+USGS_14207050,20190618,Skeletonema potamos,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Skeletonemaceae,Skeletonema,potamos,,,,(Weber) Hasle in Hasle & Evensen,16244,6.42,170,1.5
+USGS_14207050,20190618,Tetrastrum glabrum,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Tetrastrum,glabrum,,,,(Roll) Ahlstrom and Tiffany,547,0.22,113,1
+USGS_14207050,20190618,Ulnaria ulna,Bacillariophyta,Fragilariophyceae,Fragilariales,Fragilariaceae,Ulnaria,ulna,,,,(Nitzsch) Ehrenb.,9162,3.62,1,0.01
+USGS_14207050,20190627,Chlamydomonas spx,Chlorophyta,Chlorophyceae,Volvocales,Chlamydomonadaceae,Chlamydomonas,,,,,Ehrenberg,376,0.46,26,0.4
+USGS_14207050,20190627,Chlorococcaceae (unk - 2-9.9 um spherical),Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,2-9.9 um spherical,n/a,121,0.15,38,0.7
+USGS_14207050,20190627,Chroococcaceae (unk - <1 um spherical),Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,,,,,<1 um spherical,n/a,941,1.15,3508,61.2
+USGS_14207050,20190627,Chrysophyceae (unk),Chrysophyta,Chrysophyceae,,,,,,,,Cienkowski,216,0.27,153,2.7
+USGS_14207050,20190627,Cocconeis placentula var. lineata,Bacillariophyta,Bacillariophyceae,Achnanthales,Cocconiedaceae,Cocconeis,placentula,,lineata,, (Ehrenb.) Van Heurck,7982,9.77,5,0.1
+USGS_14207050,20190627,Crucigenia apiculata,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Crucigenia,apiculata,,,,(Lemmermann) Schmidle,798,0.98,21,0.4
+USGS_14207050,20190627,Cyclostephanos tholiformis,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclostephanos,tholiformis,,,,Stoermer H�k. & Theriot,4432,5.43,13,0.2
+USGS_14207050,20190627,Cyclotella atomus,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,atomus,,,,Hust.,60284,73.8,1186,20.7
+USGS_14207050,20190627,Cyclotella sp. 1,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,sp. 1,,,,(Kutzing) de Brebisson,164,0.2,13,0.2
+USGS_14207050,20190627,Lagerheimia genevensis,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Lagerheimia,genevensis,,,,(Chodat) Chodat 1895,328,0.4,13,0.2
+USGS_14207050,20190627,Miscellaneous (unk - Microflagellate),Miscellaneous,,,,,,,,microflagellate,n/a,208,0.25,13,0.2
+USGS_14207050,20190627,Monoraphidium arcuatum,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,arcuatum,,,monoraphidiod,(Corda)  Ralfs,280,0.34,13,0.2
+USGS_14207050,20190627,Monoraphidium capricornutum,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,capricornutum,,,,(Printz) Nygaard,496,0.61,64,1.1
+USGS_14207050,20190627,Skeletonema potamos,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Skeletonemaceae,Skeletonema,potamos,,,,(Weber) Hasle in Hasle & Evensen,985,1.21,13,0.2
+USGS_14207050,20190627,Synechococcus sp. 1 < 1um ovoid,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,sp. 1,,,< 1um ovoid,Nageli,256,0.31,638,11.1
+USGS_14207050,20190627,Synechocystis spx >=2 um spherical,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechocystis,,,,>=2 um spherical,n/a,53,0.07,13,0.2
+USGS_14207050,20190627,Ulnaria ulna,Bacillariophyta,Fragilariophyceae,Fragilariales,Fragilariaceae,Ulnaria,ulna,,,,(Nitzsch) Ehrenb.,3763,4.61,0,0.01
+USGS_14207050,20190716,Chlamydomonas spx,Chlorophyta,Chlorophyceae,Volvocales,Chlamydomonadaceae,Chlamydomonas,,,,,Ehrenberg,6571,9.41,46,1.6
+USGS_14207050,20190716,Chlorococcaceae (unk - 2-9.9 um spherical),Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,2-9.9 um spherical,n/a,554,0.79,61,2.1
+USGS_14207050,20190716,Chroococcaceae (unk - <1 um spherical),Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,,,,,<1 um spherical,n/a,226,0.32,842,29.5
+USGS_14207050,20190716,Chrysococcus minutus,Chrysophyta,Chrysophyceae,Chromalinales,Chrysococcaceae,Chrysococcus,minutus,,,,(Fritsch) Nygaard,125,0.18,8,0.3
+USGS_14207050,20190716,Chrysophyceae (unk),Chrysophyta,Chrysophyceae,,,,,,,,Cienkowski,2055,2.94,689,24.1
+USGS_14207050,20190716,Cryptomonas erosa,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Cryptomonas,erosa,,,,Ehrenberg,4104,5.87,15,0.5
+USGS_14207050,20190716,Cyclostephanos invisitatus,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclostephanos,invisitatus,,,,"(M. H. Hohn & Hellerm.) Theriot, Stoermer & Hakansson",1539,2.2,8,0.3
+USGS_14207050,20190716,Cyclotella atomus,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,atomus,,,,Hust.,47687,68.26,957,33.5
+USGS_14207050,20190716,Cyclotella meneghiniana,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,meneghiniana,,,,Kutzing,3701,5.3,61,2.1
+USGS_14207050,20190716,Cyclotella sp. 1,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,sp. 1,,,,(Kutzing) de Brebisson,192,0.28,8,0.3
+USGS_14207050,20190716,Monomastix minuta,Chlorophyta,Prasinophyceae,Prasinocladales,Pedinomonadaceae,Monomastix,minuta,,,,n/a,82,0.12,8,0.3
+USGS_14207050,20190716,Monoraphidium capricornutum,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,capricornutum,,,,(Printz) Nygaard,59,0.09,8,0.3
+USGS_14207050,20190716,Nitzschia palea,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,palea,,,,(K》z.) W. Sm.,1958,2.8,23,0.8
+USGS_14207050,20190716,Oocystis pusilla,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Oocystis,pusilla,,,,Hansgirg,131,0.19,31,1.1
+USGS_14207050,20190716,Plagioselmis minuta var. nannoplanctica,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Rhodomonas,minuta,,nannoplanctica,,Skuja,256,0.37,8,0.3
+USGS_14207050,20190716,Skeletonema potamos,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Skeletonemaceae,Skeletonema,potamos,,,,(Weber) Hasle in Hasle & Evensen,591,0.85,8,0.3
+USGS_14207050,20190716,Synechococcus sp. 1 < 1um ovoid,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,sp. 1,,,< 1um ovoid,Nageli,31,0.04,77,2.7
+USGS_14207050,20200731,Chlamydomonas  ,Chlorophyta,Chlorophyceae,Volvocales,Chlamydomonadaceae,Chlamydomonas,,,,,Ehrenberg,13903,0.48,561,2.6
+USGS_14207050,20200731,Chlorococcaceae,Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,2-9.9 um spherical,n/a,1436,0.05,306,0
+USGS_14207050,20200731,Chlorococcaceae,Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,> 1 um ovoid,(Brandt) Beijerinck,739,0.03,51,0.2
+USGS_14207050,20200731,Chlorococcaceae,Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,> 10 um spherical,n/a,3701,0.13,1,1.4
+USGS_14207050,20200731,Chroococcaceae,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,,,,,<1 um spherical,n/a,1368,0.05,5103,23.9
+USGS_14207050,20200731,Chrysochromulina parva ,Haptophyta,Prymnesiophyceae,Prymnesiales,Chromulinaceae,Chrysochromulina,parva,,,,Lackey,1642,0.06,51,0.2
+USGS_14207050,20200731,Chrysophyceae,Chrysophyta,Chrysophyceae,,,,,,,,Cienkowski,3283,0.11,153,0.7
+USGS_14207050,20200731,Cryptomonas erosa ,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Cryptomonas,erosa,,,,Ehrenberg,56988,1.97,255,1.2
+USGS_14207050,20200731,Cyclotella atomus ,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,atomus,,,,Hust.,24677,0.85,459,2.2
+USGS_14207050,20200731,Monomastix minuta ,Chlorophyta,Prasinophyceae,Prasinocladales,Pedinomonadaceae,Monomastix,minuta,,,,n/a,308,0.01,51,0.2
+USGS_14207050,20200731,Monoraphidium arcuatum ,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,arcuatum,,,monoraphidiod,(Corda)  Ralfs,910,0.03,51,0.2
+USGS_14207050,20200731,Monoraphidium capricornutum ,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,capricornutum,,,,(Printz) Nygaard,1586,0.05,204,1
+USGS_14207050,20200731,Nitzschia palea ,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,palea,,,,(K》z.) W. Sm.,118,0,8,0.04
+USGS_14207050,20200731,Plagioselmis minuta var. nannoplanctica,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Plagioselmis,minuta,,nannoplanctica,,Skuja,3420,0.12,102,0.5
+USGS_14207050,20200731,Pyramichlamys dissecta ,Chlorophyta,Chlorophyceae,Volvocales,Chlamydomonadaceae,Pyramichlamys,dissecta,,,,(Tiffana) Ettl,2757225,95.38,6582,30.9
+USGS_14207050,20200731,Skeletonema potamos ,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Skeletonemaceae,Skeletonema,potamos,,,,(Weber) Hasle in Hasle & Evensen,905,0.03,42,0.2
+USGS_14207050,20200731,Spermatozopsis exsultans ,Chlorophyta,Chlorophyceae,Volvocales,Dunaliellaceae,Spermatozopsis,exsultans,,,,n/a,7441,0.26,867,4.1
+USGS_14207050,20200731,Synechococcus elongatus ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,elongatus,,,,Nageli,641,0.02,765,3.6
+USGS_14207050,20200731,Synechococcus sp. 1 ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,sp. 1,,,< 1um ovoid,Nageli,1436,0.05,3572,16.7
+USGS_14207050,20200731,Synechocystis  ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechocystis,,,,>1 um spherical,n/a,3757,0.13,2143,10
+USGS_14207050,20200731,Ulnaria ulna ,Bacillariophyta,Fragilariophyceae,Fragilariales,Fragilariaceae,Ulnaria,ulna,,,,(Nitzsch) Ehrenb.,5235,0.18,1,0
+USGS_14204660,20190618,Achnanthidium minutissima,Bacillariophyta,Bacillariophyceae,Achnanthales,Achnanthaceae,Achnanthidium,minutissima,,,,Kutzing,359,0.08,8,0.1
+USGS_14204660,20190618,Aulacoseira pusilla,Bacillariophyta,Coscinodiscophyceae,Aulacoseirales,Aulacoseriaceae,Aulacoseira,pusilla,,,,(Ehrenb.) Simonsen,7091,1.5,31,0.5
+USGS_14204660,20190618,Caloneis silicula,Bacillariophyta,Bacillariophyceae,Naviculales,Pinnulariaceae,Caloneis,silicula,,,,(Ehrenberg) Cleve,9126,1.94,8,0.1
+USGS_14204660,20190618,Chlamydomonas spx,Chlorophyta,Chlorophyceae,Volvocales,Chlamydomonadaceae,Chlamydomonas,,,,,Ehrenberg,1607,0.34,31,0.5
+USGS_14204660,20190618,Chlorococcaceae (unk - 2-9.9 um spherical),Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,2-9.9 um spherical,n/a,111,0.02,15,0.3
+USGS_14204660,20190618,Chroococcaceae (unk - <1 um spherical),Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,,,,,<1 um spherical,n/a,1149,0.24,4286,72.9
+USGS_14204660,20190618,Chrysophyceae (unk),Chrysophyta,Chrysophyceae,,,,,,,,Cienkowski,924,0.2,77,1.3
+USGS_14204660,20190618,Cryptomonas erosa,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Cryptomonas,erosa,,,,Ehrenberg,4104,0.87,15,0.3
+USGS_14204660,20190618,Cyclostephanos dubius,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclostephanos,dubius,,,,(Fricke) Round in Theriot H�kansson Kociolek Round  &     Stoermer,5318,1.13,15,0.3
+USGS_14204660,20190618,Cyclotella atomus,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,atomus,,,,Hust.,1056,0.22,15,0.3
+USGS_14204660,20190618,Diatoma moniliformis,Bacillariophyta,Fragilariophyceae,Fragilariales,Fragilariaceae,Diatoma,moniliformis,,,,Kutzing 1833,5540,1.18,15,0.3
+USGS_14204660,20190618,Fragilaria capucina var varucheri,Bacillariophyta,Fragilariophyceae,Fragilariales,Fragilariaceae,Fragilaria,capucina,,vaucheriae,,(Kutzing) Lange-Bertalot,4683,0.99,17,0.3
+USGS_14204660,20190618,Melosira varians,Bacillariophyta,Coscinodiscophyceae,Melosirales,Melosiraceae,Melosira,varians,,,,C. A. Agardh (for genus),276712,58.7,29,0.5
+USGS_14204660,20190618,Monoraphidium capricornutum,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,capricornutum,,,,(Printz) Nygaard,238,0.05,31,0.5
+USGS_14204660,20190618,Navicula cryptocephala,Bacillariophyta,Bacillariophyceae,Naviculales,Naviculaceae,Navicula,cryptocephala,,,,K》z.,26740,5.67,46,0.8
+USGS_14204660,20190618,Navicula spx,Bacillariophyta,Bacillariophyceae,Naviculales,Naviculaceae,Navicula,,,,,Bory,5109,1.08,8,0.1
+USGS_14204660,20190618,Navicula viridula v. germainii,Bacillariophyta,Bacillariophyceae,Naviculales,Naviculaceae,Navicula,viridula,,germainii,,(J. H. Wallace) Lange-Bert.,7663,1.63,8,0.1
+USGS_14204660,20190618,Nitzschia gracilis,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,gracilis,,,,Hantzsch,3326,0.71,8,0.1
+USGS_14204660,20190618,Nitzschia linearis,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,linearis,,,,(C. Agardh) W. Sm.,5757,1.22,1,0.02
+USGS_14204660,20190618,Nitzschia palea,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,palea,,,,(K》z.) W. Sm.,1970,0.42,15,0.3
+USGS_14204660,20190618,Nitzschia recta,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,recta,,,,Hantzsch,11819,2.51,15,0.3
+USGS_14204660,20190618,Nitzschia sigmoidea,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,sigmoidea,,,,(Nitzsch) W. Sm.,20559,4.36,1,0.02
+USGS_14204660,20190618,Phormidium spx,Cyanophyta,Cyanophyceae,Nostocales,Oscillatoriaceae,Phormidium,,,,,Lemmermann,48753,10.34,481,8.2
+USGS_14204660,20190618,Reimeria sinuata,Bacillariophyta,Bacillariophyceae,Cymbellales,Gomphonemataceae,Reimeria,sinuata,,,,(W. Greg.) Kociolek & Stoermer,2993,0.63,8,0.1
+USGS_14204660,20190618,Stenopterobia spx,Cyanophyta,Cyanophyceae,Nostocales,Oscillatoriaceae,Stenopterobia,,,,,(Lewis) Breb. Ex V. Heurk 1896,18340,3.89,31,0.5
+USGS_14204660,20190618,Synechococcus sp. 1 < 1um ovoid,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,sp. 1,,,< 1um ovoid,Nageli,246,0.05,612,10.4
+USGS_14204660,20190618,Synechocystis (unk - >1 um spherical),Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechocystis,,,,>1 um spherical,n/a,27,0.01,15,0.3
+USGS_14204660,20190618,Synechocystis spx >=2 um spherical,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechocystis,,,,>=2 um spherical,n/a,66,0.01,31,0.5
+USGS_14204660,20190627,Achnanthidium minutissima,Bacillariophyta,Bacillariophyceae,Achnanthales,Achnanthaceae,Achnanthidium,minutissima,,,,Kutzing,843,2.21,30,0.6
+USGS_14204660,20190627,Aulacoseira pusilla,Bacillariophyta,Coscinodiscophyceae,Aulacoseirales,Aulacoseriaceae,Aulacoseira,pusilla,,,,(Ehrenb.) Simonsen,1571,4.11,8,0.2
+USGS_14204660,20190627,Chlamydomonas spx,Chlorophyta,Chlorophyceae,Volvocales,Chlamydomonadaceae,Chlamydomonas,,,,,Ehrenberg,305,0.8,8,0.2
+USGS_14204660,20190627,Chlorococcaceae (unk - 2-9.9 um spherical),Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,2-9.9 um spherical,n/a,271,0.71,30,0.6
+USGS_14204660,20190627,Chroococcaceae (unk - <1 um spherical),Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,,,,,<1 um spherical,n/a,1026,2.69,3827,77.7
+USGS_14204660,20190627,Chrysocapsaceae (unk - >1 um spherical),Chrysophyta,Chrysophyceae,Chrysocapsales,Chrysocapsaceae,,,,,>1 um spherical,n/a,2032,5.32,8,0.2
+USGS_14204660,20190627,Chrysophyceae (unk),Chrysophyta,Chrysophyceae,,,,,,,,Cienkowski,350,0.92,30,0.6
+USGS_14204660,20190627,Cocconeis placentula var. lineata,Bacillariophyta,Bacillariophyceae,Achnanthales,Cocconiedaceae,Cocconeis,placentula,,lineata,,  (Ehrenb.) Van Heurck,7314,19.15,8,0.2
+USGS_14204660,20190627,Cyclotella atomus,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,atomus,,,,Hust.,329,0.86,8,0.2
+USGS_14204660,20190627,Cyclotella pseudostelligera,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,pseudostelligera,,,,(Hustedt) Houk and Klee,329,0.86,8,0.2
+USGS_14204660,20190627,Cyclotella sp. 1,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,sp. 1,,,,(Kutzing) de Brebisson,780,2.04,8,0.2
+USGS_14204660,20190627,Gomphonema parvulum,Bacillariophyta,Bacillariophyceae,Cymbellales,Gomphonemataceae,Gomphonema,parvulum,,,,(K》z.) K》z.,3111,8.15,30,0.6
+USGS_14204660,20190627,Lindavia intermedia,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Lindavia,intermedia,,,,(Manguin ex Kociolek and Reviers) Nakov et al. ex Daniels et al. 2016,6493,17,2,0.03
+USGS_14204660,20190627,Merismopedia warmingiana,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Merismopedia,warmingiana,,,,Lagerheim,16,0.04,121,2.5
+USGS_14204660,20190627,Navicula cryptocephala,Bacillariophyta,Bacillariophyceae,Naviculales,Naviculaceae,Navicula,cryptocephala,,,,K》z.,1646,4.31,8,0.2
+USGS_14204660,20190627,Oocystis parva,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Oocystis,parva,,,,West & West,1820,4.77,8,0.2
+USGS_14204660,20190627,Rhoicosphenia curvata,Bacillariophyta,Bacillariophyceae,Cymbellales,Rhoicospheniaceae,Rhoicosphenia,curvata,,,,(kutzing) Grunow,2407,6.3,8,0.2
+USGS_14204660,20190627,Stephanodiscus minutulus,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Stephanodiscus,minutulus,,,,(Kutzing) Round,329,0.86,8,0.2
+USGS_14204660,20190627,Surirella visurgis,Bacillariophyta,Bacillariophyceae,Surirellales,Surirellaceae,Surirella,visurgis,,,,Hustedt,6386,16.72,4,0.1
+USGS_14204660,20190627,Synechococcus sp. 1 < 1um ovoid,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,sp. 1,,,< 1um ovoid,Nageli,308,0.81,765,15.5
+USGS_14204660,20190627,Ulnaria ulna,Bacillariophyta,Fragilariophyceae,Fragilariales,Fragilariaceae,Ulnaria,ulna,,,,(Nitzsch) Ehrenb.,524,1.37,0,0.01
+USGS_14204660,20190716,Achnanthidium minutissima,Bacillariophyta,Bacillariophyceae,Achnanthales,Achnanthaceae,Achnanthidium,minutissima,,,,Kutzing,1250,0.3,48,1.1
+USGS_14204660,20190716,Aulacoseira pusilla,Bacillariophyta,Coscinodiscophyceae,Aulacoseirales,Aulacoseriaceae,Aulacoseira,pusilla,,,,(Ehrenb.) Simonsen,1796,0.43,11,0.2
+USGS_14204660,20190716,Chroococcaceae (unk - <1 um spherical),Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,,,,,<1 um spherical,n/a,667,0.16,2488,56.9
+USGS_14204660,20190716,Cyclostephanos invisitatus,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclostephanos,invisitatus,,,,"(M. H. Hohn & Hellerm.) Theriot, Stoermer & Hakansson",1642,0.39,16,0.4
+USGS_14204660,20190716,Cyclotella atomus,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,atomus,,,,Hust.,693,0.16,16,0.4
+USGS_14204660,20190716,Cyclotella meneghiniana,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,meneghiniana,,,,Kutzing,1642,0.39,16,0.4
+USGS_14204660,20190716,Cyclotella pseudostelligera,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,pseudostelligera,,,,(Hustedt) Houk and Klee,693,0.16,16,0.4
+USGS_14204660,20190716,Cyclotella sp. 1,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,sp. 1,,,,(Kutzing) de Brebisson,1093,0.26,32,0.7
+USGS_14204660,20190716,Cymbella silesiaca,Bacillariophyta,Bacillariophyceae,Cymbellales,Cymbellaceae,Cymbella,silesiaca,,,,Bleisch,11008,2.61,32,0.7
+USGS_14204660,20190716,Diatoma moniliformis,Bacillariophyta,Fragilariophyceae,Fragilariales,Fragilariaceae,Diatoma,moniliformis,,,,Kutzing 1833,2462,0.58,16,0.4
+USGS_14204660,20190716,Dolichospermum circinale,Cyanophyta,Cyanophyceae,Nostocales,Nostocaceae,Dolichospermum,circinale,,,,Rabenhorst,3099,0.73,61,1.4
+USGS_14204660,20190716,Fragilaria elliptica,Bacillariophyta,Fragilariophyceae,Fragilariales,Fragilariaceae,Fragilaria,elliptica,,,,Schumann,641,0.15,16,0.4
+USGS_14204660,20190716,Gomphonema parvulum,Bacillariophyta,Bacillariophyceae,Cymbellales,Gomphonemataceae,Gomphonema,parvulum,,,,(K》z.) K》z.,1242,0.29,5,0.1
+USGS_14204660,20190716,Gomphonema spx,Bacillariophyta,Bacillariophyceae,Cymbellales,Gomphonemataceae,Gomphonema,,,,,C. Agardh,379,0.09,5,0.1
+USGS_14204660,20190716,Lindavia intermedia,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Lindavia,intermedia,,,,(Manguin ex Kociolek and Reviers) Nakov et al. ex Daniels et al. 2016,28735,6.81,5,0.1
+USGS_14204660,20190716,Merismopedia warmingiana,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Merismopedia,warmingiana,,,,Lagerheim,131,0.03,1021,23.3
+USGS_14204660,20190716,Monoraphidium arcuatum,Chlorophyta,Chlorophyceae,Chlorococcales,Oocystaceae,Monoraphidium,arcuatum,,,monoraphidiod,(Corda)  Ralfs,133,0.03,16,0.4
+USGS_14204660,20190716,Navicula spx,Bacillariophyta,Bacillariophyceae,Naviculales,Naviculaceae,Navicula,,,,,Bory,1026,0.24,16,0.4
+USGS_14204660,20190716,Navicula viridula,Bacillariophyta,Bacillariophyceae,Naviculales,Naviculaceae,Navicula,viridula,,,,(K》z.) Ehrenb.,13769,3.26,5,0.1
+USGS_14204660,20190716,Nitzschia acicularis,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,acicularis,,,,(Kutzing) W. Smith,240,0.06,16,0.4
+USGS_14204660,20190716,Nitzschia inconspicua,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,inconspicua,,,,Grunow,462,0.11,16,0.4
+USGS_14204660,20190716,Nitzschia palea,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,palea,,,,(K》z.) W. Sm.,1270,0.3,32,0.7
+USGS_14204660,20190716,Nitzschia sigmoidea,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,sigmoidea,,,,(Nitzsch) W. Sm.,14391,3.41,1,0.01
+USGS_14204660,20190716,Nitzschia spx,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,,,,,Hassall,9233,2.19,16,0.4
+USGS_14204660,20190716,Peridinium cinctum,Pyrrhophyta,Dinophyceae,Peridinales,Peridinaceae,Peridinium,cinctum,,,,(O. F. M〕ler) Ehrenberg,266639,63.18,16,0.4
+USGS_14204660,20190716,Pinnularia gibba,Bacillariophyta,Bacillariophyceae,Naviculales,Pinnulariaceae,Pinnularia,gibba,,,,Ehrenb.,55643,13.19,5,0.1
+USGS_14204660,20190716,Scenedesmus acutus v. alternans,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Scenedesmus,acutus,alternans,alternans,,Hortobagyi 1941,1881,0.45,48,1.1
+USGS_14204660,20190716,Synechococcus sp. 1 < 1um ovoid,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,sp. 1,,,< 1um ovoid,Nageli,154,0.04,383,8.8
+USGS_14204660,20200721,Aphanocapsa delicatissima ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Aphanocapsa,delicatissima,,,,West & West,16,0,31,0.3
+USGS_14204660,20200721,Aphanothece nidulans ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Aphanothece,nidulans,,,,P. Richter,16,0,122,1.2
+USGS_14204660,20200721,Chlorococcaceae,Chlorophyta,Chlorophyceae,Chlorococcales,Chlorococcaceae,,,,,> 1 um ovoid,(Brandt) Beijerinck,261,0.05,15,0.1
+USGS_14204660,20200721,Chroococcaceae,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,,,,,<1 um spherical,n/a,1847,0.36,6889,65
+USGS_14204660,20200721,Chrysophyceae,Chrysophyta,Chrysophyceae,,,,,,,,Cienkowski,125,0.02,23,0.2
+USGS_14204660,20200721,Crucigenia quadrata ,Chlorophyta,Chlorophyceae,Chlorococcales,Scenedesmaceae,Crucigenia,quadrata,,,,C. Morren,144,0.03,77,0.7
+USGS_14204660,20200721,Cyanocatena planctonica ,Cyanophyta,Cyanophyceae,Chroococcales,Synechococcaceae,Cyanocatena,planctonica,,,,Hindak,16,0,61,0.6
+USGS_14204660,20200721,Cyanogranis ferruginea ,Cyanophyta,Cyanophyceae,Chroococcales,Synechococcaceae,Cyanogranis,ferruginea,,,,Hindak,20,0,61,0.6
+USGS_14204660,20200721,Cyclotella pseudostelligera ,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,pseudostelligera,,,,(Hustedt) Houk and Klee,1539,0.3,8,0.1
+USGS_14204660,20200721,Cyclotella sp. 1 ,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,sp. 1,,,,(Kutzing) de Brebisson,98,0.02,8,0.1
+USGS_14204660,20200721,Cymbella silesiaca ,Bacillariophyta,Bacillariophyceae,Cymbellales,Cymbellaceae,Cymbella,silesiaca,,,,Bleisch,787,0.15,4,0.04
+USGS_14204660,20200721,Eunotia  ,Bacillariophyta,Bacillariophyceae,Eunotiales,Eunotiaceae,Eunotia,,,,,N排pell-Schempp & Lange-Bert. in Lange-Bert.,118650,22.88,4,0.04
+USGS_14204660,20200721,Fragilaria  ,Bacillariophyta,Fragilariophyceae,Fragilariales,Fragilariaceae,Fragilaria,,,,,Lyngbye,1970,0.38,4,0.04
+USGS_14204660,20200721,Fragilaria gracilis ,Bacillariophyta,Fragilariophyceae,Fragilariales,Fragilariaceae,Fragilaria,gracilis,,,,Ostrup,1576,0.3,8,0.1
+USGS_14204660,20200721,Frustulia rhomboides ,Bacillariophyta,Bacillariophyceae,Naviculales,Amphipleuraceae,Frustulia,rhomboides,,,,(Ehrenb.) DeToni,5551,1.07,0,0
+USGS_14204660,20200721,Lindavia radiosa ,Bacillariophyta,Coscinodiscophyceae,Thalassiosirales,Stephanodiscaceae,Lindavia,radiosa,,,,(Grunow) De Toni and Forti 1900,41159,7.94,8,0.1
+USGS_14204660,20200721,Melosira varians ,Bacillariophyta,Coscinodiscophyceae,Melosirales,Melosiraceae,Melosira,varians,,,,C. A. Agardh (for genus),311727,60.12,62,0.6
+USGS_14204660,20200721,Merismopedia warmingiana ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Merismopedia,warmingiana,,,,Lagerheim,39,0.01,306,2.9
+USGS_14204660,20200721,Microcystis aeruginosa ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Microcystis,aeruginosa,,,,Kutzing,4335,0.84,161,1.5
+USGS_14204660,20200721,Navicula cryptotenella ,Bacillariophyta,Bacillariophyceae,Naviculales,Naviculaceae,Navicula,cryptotenella,,,,Lange-Bert.,2936,0.57,15,0.1
+USGS_14204660,20200721,Nitzschia subacicularis ,Bacillariophyta,Bacillariophyceae,Bacillarales,Bacillariaceae,Nitzschia,subacicularis,,,,Hust.,2992,0.58,8,0.1
+USGS_14204660,20200721,Nupela  ,Bacillariophyta,Bacillariophyceae,Naviculales,Naviculaceae,Nupela,,,,,"Vyverman & Comp鑽e, 1991",295,0.06,8,0.1
+USGS_14204660,20200721,Phormidium  ,Cyanophyta,Cyanophyceae,Nostocales,Oscillatoriaceae,Phormidium,,,,,Lemmermann,2433,0.47,115,1.1
+USGS_14204660,20200721,Pinnularia  ,Bacillariophyta,Bacillariophyceae,Naviculales,Pinnulariaceae,Pinnularia,,,,,(Pant.) R. Ross,11540,2.23,4,0.04
+USGS_14204660,20200721,Plagioselmis minuta var. nannoplanctica,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Plagioselmis,minuta,,nannoplanctica,,Skuja,513,0.1,15,0.1
+USGS_14204660,20200721,Pseudanabaena mucicola ,Cyanophyta,Cyanophyceae,Nostocales,Nostocaceae,Pseudanabaena,mucicola,,,,Naumann & Huber-Pestalozzi,101,0.02,46,0.4
+USGS_14204660,20200721,Rhodomonas minuta ,Cryptophyta,Cryptophyceae,Cryptomonadales,Cryptomonadaceae,Rhodomonas,minuta,,,,Skuja,721,0.14,8,0.1
+USGS_14204660,20200721,Staurastrum hexacerum ,Chlorophyta,Chlorophyceae,Zygnematales,Desmidiaceae,Staurastrum,hexacerum,,,,(Ehrenberg) Wittrock,5745,1.11,8,0.1
+USGS_14204660,20200721,Synechococcus  ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,,,,,(Nageli) Elenkin,8,0,8,0.1
+USGS_14204660,20200721,Synechococcus elongatus ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,elongatus,,,,Nageli,51,0.01,31,0.3
+USGS_14204660,20200721,Synechococcus sp. 1 ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechococcus,sp. 1,,,< 1um ovoid,Nageli,985,0.19,2449,23.1
+USGS_14204660,20200721,Synechocystis  ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechocystis,,,,>=2 um spherical,n/a,263,0.05,15,0.1
+USGS_14204660,20200721,Synechocystis  ,Cyanophyta,Cyanophyceae,Chroococcales,Chroococcaceae,Synechocystis,,,,>1 um spherical,n/a,27,0.01,15,0.1
