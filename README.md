@@ -1,6 +1,8 @@
 # Cyanobacteria in the Tualatin River Basin
 EDS222 Final Project
 
+https://edengonzalezz.github.io/cyanobacteria-tualatin/reports/blog-post.html
+
 ![Cyanobacteria in the Tualatin River Basin](https://diy.sepro.com/cdn/shop/files/Rectangle_1_2.png?v=1675928933)
 
 
@@ -8,7 +10,8 @@ EDS222 Final Project
 Examine the relationship between temperature and cyanobacteria biomass and dominance in the Tualatin River Basin. 
 
 ## Repository organization
-.
+```
+cyanobacteria-tualatin
 ├── README.md
 ├── _quarto.yml  
 ├── data/       
@@ -18,6 +21,7 @@ Examine the relationship between temperature and cyanobacteria biomass and domin
     └── clean_data.R
 └── reports/
     └── blog-post.qmd
+```
 
 ## Data
 
