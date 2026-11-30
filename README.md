@@ -1,8 +1,11 @@
-# cyanobacteria-tualatin
+# Cyanobacteria in the Tualatin River Basin
 EDS222 Final Project
 
-![Cyanobacteria in the Tualatin River Basin](https://tualatinriverkeepers.org/img/asset/YXNzZXRzL25ld3MvY3lhbm9iYWN0ZXJpYS5qcGc=?w=1600&h=450&fit=crop&s=a7af98293d52951c5272b316807337af)
+![Cyanobacteria in the Tualatin River Basin](https://diy.sepro.com/cdn/shop/files/Rectangle_1_2.png?v=1675928933)
 
+
+## Purpose
+Examine the relationship between temperature and cyanobacteria biomass and dominance in the Tualatin River Basin. 
 
 ## Repository organization
 .
@@ -11,5 +14,17 @@ EDS222 Final Project
 ├── data/       
 ├── docs/      
 ├── output/     
+├── R/     
+    └── clean_data.R
 └── reports/
     └── blog-post.qmd
+
+## Data
+
+_Plankton taxonomy and water quality in the Tualatin River Basin to the west of Portland, Oregon, during the summers of 2019-21._
+
+
+
+## References 
+
+Poor, E.K., and Carpenter, K., 2024, Plankton taxonomy and water quality in the Tualatin River Basin to the west of Portland, Oregon, during the summers of 2018-21: U.S. Geological Survey data release, https://doi.org/10.5066/P9HJ8JH5.

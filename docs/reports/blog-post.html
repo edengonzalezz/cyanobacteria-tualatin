@@ -1,0 +1,1257 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>blog-post</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="blog-post_files/libs/clipboard/clipboard.min.js"></script>
+<script src="blog-post_files/libs/quarto-html/quarto.js" type="module"></script>
+<script src="blog-post_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="blog-post_files/libs/quarto-html/popper.min.js"></script>
+<script src="blog-post_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="blog-post_files/libs/quarto-html/anchor.min.js"></script>
+<link href="blog-post_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="blog-post_files/libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="blog-post_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="blog-post_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="blog-post_files/libs/bootstrap/bootstrap-9dd7721550c253e6efb7c8fb0926b766.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="blog-post_files/libs/quarto-diagram/mermaid.min.js"></script>
+<script src="blog-post_files/libs/quarto-diagram/mermaid-init.js"></script>
+<link href="blog-post_files/libs/quarto-diagram/mermaid.css" rel="stylesheet">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="fullcontent quarto-light">
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+
+<main class="content" id="quarto-document-content">
+
+
+
+
+<section id="cyanobacteria-in-the-tualatin-river-basin" class="level1">
+<h1>Cyanobacteria in the Tualatin River Basin</h1>
+</section>
+<section id="question-and-data" class="level1">
+<h1>Question and data</h1>
+<section id="context-and-background" class="level2">
+<h2 class="anchored" data-anchor-id="context-and-background">Context and background</h2>
+<p>Algal blooms are considered harmful if they release toxins (CDC). Toxins from harmful cyanobacteria species such as <em>Microcystis</em>, <em>Dolichospermum</em>, <em>Planktothrix</em>, are called cyanotoxins, and pose large ecological and public health concerns (US EPA). Specifically, cyanotoxins cause mortality among aquatic organisms, including endangered species, and can contaminate drinking water supplies (U.S. Geological Survey). In Oregon, their hot, dry summers that make the Tualatin River Basin particularly sucessptible to algal blooms. In the Tualatin River Basin’s harmful algal blooms (HABs) come from cyanobacteria, also known as blue green algae (Tualatin Riverkeepers).</p>
+<p>All algae are not equal as different algal taxa (bacillariophyta, cyanobacteria, chlorophyta, cryptophyta, dinophtya, euglenophyta) and their respective species can create different types of algal blooms. These range from nuisance blooms, which generally pose no direct poisoning but create aesthetic concerns, to harmful algal blooms which produce toxins and pose threats to aquatic ecosystems and public health. Most, if not all, bodies of water have some mixture of these algal taxa and it is referred to as community composition. Taxa differ substantially in their resource acquisition strategies which causes fluctuating community composition (Traver-Azuara et al.). The abundance of cyanobacteria in the Tualatin River Basin can differ between sites, seasons, and years, as different environmental factors create conditions that either encourage or hinder algal growth for based on the species’s biological sensitivities.</p>
+<p>Temperature is known to be the a major contributor to algal blooms, and consequently, HABs (US EPA). Among environmental variables, temperature’s affect on algal community composition remains most notable (Han et al., Striebel et al.). Warmer water generally increases algal growth, but whether it specifically favors cyanobacteria over other algae is contested. Some researchers argue cyanobacteria gain a competitive advantage at higher temperatures, while others find their growth optima are not consistently higher than those of other algae (Bonilla et al.; Lürling et al.). Thus, it is important to understand the relationship between temperature and cyanobacteria. In the Basin, Clean Water Services (CWS) partners with the U.S. Geological Survey (USGS) to monitor cyanobacteria (Tualatin Riverkeepers). Though not all cyanobacteria release cyanotoxins, all of them release phycocyanin, which makes phycocyanin an effective relative proxy of cyanobacterial presence and abundance. This information may provide insight on harmful algal blooms.</p>
+<p>This analysis attempts to isolate the effect of temperature on cyanobacterial abundance in the Tualatin River Basin. First, it estimates the effect temperaure has on cyanobacteria biomass, using phycocyanin as a proxy. Then, it uses the ratio of phycocynanin over chlorophyll-a to measure relative cyanobacterial dominance.</p>
+</section>
+<section id="question" class="level2">
+<h2 class="anchored" data-anchor-id="question">Question</h2>
+<p><strong>Does water temperature affect cyanobacteria biomass and its dominance in algal community composition of the Tualatin River Basin?</strong></p>
+</section>
+<section id="theorized-causal-relationships-are-described-with-a-dag" class="level2">
+<h2 class="anchored" data-anchor-id="theorized-causal-relationships-are-described-with-a-dag">Theorized causal relationships are described with a DAG</h2>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart LR
+
+temperature([Temperature])
+  phycocyanin{{Phycocyanin}}
+  algal_species(HABs)
+  year[Year]
+  month[Month]
+  site[Site]
+  DO[DO]
+  pH[pH]
+  nutrients(Nutrients)
+  water(Water Levels)
+
+  temperature --&gt; algal_species 
+  year --&gt; temperature
+  year --&gt; nutrients
+  year --&gt; water
+  year --&gt; phycocyanin
+  month --&gt; temperature
+  month --&gt; nutrients
+  month --&gt; water
+  month --&gt; phycocyanin
+  site --&gt; phycocyanin
+  site --&gt; temperature
+  site --&gt; nutrients
+  site --&gt; water
+  water --&gt; nutrients
+  water --&gt; temperature
+  water --&gt; algal_species
+  water --&gt; phycocyanin
+  nutrients --&gt; algal_species
+  nutrients --&gt; phycocyanin
+  temperature --&gt; phycocyanin
+  algal_species --&gt; phycocyanin
+  phycocyanin --&gt; DO
+  phycocyanin --&gt; pH
+  
+
+  classDef treatment fill:#fee2e2,stroke:#ef4444,color:#7f1d1d
+  classDef outcome fill:#dcfce7,stroke:#16a34a
+  classDef mediator fill:#f0faf7,stroke:#f0faf7
+  class temperature treatment
+  class phycocyanin outcome
+  class nutrients mediator
+  class algal_species mediator
+  class water mediator
+
+  linkStyle 19 stroke-width:3px
+
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart LR
+
+temperature([Temperature])
+  phyco_chl{{Phycocyanin/Chlorophyll }}
+  algal_species(HABs)
+  year[Year]
+  month[Month]
+  site[Site]
+  DO[DO]
+  pH[pH]
+  nutrients(Nutrients)
+  water(Water Levels)
+
+  temperature --&gt; algal_species 
+  year --&gt; temperature
+  year --&gt; phyco_chl
+  year --&gt; water  
+  year --&gt; nutrients
+  month --&gt; temperature
+  month --&gt; nutrients
+  month --&gt; phyco_chl
+  month --&gt; water
+  site --&gt; phyco_chl
+  site --&gt; temperature
+  site --&gt; nutrients
+  site --&gt; water
+  nutrients --&gt; algal_species
+  nutrients --&gt; phyco_chl
+  water --&gt; nutrients
+  water --&gt; temperature
+  water --&gt; algal_species
+  water --&gt; phyco_chl
+  temperature --&gt; phyco_chl
+  algal_species --&gt; phyco_chl
+  phyco_chl --&gt; DO
+  phyco_chl --&gt; pH
+
+  classDef treatment fill:#fee2e2,stroke:#ef4444,color:#7f1d1d
+  classDef outcome fill:#dcfce7,stroke:#16a34a
+  classDef mediator fill:#f0faf7,stroke:#f0faf7
+  class temperature treatment
+  class phyco_chl outcome
+  class nutrients mediator
+  class algal_species mediator
+  class water mediator
+
+  linkStyle 19 stroke-width:3px
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+</section>
+<section id="dataset" class="level2">
+<h2 class="anchored" data-anchor-id="dataset">Dataset</h2>
+<p>The data, <em>Plankton taxonomy and water quality in the Tualatin River Basin to the west of Portland, Oregon, during the summers of 2019-21</em>, were collected by the USGS to monitor water quality in the Tualatin River Basin. Specifically, the data were collected with the purpose to understand how water discharged from the upstream natural treatment wetland (Fernhill Wetlands) affect algal species and water quality in the Tualatin River. Each row in <code>Water_Quality_Data.csv</code> represents a the value of a singular water quality parameter at a site on a specific date. Each parameter is given a seperate row for each parameter, even if it is for the same site and date.</p>
+<p>Poor, E.K., and Carpenter, K., 2024, Plankton taxonomy and water quality in the Tualatin River Basin to the west of Portland, Oregon, during the summers of 2018-21: U.S. Geological Survey data release, https://doi.org/10.5066/P9HJ8JH5.</p>
+</section>
+<section id="data-are-explained-using-text-and-figures" class="level2">
+<h2 class="anchored" data-anchor-id="data-are-explained-using-text-and-figures">Data are explained using text and figures</h2>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Load package</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyverse)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stderr">
+<pre><code>── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.2.1     ✔ readr     2.2.0
+✔ forcats   1.0.1     ✔ stringr   1.6.0
+✔ ggplot2   4.0.3     ✔ tibble    3.3.1
+✔ lubridate 1.9.5     ✔ tidyr     1.3.2
+✔ purrr     1.2.2     
+── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package (&lt;http://conflicted.r-lib.org/&gt;) to force all conflicts to become errors</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">set_theme</span>(<span class="fu">theme_bw</span>())</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Load clean data</span></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>cyanobacteria <span class="ot">&lt;-</span> <span class="fu">read_csv</span>(<span class="st">"output/output.csv"</span>) <span class="sc">|&gt;</span> </span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(<span class="at">month =</span> <span class="fu">as.character</span>(month),</span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>           <span class="at">year =</span> <span class="fu">as.character</span>(year))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stderr">
+<pre><code>Rows: 316 Columns: 10
+── Column specification ────────────────────────────────────────────────────────
+Delimiter: ","
+chr  (2): Site_Number, site_type
+dbl  (7): chl, phyco, temp, ratio, year, month, bloom
+date (1): Date
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.</code></pre>
+</div>
+</div>
+<section id="response-variables" class="level4">
+<h4 class="anchored" data-anchor-id="response-variables">Response Variables</h4>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Visualize the distribution of the response variables</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Response variable: phycocyanin</span></span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(cyanobacteria, <span class="fu">aes</span>(<span class="at">x =</span> phyco)) <span class="sc">+</span></span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_histogram</span>(<span class="at">binwidth =</span> <span class="dv">10</span>, <span class="at">fill =</span> <span class="st">"cyan4"</span>) <span class="sc">+</span> </span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>    <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"Phycocyanin (ug/L)"</span>, </span>
+<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>        <span class="at">y =</span> <span class="st">"Count"</span>, </span>
+<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a>        <span class="at">title =</span> <span class="st">"Distribution of Phycocyanin"</span>,</span>
+<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a>        <span class="at">caption =</span> <span class="st">"Figure 1a: Distribution of phycocyanin, the data are bounded by zero and right skewed. An observation of 142.79 ug/L  causes the long tail."</span>) </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="blog-post_files/figure-html/unnamed-chunk-4-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Response variable: ratio (phycocyanin/chlorophyll)</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(cyanobacteria, <span class="fu">aes</span>(<span class="at">x =</span> ratio)) <span class="sc">+</span></span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_histogram</span>(<span class="at">binwidth =</span> <span class="fl">0.1</span>, <span class="at">fill =</span> <span class="st">"cyan4"</span>) <span class="sc">+</span> </span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>    <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"Phycocyanin/Chlorophyll"</span>, </span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>        <span class="at">y =</span> <span class="st">"Count"</span>, </span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a>        <span class="at">title =</span> <span class="st">"Distribution of the Cyanobacteria Ratio"</span>, </span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a>        <span class="at">caption =</span> <span class="st">"Figure 1b: Distribution of the cyanobacteria ratio, the data are bounded by zero and right skewed."</span>) </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="blog-post_files/figure-html/unnamed-chunk-4-2.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>Data do not appear to be normally distributed. In order to perform linear regression, must transform them on the log scale.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Visualize the distribution of the response variables after log-transforming</span></span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Response variable: log(phycocyanin)</span></span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(cyanobacteria, <span class="fu">aes</span>(<span class="at">x =</span> <span class="fu">log</span>(phyco))) <span class="sc">+</span></span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_histogram</span>(<span class="at">binwidth =</span> <span class="fl">0.3</span>, <span class="at">fill =</span> <span class="st">"cyan4"</span>) <span class="sc">+</span> </span>
+<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a>    <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"log(Phycocyanin)"</span>, </span>
+<span id="cb7-7"><a href="#cb7-7" aria-hidden="true" tabindex="-1"></a>        <span class="at">y =</span> <span class="st">"Count"</span>, </span>
+<span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a>        <span class="at">title =</span> <span class="st">"Distribution of Log-transformed Phycocyanin"</span>, </span>
+<span id="cb7-9"><a href="#cb7-9" aria-hidden="true" tabindex="-1"></a>        <span class="at">caption =</span> <span class="st">"Figure 2a: Distribution of the log-transformed phycocyanin, the data are more normally distributed.</span><span class="sc">\n</span><span class="st">The distribution is wide and most of its values appear on the right. Values are bounded by -4."</span>) </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="blog-post_files/figure-html/unnamed-chunk-5-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Response variable: log(ratio)</span></span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(cyanobacteria, <span class="fu">aes</span>(<span class="at">x =</span> <span class="fu">log</span>(ratio))) <span class="sc">+</span></span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_histogram</span>(<span class="at">binwidth =</span> <span class="fl">0.3</span>, <span class="at">fill =</span> <span class="st">"cyan4"</span>) <span class="sc">+</span> </span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>    <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"log(Phycocyanin/Chlorophyll)"</span>, </span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>        <span class="at">y =</span> <span class="st">"Count"</span>, </span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>        <span class="at">title =</span> <span class="st">"Distribution of Log-transformed Cyanobacteria Ratio "</span>, </span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a>        <span class="at">caption =</span> <span class="st">"Figure 2b: Distribution of the log-transformed ratio, the data are more normally distributed.</span><span class="sc">\n</span><span class="st"> The distibution is narrower than that of Figure 2a, more values appear on the right side. Values are bounded by -6."</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="blog-post_files/figure-html/unnamed-chunk-5-2.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>After applying the log-transfomation on the response variables, the data appear to be normally distributed, making it suitable for linear regression.</p>
+</section>
+<section id="response-and-explanatory-variables" class="level4">
+<h4 class="anchored" data-anchor-id="response-and-explanatory-variables">Response and explanatory variables</h4>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Visualize the relationship between the response and explanatory variables with</span></span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Without log-transformation </span></span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(cyanobacteria, <span class="fu">aes</span>(<span class="at">x =</span> temp, <span class="at">y =</span> phyco)) <span class="sc">+</span></span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_point</span>(<span class="at">color =</span> <span class="st">"cyan2"</span>) <span class="sc">+</span></span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>    <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"Temperature (ºC)"</span>, </span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a>         <span class="at">y =</span> <span class="st">"Phycocyanin (ug/L)"</span>, </span>
+<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a>         <span class="at">title =</span> <span class="st">"Temperature vs Phycocyanin"</span>, </span>
+<span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a>         <span class="at">caption =</span> <span class="st">"Figure 3a: Relationship between temperature (ºC) and phycocyanin (ug/L).It is difficult to determine a</span><span class="sc">\n</span><span class="st">relationship between the variables. Though, there appears to be a slight poisitve relationship."</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="blog-post_files/figure-html/unnamed-chunk-6-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(cyanobacteria, <span class="fu">aes</span>(<span class="at">x =</span> temp, <span class="at">y =</span> ratio)) <span class="sc">+</span></span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_point</span>(<span class="at">color =</span> <span class="st">"cyan2"</span>) <span class="sc">+</span></span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"Temperature (ºC)"</span>, </span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>         <span class="at">y =</span> <span class="st">"Phycocyanin/Chlorophyll "</span>, </span>
+<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>         <span class="at">title =</span> <span class="st">"Temperature vs Cyanobacteria Ratio"</span>, </span>
+<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a>         <span class="at">caption =</span> <span class="st">"Figure 3b: Relationship between temperature (ºC) and phycocyanin/chlorophyll ratio.It is difficult to determine a</span><span class="sc">\n</span><span class="st">relationship between the variables. Though, there appears to be a slight negative relationship."</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="blog-post_files/figure-html/unnamed-chunk-6-2.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="co"># With log-transformation</span></span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(cyanobacteria, <span class="fu">aes</span>(<span class="at">x =</span> temp, <span class="at">y =</span> <span class="fu">log</span>(phyco))) <span class="sc">+</span></span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_point</span>(<span class="at">color =</span> <span class="st">"cyan4"</span>) <span class="sc">+</span></span>
+<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a>    <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"Temperature (ºC)"</span>, </span>
+<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a>         <span class="at">y =</span> <span class="st">"log(Phycocyanin)"</span>, </span>
+<span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a>         <span class="at">title =</span> <span class="st">"Temperature vs Log-transforned Phycocyanin"</span>, </span>
+<span id="cb11-7"><a href="#cb11-7" aria-hidden="true" tabindex="-1"></a>         <span class="at">caption =</span> <span class="st">"Figure 3c: Relationship between temperature (ºC) and log-transformed phycocyanin.</span><span class="sc">\n</span><span class="st">There is a strong, positive relationship between the variables. The data has high variation."</span>) </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="blog-post_files/figure-html/unnamed-chunk-6-3.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(cyanobacteria, <span class="fu">aes</span>(<span class="at">x =</span> temp, <span class="at">y =</span> <span class="fu">log</span>(ratio))) <span class="sc">+</span></span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_point</span>(<span class="at">color =</span> <span class="st">"cyan4"</span>) <span class="sc">+</span></span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"Temperature (ºC)"</span>, </span>
+<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>         <span class="at">y =</span> <span class="st">"log(Phycocyanin/Chlorophyll) "</span>, </span>
+<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a>         <span class="at">title =</span> <span class="st">"Temperature vs Log-transforned Cyanobacteria Ratio"</span>, </span>
+<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a>         <span class="at">caption =</span> <span class="st">"Figure 3d: Relationship between temperature (ºC) and log-transformed phycocyanin/chlorophyll ratio.</span><span class="sc">\n</span><span class="st">There is a weak, negative relationship between the variables. The data appears slightly less variable than in Figure 3c."</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="blog-post_files/figure-html/unnamed-chunk-6-4.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>The relationship between temperature and the two explanatory variables are clearer in log-transformed data. Thus, all graphs and analysis will use log-transformed data. Log-transformed visualizations reveal high variation in the data. This suggests that other variables likey impact phycocyanin.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Visualize the relationship between the response and explanatory variables</span></span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a><span class="co"># Add site type variable</span></span>
+<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Create custom color palette</span></span>
+<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a>site_color <span class="ot">&lt;-</span> <span class="fu">c</span>(</span>
+<span id="cb13-6"><a href="#cb13-6" aria-hidden="true" tabindex="-1"></a>  <span class="st">"river"</span> <span class="ot">=</span> <span class="st">"aquamarine3"</span>,</span>
+<span id="cb13-7"><a href="#cb13-7" aria-hidden="true" tabindex="-1"></a>  <span class="st">"wetland"</span> <span class="ot">=</span> <span class="st">"darkmagenta"</span></span>
+<span id="cb13-8"><a href="#cb13-8" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb13-9"><a href="#cb13-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb13-10"><a href="#cb13-10" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(cyanobacteria, <span class="fu">aes</span>(<span class="at">x =</span> temp, <span class="at">y =</span> <span class="fu">log</span>(phyco), <span class="at">color =</span> site_type)) <span class="sc">+</span></span>
+<span id="cb13-11"><a href="#cb13-11" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_point</span>() <span class="sc">+</span></span>
+<span id="cb13-12"><a href="#cb13-12" aria-hidden="true" tabindex="-1"></a>    <span class="fu">scale_color_manual</span>(<span class="at">values =</span> site_color, <span class="at">name =</span> <span class="st">"Site Type"</span>) <span class="sc">+</span></span>
+<span id="cb13-13"><a href="#cb13-13" aria-hidden="true" tabindex="-1"></a>    <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"Temperature (ºC)"</span>, </span>
+<span id="cb13-14"><a href="#cb13-14" aria-hidden="true" tabindex="-1"></a>         <span class="at">y =</span> <span class="st">"log(Phycocyanin) "</span>, </span>
+<span id="cb13-15"><a href="#cb13-15" aria-hidden="true" tabindex="-1"></a>         <span class="at">title =</span> <span class="st">"Temperature vs Log-transformed Phycocyanin and Site Type"</span>, </span>
+<span id="cb13-16"><a href="#cb13-16" aria-hidden="true" tabindex="-1"></a>         <span class="at">caption =</span> <span class="st">"Figure 4a: Relationship between temperature and phycocyanin in river and wetland sites.</span><span class="sc">\n</span><span class="st">River sites show a weak, negative relationship between temperature and phycocyanin.</span><span class="sc">\n</span><span class="st">Wetland sites show a poitive relationship between temperature and  phycocyanin."</span>) </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="blog-post_files/figure-html/unnamed-chunk-7-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(cyanobacteria, <span class="fu">aes</span>(<span class="at">x =</span> temp, <span class="at">y =</span> <span class="fu">log</span>(ratio), <span class="at">color =</span> site_type)) <span class="sc">+</span></span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_point</span>() <span class="sc">+</span></span>
+<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">scale_color_manual</span>(<span class="at">values =</span> site_color, <span class="at">name =</span> <span class="st">"Site Type"</span>) <span class="sc">+</span></span>
+<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a>    <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"Temperature (ºC)"</span>, </span>
+<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a>         <span class="at">y =</span> <span class="st">"log(Phycocyanin/Chlorophyll) "</span>, </span>
+<span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a>         <span class="at">title =</span> <span class="st">"Temperature vs Log-transformed Cyanobacteria Ratio and Site Type"</span>, </span>
+<span id="cb14-7"><a href="#cb14-7" aria-hidden="true" tabindex="-1"></a>         <span class="at">caption =</span> <span class="st">"Figure 4b: Relationship between temperature and cyanobacteria ratio in river and wetland sites.</span><span class="sc">\n</span><span class="st">River sites show a strong negative relationship between temperature and cyanobacteria ratio.</span><span class="sc">\n</span><span class="st">Wetland sites show a weak, poitive relationship between temperature and cyanobacteria ratio."</span>) </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="blog-post_files/figure-html/unnamed-chunk-7-2.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>There are distinct relationships between temperature and the response variables between site types. Generally, the river sites have negative relationships between temperature and phycocyanin and the cyanobacteria ratio. Wetland sites have weaker, positive relationships between the variables. The wetland sites also appear to have higher variation than the river sites. There are also more wetland observations than river.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Visualize the relationship between the response and explanatory variables</span></span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a><span class="co"># Add month variable, a proxy for season </span></span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a> </span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Create a custom color pallette</span></span>
+<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a>months_color <span class="ot">&lt;-</span> <span class="fu">c</span>(</span>
+<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a>  <span class="st">"5"</span> <span class="ot">=</span> <span class="st">"aquamarine3"</span>,</span>
+<span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a>  <span class="st">"6"</span> <span class="ot">=</span> <span class="st">"cornflowerblue"</span>,</span>
+<span id="cb15-8"><a href="#cb15-8" aria-hidden="true" tabindex="-1"></a>  <span class="st">"7"</span> <span class="ot">=</span> <span class="st">"darkmagenta"</span>,</span>
+<span id="cb15-9"><a href="#cb15-9" aria-hidden="true" tabindex="-1"></a>  <span class="st">"8"</span> <span class="ot">=</span> <span class="st">"deeppink2"</span>)</span>
+<span id="cb15-10"><a href="#cb15-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-11"><a href="#cb15-11" aria-hidden="true" tabindex="-1"></a><span class="co"># Relabel names</span></span>
+<span id="cb15-12"><a href="#cb15-12" aria-hidden="true" tabindex="-1"></a>month_names <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"5"</span> <span class="ot">=</span> <span class="st">"May"</span>, <span class="st">"6"</span> <span class="ot">=</span> <span class="st">"June"</span>, <span class="st">"7"</span> <span class="ot">=</span> <span class="st">"July"</span>, <span class="st">"8"</span> <span class="ot">=</span> <span class="st">"August"</span>)</span>
+<span id="cb15-13"><a href="#cb15-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-14"><a href="#cb15-14" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(cyanobacteria, <span class="fu">aes</span>(<span class="at">x =</span> temp, <span class="at">y =</span> <span class="fu">log</span>(phyco), <span class="at">color =</span> <span class="fu">as.factor</span>(month))) <span class="sc">+</span></span>
+<span id="cb15-15"><a href="#cb15-15" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_point</span>() <span class="sc">+</span></span>
+<span id="cb15-16"><a href="#cb15-16" aria-hidden="true" tabindex="-1"></a>    <span class="fu">facet_wrap</span>(<span class="sc">~</span>month, <span class="at">labeller =</span> <span class="fu">as_labeller</span>(month_names)) <span class="sc">+</span></span>
+<span id="cb15-17"><a href="#cb15-17" aria-hidden="true" tabindex="-1"></a>    <span class="fu">scale_color_manual</span>(<span class="at">values =</span> months_color, <span class="at">name =</span> <span class="st">"Month"</span>) <span class="sc">+</span></span>
+<span id="cb15-18"><a href="#cb15-18" aria-hidden="true" tabindex="-1"></a>    <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"Temperature (ºC)"</span>, </span>
+<span id="cb15-19"><a href="#cb15-19" aria-hidden="true" tabindex="-1"></a>         <span class="at">y =</span> <span class="st">"log(Phycocyanin) "</span>, </span>
+<span id="cb15-20"><a href="#cb15-20" aria-hidden="true" tabindex="-1"></a>         <span class="at">title =</span> <span class="st">"Temperature vs Phycocyanin by Month"</span>, </span>
+<span id="cb15-21"><a href="#cb15-21" aria-hidden="true" tabindex="-1"></a>         <span class="at">caption =</span> <span class="st">"Figure 5a: Relationship between temperature and phycocyanin in May to August.</span><span class="sc">\n</span><span class="st">All months show a slight positive relationship between temperature and phycocyanin.</span><span class="sc">\n</span><span class="st">There is more variability among the data in May and July.</span><span class="sc">\n</span><span class="st">May has the highest phycocyanin values. July has the highest temperatures."</span>) <span class="sc">+</span></span>
+<span id="cb15-22"><a href="#cb15-22" aria-hidden="true" tabindex="-1"></a>    <span class="fu">theme</span>(<span class="at">legend.position =</span> <span class="st">"none"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="blog-post_files/figure-html/unnamed-chunk-8-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(cyanobacteria, <span class="fu">aes</span>(<span class="at">x =</span> temp, <span class="at">y =</span> <span class="fu">log</span>(ratio), <span class="at">color =</span> <span class="fu">as.factor</span>(month))) <span class="sc">+</span></span>
+<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_point</span>() <span class="sc">+</span></span>
+<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">facet_wrap</span>(<span class="sc">~</span>month, <span class="at">labeller =</span> <span class="fu">as_labeller</span>(month_names)) <span class="sc">+</span></span>
+<span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a>    <span class="fu">scale_color_manual</span>(<span class="at">values =</span> months_color, <span class="at">name =</span> <span class="st">"Month"</span>) <span class="sc">+</span></span>
+<span id="cb16-5"><a href="#cb16-5" aria-hidden="true" tabindex="-1"></a>    <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"Temperature (ºC)"</span>, </span>
+<span id="cb16-6"><a href="#cb16-6" aria-hidden="true" tabindex="-1"></a>         <span class="at">y =</span> <span class="st">"log(Phycocyanin/Chlorophyll) "</span>, </span>
+<span id="cb16-7"><a href="#cb16-7" aria-hidden="true" tabindex="-1"></a>         <span class="at">title =</span> <span class="st">"Temperature vs Cyanobacteria Ratio by Month"</span>, </span>
+<span id="cb16-8"><a href="#cb16-8" aria-hidden="true" tabindex="-1"></a>         <span class="at">caption =</span> <span class="st">"Figure 5b: Relationship between temperature and cyanobacteria ratio in May to August.</span><span class="sc">\n</span><span class="st">All months show a slight negative relationship between temperature and cyanobacteria ratio.</span><span class="sc">\n</span><span class="st">May has the greatest variability and cyanobacteria abundance values."</span>) <span class="sc">+</span></span>
+<span id="cb16-9"><a href="#cb16-9" aria-hidden="true" tabindex="-1"></a>    <span class="fu">theme</span>(<span class="at">legend.position =</span> <span class="st">"none"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="blog-post_files/figure-html/unnamed-chunk-8-2.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>All months show the same general relationship between temperature and the response variables. For phycocyanin, all show a weak, positve relationship. For cyanobacteria ratio, all show a weak, negative relationship. July had the most variability among both analyses. Data points in June and August were closer to each other. All months have relatively similar amounts of data.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Visualize the relationship between the response and explanatory variables</span></span>
+<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a><span class="co"># Add the year variable </span></span>
+<span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Create a custom color pallette</span></span>
+<span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a>years_color <span class="ot">&lt;-</span> <span class="fu">c</span>(</span>
+<span id="cb17-5"><a href="#cb17-5" aria-hidden="true" tabindex="-1"></a>  <span class="st">"2019"</span> <span class="ot">=</span> <span class="st">"aquamarine3"</span>,</span>
+<span id="cb17-6"><a href="#cb17-6" aria-hidden="true" tabindex="-1"></a>  <span class="st">"2020"</span> <span class="ot">=</span> <span class="st">"cornflowerblue"</span>,</span>
+<span id="cb17-7"><a href="#cb17-7" aria-hidden="true" tabindex="-1"></a>  <span class="st">"2021"</span> <span class="ot">=</span> <span class="st">"darkmagenta"</span></span>
+<span id="cb17-8"><a href="#cb17-8" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb17-9"><a href="#cb17-9" aria-hidden="true" tabindex="-1"></a> </span>
+<span id="cb17-10"><a href="#cb17-10" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(cyanobacteria, <span class="fu">aes</span>(<span class="at">x =</span> temp, <span class="at">y =</span> <span class="fu">log</span>(phyco), <span class="at">color =</span> <span class="fu">as.factor</span>(year))) <span class="sc">+</span></span>
+<span id="cb17-11"><a href="#cb17-11" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_point</span>() <span class="sc">+</span></span>
+<span id="cb17-12"><a href="#cb17-12" aria-hidden="true" tabindex="-1"></a>    <span class="fu">facet_wrap</span>(<span class="sc">~</span>year) <span class="sc">+</span></span>
+<span id="cb17-13"><a href="#cb17-13" aria-hidden="true" tabindex="-1"></a>    <span class="fu">scale_color_manual</span>(<span class="at">values =</span> years_color, <span class="at">name =</span> <span class="st">"Year"</span>) <span class="sc">+</span></span>
+<span id="cb17-14"><a href="#cb17-14" aria-hidden="true" tabindex="-1"></a>    <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"Temperature (ºC)"</span>, </span>
+<span id="cb17-15"><a href="#cb17-15" aria-hidden="true" tabindex="-1"></a>         <span class="at">y =</span> <span class="st">"log(Phycocyanin) "</span>, </span>
+<span id="cb17-16"><a href="#cb17-16" aria-hidden="true" tabindex="-1"></a>         <span class="at">title =</span> <span class="st">"Temperature vs Phycocyanin, by Year"</span>, </span>
+<span id="cb17-17"><a href="#cb17-17" aria-hidden="true" tabindex="-1"></a>         <span class="at">caption =</span> <span class="st">"Figure 6a: Relationship between temperature and phycocyanin in 2019, 2020, and 2021.</span><span class="sc">\n</span><span class="st">All years show a slight positive relationship between temperature and phycocyanin.</span><span class="sc">\n</span><span class="st"> 2019 experienced lower temperatures than in 2020.</span><span class="sc">\n</span><span class="st">In both 2019 and 2020, most of the data is within 20-25ºC and most log(Phycocyanin) are below zero"</span>) <span class="sc">+</span></span>
+<span id="cb17-18"><a href="#cb17-18" aria-hidden="true" tabindex="-1"></a>    <span class="fu">theme</span>(<span class="at">legend.position =</span> <span class="st">"none"</span>) </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="blog-post_files/figure-html/unnamed-chunk-9-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(cyanobacteria, <span class="fu">aes</span>(<span class="at">x =</span> temp, <span class="at">y =</span> <span class="fu">log</span>(ratio), <span class="at">color =</span> <span class="fu">as.factor</span>(year))) <span class="sc">+</span></span>
+<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_point</span>() <span class="sc">+</span></span>
+<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">facet_wrap</span>(<span class="sc">~</span>year) <span class="sc">+</span></span>
+<span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a>    <span class="fu">scale_color_manual</span>(<span class="at">values =</span> years_color, <span class="at">name =</span> <span class="st">"Year"</span>) <span class="sc">+</span></span>
+<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a>    <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"Temperature"</span>, </span>
+<span id="cb18-6"><a href="#cb18-6" aria-hidden="true" tabindex="-1"></a>         <span class="at">y =</span> <span class="st">"log(Phycocyanin/Chlorophyll)"</span>, </span>
+<span id="cb18-7"><a href="#cb18-7" aria-hidden="true" tabindex="-1"></a>         <span class="at">title =</span> <span class="st">"Temperature vs Cyanobacteria Ratio, by Year"</span>,</span>
+<span id="cb18-8"><a href="#cb18-8" aria-hidden="true" tabindex="-1"></a>         <span class="at">caption =</span> <span class="st">"Figure 6b: Relationship between temperature and cyanobacteria ratio in 2019, 2020, and 2021.</span><span class="sc">\n</span><span class="st">2019 shows a stronger negative relationship than in 2020.</span><span class="sc">\n</span><span class="st">2019 has the greatest variability and cyanobacteria abundance values."</span>) <span class="sc">+</span></span>
+<span id="cb18-9"><a href="#cb18-9" aria-hidden="true" tabindex="-1"></a>    <span class="fu">theme</span>(<span class="at">legend.position =</span> <span class="st">"none"</span>) </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="blog-post_files/figure-html/unnamed-chunk-9-2.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>All years show the same general relationship between temperature and the response variables. For phycocyanin, all show a weak, positve relationship. For cyanobacteria ratio, all show a weak, negative relationship. Though, there was a noticeable difference in the relationship between temperature and cyanobacteria ratio in 2019 to 2020. In 2020, there was almost no relationship between the variables. There were only 5 data points for 2021, thus no conclusions could be drawn for that year.</p>
+</section>
+</section>
+</section>
+<section id="statistical-model" class="level1">
+<h1>Statistical Model</h1>
+<p><span class="math inline">\(\text{cyanobacteria biomass} = \beta_0 + \beta_1 \text{Temperature} + \beta_2\text{Wetland} + \beta_3\text{June} + \beta_4\text{July} + \beta_5\text{August}\)</span></p>
+<p><span class="math inline">\(\text{cyanobacteria dominance} = \beta_0 + \beta_1 \text{Temperature} + \beta_2\text{Wetland} + \beta_3\text{June} + \beta_4\text{July} + \beta_5\text{August}\)</span></p>
+<p>This analysis requires two statistical models as temperature is expected to increase with cyanobacteria, but it is unknown if temperature increases cyanobacterial dominance in the Tualatin River Basin. Based on the graphs, accounting for site type reveals different relationships between temperature and both cyanobacteria biomass and dominance and should therefore be included in the model. Similarly, the graphs for months indicate that there are different expected temperatures for each month. Since month explains a lot of variation in the data, the variable should be included. The year variable should not be included as both 2019 and 2020 have similar distributions and variation. The year 2021 has too little data to have year serve as a meaningful predictor variable.</p>
+<section id="potential-limitations" class="level2">
+<h2 class="anchored" data-anchor-id="potential-limitations">Potential limitations</h2>
+<p>It is important to note that the model uses log-transformed phycocyanin and phycocyanin/chlorophyll values to perform linear regression. A limitation of the model is that it does not account for water levels as there is no variable in the data that measures water levels. Although nutrients do impact cyanobacteria, there is no direct “before and after” of the nutrient levels. Thus, the nutrient columns in the data reflect more the result of the current cyanobacteria biomass and abundance, rather than influencing either or both. There may also be an interaction between temperature and site type that the additive model does not account for (should I make it interactive?).</p>
+<p>I also used ANOVA first to determine which variables provide meaningful information. Was that a good move? Or is this cheating?</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="co">#  ANOVA for including or not incluing month </span></span>
+<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a>site_no_month <span class="ot">&lt;-</span> <span class="fu">lm</span>(<span class="fu">log</span>(phyco) <span class="sc">~</span> temp <span class="sc">+</span> site_type, <span class="at">data =</span> cyanobacteria)</span>
+<span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a>site_month <span class="ot">&lt;-</span> <span class="fu">lm</span>(<span class="fu">log</span>(phyco) <span class="sc">~</span> temp <span class="sc">+</span> site_type <span class="sc">+</span> month, <span class="at">data =</span> cyanobacteria)</span>
+<span id="cb19-4"><a href="#cb19-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb19-5"><a href="#cb19-5" aria-hidden="true" tabindex="-1"></a><span class="fu">anova</span>(site_no_month, site_month)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>Analysis of Variance Table
+
+Model 1: log(phyco) ~ temp + site_type
+Model 2: log(phyco) ~ temp + site_type + month
+  Res.Df    RSS Df Sum of Sq      F   Pr(&gt;F)    
+1    313 489.02                                 
+2    310 443.23  3    45.788 10.675 1.07e-06 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="co"># F = 10.675, p = 1.07e-06, include month </span></span>
+<span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb21-3"><a href="#cb21-3" aria-hidden="true" tabindex="-1"></a><span class="co">#  ANOVA for including or not incluing year </span></span>
+<span id="cb21-4"><a href="#cb21-4" aria-hidden="true" tabindex="-1"></a>site_year <span class="ot">&lt;-</span> <span class="fu">lm</span>(<span class="fu">log</span>(phyco) <span class="sc">~</span> temp <span class="sc">+</span> site_type <span class="sc">+</span> month <span class="sc">+</span> year, <span class="at">data =</span> cyanobacteria)</span>
+<span id="cb21-5"><a href="#cb21-5" aria-hidden="true" tabindex="-1"></a><span class="fu">anova</span>(site_month, site_year)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>Analysis of Variance Table
+
+Model 1: log(phyco) ~ temp + site_type + month
+Model 2: log(phyco) ~ temp + site_type + month + year
+  Res.Df    RSS Df Sum of Sq      F Pr(&gt;F)
+1    310 443.23                           
+2    308 439.95  2     3.278 1.1474 0.3188</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb23"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="co"># F = 1.1474, p = 0.3188 , do not include year</span></span>
+<span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb23-3"><a href="#cb23-3" aria-hidden="true" tabindex="-1"></a><span class="co">#  ANOVA for including interactive term </span></span>
+<span id="cb23-4"><a href="#cb23-4" aria-hidden="true" tabindex="-1"></a>site_interactive <span class="ot">&lt;-</span> <span class="fu">lm</span>(<span class="fu">log</span>(phyco) <span class="sc">~</span> temp<span class="sc">*</span>site_type <span class="sc">+</span> month <span class="sc">+</span> year, <span class="at">data =</span> cyanobacteria)</span>
+<span id="cb23-5"><a href="#cb23-5" aria-hidden="true" tabindex="-1"></a><span class="fu">anova</span>(site_month, site_interactive)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>Analysis of Variance Table
+
+Model 1: log(phyco) ~ temp + site_type + month
+Model 2: log(phyco) ~ temp * site_type + month + year
+  Res.Df    RSS Df Sum of Sq     F  Pr(&gt;F)  
+1    310 443.23                             
+2    307 428.90  3     14.33 3.419 0.01769 *
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb25"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="co"># F = 3.419, p = 0.01769 , maybe I should include?</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</section>
+</section>
+<section id="inference" class="level1">
+<h1>Inference</h1>
+<section id="hypotheses-are-stated" class="level2">
+<h2 class="anchored" data-anchor-id="hypotheses-are-stated">Hypotheses are stated</h2>
+<p><span class="math inline">\(H_0: \text{There is no effect of temperature on cyanobacteria in the Tualatin River Basin}\)</span> <span class="math inline">\(H_A: \text{There is an effect of temperature on cyanobacteria in the Tualatin River Basin}\)</span></p>
+<p><span class="math inline">\(H_0: \text{There is no effect of temperature on cyanobacteria dominance in the Tualatin River Basin}\)</span> <span class="math inline">\(H_A: \text{There is an effect of temperature on cyanobacteria dominance in the Tualatin River Basin}\)</span></p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb26"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Visualization of the null hypotheses</span></span>
+<span id="cb26-2"><a href="#cb26-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb26-3"><a href="#cb26-3" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(cyanobacteria, <span class="fu">aes</span>(<span class="at">x =</span> temp, <span class="at">y =</span> <span class="fu">log</span>(phyco))) <span class="sc">+</span></span>
+<span id="cb26-4"><a href="#cb26-4" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_point</span>(<span class="at">color =</span> <span class="st">"cyan4"</span>) <span class="sc">+</span></span>
+<span id="cb26-5"><a href="#cb26-5" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_abline</span>(</span>
+<span id="cb26-6"><a href="#cb26-6" aria-hidden="true" tabindex="-1"></a>        <span class="fu">aes</span>(<span class="at">intercept =</span> <span class="fu">mean</span>(<span class="fu">log</span>(cyanobacteria<span class="sc">$</span>phyco)), <span class="at">slope =</span> <span class="dv">0</span>,  <span class="at">color =</span> <span class="st">"firebrickred"</span>), </span>
+<span id="cb26-7"><a href="#cb26-7" aria-hidden="true" tabindex="-1"></a>            <span class="at">linewidth =</span> <span class="fl">1.5</span>, <span class="at">linetype =</span> <span class="st">"dashed"</span>) <span class="sc">+</span></span>
+<span id="cb26-8"><a href="#cb26-8" aria-hidden="true" tabindex="-1"></a>    <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"Temperature (ºC)"</span>, </span>
+<span id="cb26-9"><a href="#cb26-9" aria-hidden="true" tabindex="-1"></a>         <span class="at">y =</span> <span class="st">"log(Phycocyanin)"</span>, </span>
+<span id="cb26-10"><a href="#cb26-10" aria-hidden="true" tabindex="-1"></a>         <span class="at">title =</span> <span class="st">"Null Hypothesis of Temperature vs Phycocyanin"</span>, </span>
+<span id="cb26-11"><a href="#cb26-11" aria-hidden="true" tabindex="-1"></a>         <span class="at">caption =</span> <span class="st">"Figure 7a: The dashed red line indicates the null hypothesis: there is no relationship</span><span class="sc">\n</span><span class="st">between temperature and cyanobacteria. It is a horizontal line placed on</span><span class="sc">\n</span><span class="st">the mean of the log-transformed phycocyanin values (approx. -0.5) indicating no relationship."</span>) <span class="sc">+</span>   </span>
+<span id="cb26-12"><a href="#cb26-12" aria-hidden="true" tabindex="-1"></a>    <span class="fu">theme</span>(<span class="at">legend.position =</span> <span class="st">"none"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stderr">
+<pre><code>Warning: Use of `cyanobacteria$phyco` is discouraged.
+ℹ Use `phyco` instead.</code></pre>
+</div>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="blog-post_files/figure-html/unnamed-chunk-11-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb28"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(cyanobacteria, <span class="fu">aes</span>(<span class="at">x =</span> temp, <span class="at">y =</span> <span class="fu">log</span>(ratio))) <span class="sc">+</span></span>
+<span id="cb28-2"><a href="#cb28-2" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_point</span>(<span class="at">color =</span> <span class="st">"cyan4"</span>) <span class="sc">+</span></span>
+<span id="cb28-3"><a href="#cb28-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_abline</span>(</span>
+<span id="cb28-4"><a href="#cb28-4" aria-hidden="true" tabindex="-1"></a>        <span class="fu">aes</span>(<span class="at">intercept =</span> <span class="fu">mean</span>(<span class="fu">log</span>(cyanobacteria<span class="sc">$</span>ratio)), <span class="at">slope =</span> <span class="dv">0</span>, <span class="at">color =</span> <span class="st">"firebrickred"</span>), </span>
+<span id="cb28-5"><a href="#cb28-5" aria-hidden="true" tabindex="-1"></a>            <span class="at">linewidth =</span> <span class="fl">1.5</span>, <span class="at">linetype =</span> <span class="st">"dashed"</span>) <span class="sc">+</span></span>
+<span id="cb28-6"><a href="#cb28-6" aria-hidden="true" tabindex="-1"></a>    <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"Temperature (ºC)"</span>, </span>
+<span id="cb28-7"><a href="#cb28-7" aria-hidden="true" tabindex="-1"></a>         <span class="at">y =</span> <span class="st">"log(Phycocyanin/Chlorophyll) "</span>, </span>
+<span id="cb28-8"><a href="#cb28-8" aria-hidden="true" tabindex="-1"></a>         <span class="at">title =</span> <span class="st">"Null Hypothesis of Temperature vs Cyanobacteria Ratio"</span>,</span>
+<span id="cb28-9"><a href="#cb28-9" aria-hidden="true" tabindex="-1"></a>         <span class="at">caption =</span> <span class="st">"Figure 7b: The dashed red line indicates the null hypothesis: there is no relationship</span><span class="sc">\n</span><span class="st">between temperature and cyanobacteria dominance. It is a horizontal line placed on</span><span class="sc">\n</span><span class="st">the mean of the log-transformed ratio values (approx. -3) indicating no relationship."</span>) <span class="sc">+</span></span>
+<span id="cb28-10"><a href="#cb28-10" aria-hidden="true" tabindex="-1"></a>    <span class="fu">theme</span>(<span class="at">legend.position =</span> <span class="st">"none"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stderr">
+<pre><code>Warning: Use of `cyanobacteria$ratio` is discouraged.
+ℹ Use `ratio` instead.</code></pre>
+</div>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="blog-post_files/figure-html/unnamed-chunk-11-2.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb30"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Visualization of the alternative hypotheses</span></span>
+<span id="cb30-2"><a href="#cb30-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb30-3"><a href="#cb30-3" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(cyanobacteria, <span class="fu">aes</span>(<span class="at">x =</span> temp, <span class="at">y =</span> <span class="fu">log</span>(phyco))) <span class="sc">+</span></span>
+<span id="cb30-4"><a href="#cb30-4" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_point</span>(<span class="at">color =</span> <span class="st">"cyan4"</span>) <span class="sc">+</span></span>
+<span id="cb30-5"><a href="#cb30-5" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_smooth</span>(<span class="at">method =</span> <span class="st">"lm"</span>, <span class="at">color =</span> <span class="st">"darkmagenta"</span>, <span class="at">se =</span> <span class="cn">TRUE</span>) <span class="sc">+</span></span>
+<span id="cb30-6"><a href="#cb30-6" aria-hidden="true" tabindex="-1"></a>    <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"Temperature (ºC)"</span>, </span>
+<span id="cb30-7"><a href="#cb30-7" aria-hidden="true" tabindex="-1"></a>         <span class="at">y =</span> <span class="st">"log(Phycocyanin)"</span>, </span>
+<span id="cb30-8"><a href="#cb30-8" aria-hidden="true" tabindex="-1"></a>         <span class="at">title =</span> <span class="st">"Alternative Hypothesis of Temperature vs Phycocyanin"</span>, </span>
+<span id="cb30-9"><a href="#cb30-9" aria-hidden="true" tabindex="-1"></a>         <span class="at">caption =</span> <span class="st">"Figure 8a: The purple line indicates the alternative hypothesis: there is a relationship </span><span class="sc">\n</span><span class="st">between temperature and cyanobacteria. It is a positive straight line and is moderately steep,</span><span class="sc">\n</span><span class="st">indicating a positive relationship between temperature and cyanobacteria. The confidence</span><span class="sc">\n</span><span class="st">bands are shaded in gray and are indicate greater uncertainty at extreme temperatures"</span>) <span class="sc">+</span>   </span>
+<span id="cb30-10"><a href="#cb30-10" aria-hidden="true" tabindex="-1"></a>    <span class="fu">theme</span>(<span class="at">legend.position =</span> <span class="st">"none"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stderr">
+<pre><code>`geom_smooth()` using formula = 'y ~ x'</code></pre>
+</div>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="blog-post_files/figure-html/unnamed-chunk-12-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb32"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(cyanobacteria, <span class="fu">aes</span>(<span class="at">x =</span> temp, <span class="at">y =</span> <span class="fu">log</span>(ratio))) <span class="sc">+</span></span>
+<span id="cb32-2"><a href="#cb32-2" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_point</span>(<span class="at">color =</span> <span class="st">"cyan4"</span>) <span class="sc">+</span></span>
+<span id="cb32-3"><a href="#cb32-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_smooth</span>(<span class="at">method =</span> <span class="st">"lm"</span>, <span class="at">color =</span> <span class="st">"darkmagenta"</span>, <span class="at">se =</span> <span class="cn">TRUE</span>) <span class="sc">+</span></span>
+<span id="cb32-4"><a href="#cb32-4" aria-hidden="true" tabindex="-1"></a>    <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"Temperature (ºC)"</span>, </span>
+<span id="cb32-5"><a href="#cb32-5" aria-hidden="true" tabindex="-1"></a>         <span class="at">y =</span> <span class="st">"log(Phycocyanin/Chlorophyll) "</span>, </span>
+<span id="cb32-6"><a href="#cb32-6" aria-hidden="true" tabindex="-1"></a>         <span class="at">title =</span> <span class="st">"Alternative Hypothesis of Temperature vs Cyanobacteria Ratio"</span>,</span>
+<span id="cb32-7"><a href="#cb32-7" aria-hidden="true" tabindex="-1"></a>         <span class="at">caption =</span> <span class="st">"Figure 8b: The purple line indicates the alternative hypothesis: there is a relationship between</span><span class="sc">\n</span><span class="st">temperature and cyanobacteria dominance. It is a negative straight line and is moderately steep,</span><span class="sc">\n</span><span class="st">indicating a negative relationship between temperature and cyanobacteria. The confidence</span><span class="sc">\n</span><span class="st">bands are shaded in gray and are indicate greater uncertainty at extreme temperatures"</span>) <span class="sc">+</span></span>
+<span id="cb32-8"><a href="#cb32-8" aria-hidden="true" tabindex="-1"></a>    <span class="fu">theme</span>(<span class="at">legend.position =</span> <span class="st">"none"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stderr">
+<pre><code>`geom_smooth()` using formula = 'y ~ x'</code></pre>
+</div>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="blog-post_files/figure-html/unnamed-chunk-12-2.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="model-estimates" class="level2">
+<h2 class="anchored" data-anchor-id="model-estimates">Model estimates</h2>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb34"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb34-1"><a href="#cb34-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Models</span></span>
+<span id="cb34-2"><a href="#cb34-2" aria-hidden="true" tabindex="-1"></a>phyco_lm   <span class="ot">&lt;-</span> <span class="fu">lm</span>(<span class="fu">log</span>(phyco) <span class="sc">~</span> temp <span class="sc">+</span> site_type <span class="sc">+</span> month, <span class="at">data =</span> cyanobacteria)   </span>
+<span id="cb34-3"><a href="#cb34-3" aria-hidden="true" tabindex="-1"></a>ratio_lm <span class="ot">&lt;-</span> <span class="fu">lm</span>(<span class="fu">log</span>(ratio) <span class="sc">~</span> temp <span class="sc">+</span> site_type <span class="sc">+</span> month, <span class="at">data =</span> cyanobacteria)   </span>
+<span id="cb34-4"><a href="#cb34-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb34-5"><a href="#cb34-5" aria-hidden="true" tabindex="-1"></a><span class="co"># Model outputs</span></span>
+<span id="cb34-6"><a href="#cb34-6" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(phyco_lm)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>
+Call:
+lm(formula = log(phyco) ~ temp + site_type + month, data = cyanobacteria)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-2.2572 -0.7756 -0.2078  0.6216  4.8342 
+
+Coefficients:
+                 Estimate Std. Error t value Pr(&gt;|t|)    
+(Intercept)      -3.17160    0.52160  -6.081 3.52e-09 ***
+temp              0.08885    0.02631   3.376 0.000828 ***
+site_typewetland  1.47915    0.21038   7.031 1.31e-11 ***
+month6           -0.60394    0.19893  -3.036 0.002601 ** 
+month7           -0.52578    0.18589  -2.828 0.004983 ** 
+month8           -1.13085    0.20112  -5.623 4.20e-08 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 1.196 on 310 degrees of freedom
+Multiple R-squared:  0.2783,    Adjusted R-squared:  0.2667 
+F-statistic: 23.91 on 5 and 310 DF,  p-value: &lt; 2.2e-16</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb36"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb36-1"><a href="#cb36-1" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(ratio_lm)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>
+Call:
+lm(formula = log(ratio) ~ temp + site_type + month, data = cyanobacteria)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-2.9077 -0.3671 -0.0967  0.2771  3.4710 
+
+Coefficients:
+                 Estimate Std. Error t value Pr(&gt;|t|)    
+(Intercept)      -1.95348    0.30640  -6.376  6.6e-10 ***
+temp             -0.03044    0.01546  -1.969  0.04984 *  
+site_typewetland -0.33368    0.12358  -2.700  0.00731 ** 
+month6           -0.13994    0.11686  -1.198  0.23200    
+month7            0.02440    0.10920   0.223  0.82335    
+month8           -0.02418    0.11814  -0.205  0.83794    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 0.7024 on 310 degrees of freedom
+Multiple R-squared:  0.06072,   Adjusted R-squared:  0.04557 
+F-statistic: 4.008 on 5 and 310 DF,  p-value: 0.001543</code></pre>
+</div>
+</div>
+<section id="cyanobacteria-abundance" class="level3">
+<h3 class="anchored" data-anchor-id="cyanobacteria-abundance">Cyanobacteria abundance</h3>
+<p><code>temp</code></p>
+<p>Holding all other variables constant, each 1ºC increase in water temperature is associated with a 0.08885 increase in log(phycocyanin). It’s p value = 3.52e-09 which means that there is a 3.52e-09 probability that we observe a slope at least as extreme as 0.08885 if there were no relationship between temperature and cyanobacteria biomass. Thus we reject the null hypothesis and conclude there is evidence for a relationship between temperature and cyanobacteria biomass.</p>
+<p><code>site_typewetland</code></p>
+<p>Holding all other variables constant, wetland sampling locations have log(phycocyanin) values 1.47915 higher than river sampling locations.</p>
+<p><code>month6</code></p>
+<p>Holding all other variables constant, samples in June have log(phycocyanin) values 0.60394 lower than samples in May.</p>
+<p><code>month7</code></p>
+<p>Holding all other variables constant, samples in July have log(phycocyanin) values 0.52578 lower than samples in May.</p>
+<p><code>month8</code></p>
+<p>Holding all other variables constant, samples in August have log(phycocyanin) values 1.13085 lower than samples in May.</p>
+<p>All coefficients have p-values less than 0.05 making them all statistically different from 0.</p>
+</section>
+<section id="cyanobacteria-dominance" class="level3">
+<h3 class="anchored" data-anchor-id="cyanobacteria-dominance">Cyanobacteria dominance</h3>
+<p><code>temp</code></p>
+<p>Holding all other variables constant, each 1ºC increase in water temperature is associated with a 0.03044 decrease in log(ratio). It’s p value = 0.04984 which means that there is a 0.04984 probability that we observe a slope at least as extreme as -0.03044 if there were no relationship between temperature and cyanobacteria dominance. Thus we reject the null hypothesis and conclude there is evidence for a relationship between temperature and cyanobacteria dominance.</p>
+<p><code>site_typewetland</code></p>
+<p>Holding all other variables constant, wetland sampling locations have log(ratio) values 0.33368 lower than river sampling locations. It’s p-value is 0.00731, meaning that there is a 0.00731 probability that we observe a value at least as extreme as 0.33368 if site type had no effect on log(ratio) values.</p>
+<p><code>month6</code></p>
+<p>Holding all other variables constant, samples in June have log(ratio) values 0.13994 lower than samples in May.</p>
+<p><code>month7</code></p>
+<p>Holding all other variables constant, samples in July have log(ratio) values 0.02440 greater than samples in May.</p>
+<p><code>month8</code></p>
+<p>Holding all other variables constant, samples in August have log(ratio) values 0.02418 lower than samples in May.</p>
+<p><code>month6</code>, <code>month7</code>, <code>month8</code> have p-values greater than 0.05 making them all not statistically different from 0.</p>
+</section>
+</section>
+</section>
+<section id="questions-for-feedback" class="level1">
+<h1>Questions for feedback</h1>
+<p>Should I tone down the DAG? What is okay to remove, if anything?</p>
+<p>I thought it would be best to use the log-transformation because the data were not normally distributed. In other papers I have read regarding algal blooms, most analyses conduct the log-transformation for this reason. Though, even after I applied the log transformation, I don’t think the <code>phyco</code> variable is super normal. Should I do something else? How should I go about this?</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb38"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb38-1"><a href="#cb38-1" aria-hidden="true" tabindex="-1"></a><span class="fu">shapiro.test</span>(<span class="fu">log</span>(cyanobacteria<span class="sc">$</span>phyco))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>
+    Shapiro-Wilk normality test
+
+data:  log(cyanobacteria$phyco)
+W = 0.94842, p-value = 4.498e-09</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb40"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb40-1"><a href="#cb40-1" aria-hidden="true" tabindex="-1"></a><span class="fu">qqnorm</span>(<span class="fu">log</span>(cyanobacteria<span class="sc">$</span>phyco)) </span>
+<span id="cb40-2"><a href="#cb40-2" aria-hidden="true" tabindex="-1"></a><span class="fu">qqline</span>(<span class="fu">log</span>(cyanobacteria<span class="sc">$</span>phyco), <span class="at">col =</span> <span class="st">"red"</span>, <span class="at">lwd =</span> <span class="dv">2</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="blog-post_files/figure-html/unnamed-chunk-14-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>Since I am using log-transformed data, should my statistical model include log in the response variable? By that I mean <span class="math inline">\(\log(\text{cyanobacteria biomass}) = \beta_0 + \beta_1 \text{Temperature} + \beta_2\text{Wetland} + \beta_3\text{June} + \beta_4\text{July} + \beta_5\text{August}\)</span></p>
+<p>I also have to transform it back to be able to interpret the results?</p>
+<p>Should I have not used geom_smooth() for visualizing the alternative hypotheses.</p>
+</section>
+<section id="references" class="level1">
+<h1>References</h1>
+<p>Bonilla, Sylvia, et al.&nbsp;“Nutrients and Not Temperature Are the Key Drivers for Cyanobacterial Biomass in the Americas.” Harmful Algae, vol.&nbsp;121, Jan.&nbsp;2023, p.&nbsp;102367. ScienceDirect, https://doi.org/10.1016/j.hal.2022.102367. CDC. “Harmful Algal Blooms and Your Health.” Harmful Algal Bloom (HAB)-Associated Illness, 10 Nov.&nbsp;2026, https://www.cdc.gov/harmful-algal-blooms/about/index.html.</p>
+<p>“Types of Harmful Algal Blooms.” Harmful Algal Bloom (HAB)-Associated Illness, 10 Nov.&nbsp;2026, https://www.cdc.gov/harmful-algal-blooms/about/types-of-harmful-algal-blooms.html.</p>
+<p>Han, Pyo Il, et al.&nbsp;“Seasonal Dynamics of Algal Communities and Key Environmental Drivers in the Subpolar Front Zone off Eastern Korea.” Biology, vol.&nbsp;14, no. 7, June 2025, p.&nbsp;738. PubMed Central, https://doi.org/10.3390/biology14070738.</p>
+<p>Killam, Daniel, et al.&nbsp;Long-Term Forcings: Generating and Searching for Trends in a Whole-Bay Remote Sensed Turbidity Record from 2002-Present.</p>
+<p>Lürling, Miquel, et al.&nbsp;“Response of Natural Cyanobacteria and Algae Assemblages to a Nutrient Pulse and Elevated Temperature.” Frontiers in Microbiology, vol.&nbsp;9, Aug.&nbsp;2018, p.&nbsp;1851. PubMed Central, https://doi.org/10.3389/fmicb.2018.01851.</p>
+<p>Poor, E.K., and Carpenter, K., 2024, Plankton taxonomy and water quality in the Tualatin River Basin to the west of Portland, Oregon, during the summers of 2018-21: U.S. Geological Survey data release, https://doi.org/10.5066/P9HJ8JH5.</p>
+<p>Striebel, Maren, et al.&nbsp;“Phytoplankton Responses to Temperature Increases Are Constrained by Abiotic Conditions and Community Composition.” Oecologia, vol.&nbsp;182, no. 3, Nov.&nbsp;2016, pp.&nbsp;815–27. Springer Link, https://doi.org/10.1007/s00442-016-3693-3.</p>
+<p>Traver-Azuara, Judith, et al.&nbsp;“Complex Interplay between the Microalgae and Their Microbiome in Production Raceways.” Bioresource Technology, vol.&nbsp;432, Sept.&nbsp;2025, p.&nbsp;132650. ScienceDirect, https://doi.org/10.1016/j.biortech.2025.132650.</p>
+<p>Tualatin Riverkeepers. Cyanobacteria and the Tualatin River - What to Know. https://tualatinriverkeepers.org/about-us/news-updates/cyanobacteria-and-the-tualatin-river-what-to-know. Accessed 26 Nov.&nbsp;2026.</p>
+<p>US EPA. Climate Change and Freshwater Harmful Algal Blooms. Overviews and Factsheets. 5 Sept.&nbsp;2013, https://www.epa.gov/habs/climate-change-and-freshwater-harmful-algal-blooms.</p>
+<p>US EPA, OW. Learn about Harmful Algae, Cyanobacteria and Cyanotoxins. Overviews and Factsheets. 6 June 2018, https://www.epa.gov/habs/learn-about-harmful-algae-cyanobacteria-and-cyanotoxins.</p>
+<p>U.S. Geological Survey. Harmful Algal Blooms and Drinking Water in Oregon. 20 Nov.&nbsp;2025, https://www.usgs.gov/centers/oregon-water-science-center/science/harmful-algal-blooms-and-drinking-water-oregon.</p>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

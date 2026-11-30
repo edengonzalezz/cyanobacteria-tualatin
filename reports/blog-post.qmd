@@ -1,0 +1,545 @@
+# Cyanobacteria in the Tualatin River Basin
+
+
+# Question and data
+
+## Context and background
+
+Algal blooms are considered harmful if they release toxins (CDC). Toxins from harmful cyanobacteria species such as _Microcystis_, _Dolichospermum_, _Planktothrix_, are called cyanotoxins, and pose large ecological and public health concerns (US EPA). Specifically, cyanotoxins cause mortality among aquatic organisms, including endangered species, and can contaminate drinking water supplies (U.S. Geological Survey). In Oregon, their hot, dry summers that make the Tualatin River Basin particularly sucessptible to algal blooms. In the Tualatin River Basin's harmful algal blooms (HABs) come from cyanobacteria, also known as blue green algae (Tualatin Riverkeepers).
+
+All algae are not equal as different algal taxa (bacillariophyta, cyanobacteria, chlorophyta, cryptophyta, dinophtya, euglenophyta) and their respective species can create different types of algal blooms. These range from nuisance blooms, which generally pose no direct poisoning but create aesthetic concerns, to harmful algal blooms which produce toxins and pose threats to aquatic ecosystems and public health. Most, if not all, bodies of water have some mixture of these algal taxa and it is referred to as community composition. Taxa differ substantially in their resource acquisition strategies which causes fluctuating community composition (Traver-Azuara et al.). The abundance of cyanobacteria in the Tualatin River Basin can differ between sites, seasons, and years, as different environmental factors create conditions that either encourage or hinder algal growth for based on the species's biological sensitivities.
+
+Temperature is known to be the a major contributor to algal blooms, and consequently, HABs (US EPA). Among environmental variables, temperature's affect on algal community composition remains most notable (Han et al., Striebel et al.). Warmer water generally increases algal growth, but whether it specifically favors cyanobacteria over other algae is contested. Some researchers argue cyanobacteria gain a competitive advantage at higher temperatures, while others find their growth optima are not consistently higher than those of other algae (Bonilla et al.; Lürling et al.). Thus, it is important to understand the relationship between temperature and cyanobacteria. In the Basin, Clean Water Services (CWS) partners with the U.S. Geological Survey (USGS) to monitor cyanobacteria (Tualatin Riverkeepers). Though not all cyanobacteria release cyanotoxins, all of them release phycocyanin, which makes  phycocyanin an effective relative proxy of cyanobacterial presence and abundance. This information may provide insight on harmful algal blooms.  
+
+This analysis attempts to isolate the effect of temperature on cyanobacterial abundance in the Tualatin River Basin. First, it estimates the effect temperaure has on cyanobacteria biomass, using phycocyanin as a proxy. Then, it uses the ratio of phycocynanin over chlorophyll-a to measure relative cyanobacterial dominance.
+
+
+
+## Question
+
+**Does water temperature affect cyanobacteria biomass and its dominance in algal community composition of the Tualatin River Basin?**
+
+
+## Theorized causal relationships are described with a DAG
+```{mermaid} 
+flowchart LR
+
+temperature([Temperature])
+  phycocyanin{{Phycocyanin}}
+  algal_species(HABs)
+  year[Year]
+  month[Month]
+  site[Site]
+  DO[DO]
+  pH[pH]
+  nutrients(Nutrients)
+  water(Water Levels)
+
+  temperature --> algal_species 
+  year --> temperature
+  year --> nutrients
+  year --> water
+  year --> phycocyanin
+  month --> temperature
+  month --> nutrients
+  month --> water
+  month --> phycocyanin
+  site --> phycocyanin
+  site --> temperature
+  site --> nutrients
+  site --> water
+  water --> nutrients
+  water --> temperature
+  water --> algal_species
+  water --> phycocyanin
+  nutrients --> algal_species
+  nutrients --> phycocyanin
+  temperature --> phycocyanin
+  algal_species --> phycocyanin
+  phycocyanin --> DO
+  phycocyanin --> pH
+  
+
+  classDef treatment fill:#fee2e2,stroke:#ef4444,color:#7f1d1d
+  classDef outcome fill:#dcfce7,stroke:#16a34a
+  classDef mediator fill:#f0faf7,stroke:#f0faf7
+  class temperature treatment
+  class phycocyanin outcome
+  class nutrients mediator
+  class algal_species mediator
+  class water mediator
+
+  linkStyle 19 stroke-width:3px
+
+```
+
+```{mermaid}
+flowchart LR
+
+temperature([Temperature])
+  phyco_chl{{Phycocyanin/Chlorophyll }}
+  algal_species(HABs)
+  year[Year]
+  month[Month]
+  site[Site]
+  DO[DO]
+  pH[pH]
+  nutrients(Nutrients)
+  water(Water Levels)
+
+  temperature --> algal_species 
+  year --> temperature
+  year --> phyco_chl
+  year --> water  
+  year --> nutrients
+  month --> temperature
+  month --> nutrients
+  month --> phyco_chl
+  month --> water
+  site --> phyco_chl
+  site --> temperature
+  site --> nutrients
+  site --> water
+  nutrients --> algal_species
+  nutrients --> phyco_chl
+  water --> nutrients
+  water --> temperature
+  water --> algal_species
+  water --> phyco_chl
+  temperature --> phyco_chl
+  algal_species --> phyco_chl
+  phyco_chl --> DO
+  phyco_chl --> pH
+
+  classDef treatment fill:#fee2e2,stroke:#ef4444,color:#7f1d1d
+  classDef outcome fill:#dcfce7,stroke:#16a34a
+  classDef mediator fill:#f0faf7,stroke:#f0faf7
+  class temperature treatment
+  class phyco_chl outcome
+  class nutrients mediator
+  class algal_species mediator
+  class water mediator
+
+  linkStyle 19 stroke-width:3px
+```
+
+
+## Dataset 
+
+The data, _Plankton taxonomy and water quality in the Tualatin River Basin to the west of Portland, Oregon, during the summers of 2019-21_,  were collected by the USGS to monitor water quality in the Tualatin River Basin. Specifically, the data were collected with the purpose to understand how water discharged from the upstream natural treatment wetland (Fernhill Wetlands) affect algal species and water quality in the Tualatin River. Each row in `Water_Quality_Data.csv` represents a the value of a singular water quality parameter at a site on a specific date. Each parameter is given a seperate row for each parameter, even if it is for the same site and date. 
+
+
+Poor, E.K., and Carpenter, K., 2024, Plankton taxonomy and water quality in the Tualatin River Basin to the west of Portland, Oregon, during the summers of 2018-21: U.S. Geological Survey data release, https://doi.org/10.5066/P9HJ8JH5.
+
+
+## Data are explained using text and figures
+
+
+```{r}
+# Load package
+library(tidyverse)
+set_theme(theme_bw())
+
+# Load clean data
+cyanobacteria <- read_csv("output/output.csv") |> 
+    mutate(month = as.character(month),
+           year = as.character(year))
+```
+
+#### Response Variables
+```{r}
+# Visualize the distribution of the response variables
+
+# Response variable: phycocyanin
+ggplot(cyanobacteria, aes(x = phyco)) +
+    geom_histogram(binwidth = 10, fill = "cyan4") + 
+    labs(x = "Phycocyanin (ug/L)", 
+        y = "Count", 
+        title = "Distribution of Phycocyanin",
+        caption = "Figure 1a: Distribution of phycocyanin, the data are bounded by zero and right skewed. An observation of 142.79 ug/L  causes the long tail.") 
+
+    
+# Response variable: ratio (phycocyanin/chlorophyll)
+ggplot(cyanobacteria, aes(x = ratio)) +
+    geom_histogram(binwidth = 0.1, fill = "cyan4") + 
+    labs(x = "Phycocyanin/Chlorophyll", 
+        y = "Count", 
+        title = "Distribution of the Cyanobacteria Ratio", 
+        caption = "Figure 1b: Distribution of the cyanobacteria ratio, the data are bounded by zero and right skewed.") 
+```
+Data do not appear to be normally distributed. In order to perform linear regression, must transform them on the log scale. 
+
+
+```{r}
+# Visualize the distribution of the response variables after log-transforming
+
+# Response variable: log(phycocyanin)
+ggplot(cyanobacteria, aes(x = log(phyco))) +
+    geom_histogram(binwidth = 0.3, fill = "cyan4") + 
+    labs(x = "log(Phycocyanin)", 
+        y = "Count", 
+        title = "Distribution of Log-transformed Phycocyanin", 
+        caption = "Figure 2a: Distribution of the log-transformed phycocyanin, the data are more normally distributed.\nThe distribution is wide and most of its values appear on the right. Values are bounded by -4.") 
+
+# Response variable: log(ratio)
+ggplot(cyanobacteria, aes(x = log(ratio))) +
+    geom_histogram(binwidth = 0.3, fill = "cyan4") + 
+    labs(x = "log(Phycocyanin/Chlorophyll)", 
+        y = "Count", 
+        title = "Distribution of Log-transformed Cyanobacteria Ratio ", 
+        caption = "Figure 2b: Distribution of the log-transformed ratio, the data are more normally distributed.\n The distibution is narrower than that of Figure 2a, more values appear on the right side. Values are bounded by -6.")
+```
+After applying the log-transfomation on the response variables, the data appear to be normally distributed, making it suitable for linear regression. 
+
+
+#### Response and explanatory variables
+
+```{r}
+# Visualize the relationship between the response and explanatory variables with
+
+# Without log-transformation 
+ggplot(cyanobacteria, aes(x = temp, y = phyco)) +
+    geom_point(color = "cyan2") +
+    labs(x = "Temperature (ºC)", 
+         y = "Phycocyanin (ug/L)", 
+         title = "Temperature vs Phycocyanin", 
+         caption = "Figure 3a: Relationship between temperature (ºC) and phycocyanin (ug/L).It is difficult to determine a\nrelationship between the variables. Though, there appears to be a slight poisitve relationship.")
+
+ggplot(cyanobacteria, aes(x = temp, y = ratio)) +
+    geom_point(color = "cyan2") +
+    labs(x = "Temperature (ºC)", 
+         y = "Phycocyanin/Chlorophyll ", 
+         title = "Temperature vs Cyanobacteria Ratio", 
+         caption = "Figure 3b: Relationship between temperature (ºC) and phycocyanin/chlorophyll ratio.It is difficult to determine a\nrelationship between the variables. Though, there appears to be a slight negative relationship.")
+
+# With log-transformation
+ggplot(cyanobacteria, aes(x = temp, y = log(phyco))) +
+    geom_point(color = "cyan4") +
+    labs(x = "Temperature (ºC)", 
+         y = "log(Phycocyanin)", 
+         title = "Temperature vs Log-transforned Phycocyanin", 
+         caption = "Figure 3c: Relationship between temperature (ºC) and log-transformed phycocyanin.\nThere is a strong, positive relationship between the variables. The data has high variation.") 
+
+ggplot(cyanobacteria, aes(x = temp, y = log(ratio))) +
+    geom_point(color = "cyan4") +
+    labs(x = "Temperature (ºC)", 
+         y = "log(Phycocyanin/Chlorophyll) ", 
+         title = "Temperature vs Log-transforned Cyanobacteria Ratio", 
+         caption = "Figure 3d: Relationship between temperature (ºC) and log-transformed phycocyanin/chlorophyll ratio.\nThere is a weak, negative relationship between the variables. The data appears slightly less variable than in Figure 3c.")
+```
+The relationship between temperature and the two explanatory variables are clearer in log-transformed data. Thus, all graphs and analysis will use log-transformed data. Log-transformed visualizations reveal high variation in the data. This suggests that other variables likey impact phycocyanin. 
+
+```{r}
+# Visualize the relationship between the response and explanatory variables
+# Add site type variable
+
+# Create custom color palette
+site_color <- c(
+  "river" = "aquamarine3",
+  "wetland" = "darkmagenta"
+)
+
+ggplot(cyanobacteria, aes(x = temp, y = log(phyco), color = site_type)) +
+    geom_point() +
+    scale_color_manual(values = site_color, name = "Site Type") +
+    labs(x = "Temperature (ºC)", 
+         y = "log(Phycocyanin) ", 
+         title = "Temperature vs Log-transformed Phycocyanin and Site Type", 
+         caption = "Figure 4a: Relationship between temperature and phycocyanin in river and wetland sites.\nRiver sites show a weak, negative relationship between temperature and phycocyanin.\nWetland sites show a poitive relationship between temperature and  phycocyanin.") 
+ggplot(cyanobacteria, aes(x = temp, y = log(ratio), color = site_type)) +
+    geom_point() +
+    scale_color_manual(values = site_color, name = "Site Type") +
+    labs(x = "Temperature (ºC)", 
+         y = "log(Phycocyanin/Chlorophyll) ", 
+         title = "Temperature vs Log-transformed Cyanobacteria Ratio and Site Type", 
+         caption = "Figure 4b: Relationship between temperature and cyanobacteria ratio in river and wetland sites.\nRiver sites show a strong negative relationship between temperature and cyanobacteria ratio.\nWetland sites show a weak, poitive relationship between temperature and cyanobacteria ratio.") 
+```
+There are distinct relationships between temperature and the response variables between site types. Generally, the river sites have negative relationships between temperature and phycocyanin and the cyanobacteria ratio. Wetland sites have weaker, positive relationships between the variables. The wetland sites also appear to have higher variation than the river sites. There are also more wetland observations than river. 
+
+```{r}
+# Visualize the relationship between the response and explanatory variables
+# Add month variable, a proxy for season 
+ 
+# Create a custom color pallette
+months_color <- c(
+  "5" = "aquamarine3",
+  "6" = "cornflowerblue",
+  "7" = "darkmagenta",
+  "8" = "deeppink2")
+
+# Relabel names
+month_names <- c("5" = "May", "6" = "June", "7" = "July", "8" = "August")
+
+ggplot(cyanobacteria, aes(x = temp, y = log(phyco), color = as.factor(month))) +
+    geom_point() +
+    facet_wrap(~month, labeller = as_labeller(month_names)) +
+    scale_color_manual(values = months_color, name = "Month") +
+    labs(x = "Temperature (ºC)", 
+         y = "log(Phycocyanin) ", 
+         title = "Temperature vs Phycocyanin by Month", 
+         caption = "Figure 5a: Relationship between temperature and phycocyanin in May to August.\nAll months show a slight positive relationship between temperature and phycocyanin.\nThere is more variability among the data in May and July.\nMay has the highest phycocyanin values. July has the highest temperatures.") +
+    theme(legend.position = "none")
+
+ggplot(cyanobacteria, aes(x = temp, y = log(ratio), color = as.factor(month))) +
+    geom_point() +
+    facet_wrap(~month, labeller = as_labeller(month_names)) +
+    scale_color_manual(values = months_color, name = "Month") +
+    labs(x = "Temperature (ºC)", 
+         y = "log(Phycocyanin/Chlorophyll) ", 
+         title = "Temperature vs Cyanobacteria Ratio by Month", 
+         caption = "Figure 5b: Relationship between temperature and cyanobacteria ratio in May to August.\nAll months show a slight negative relationship between temperature and cyanobacteria ratio.\nMay has the greatest variability and cyanobacteria abundance values.") +
+    theme(legend.position = "none")
+
+```
+All months show the same general relationship between temperature and the response variables. For phycocyanin, all show a weak, positve relationship. For cyanobacteria ratio, all show a weak, negative relationship. July had the most variability among both analyses. Data points in June and August were closer to each other. All months have relatively similar amounts of data.
+
+```{r}
+# Visualize the relationship between the response and explanatory variables
+# Add the year variable 
+# Create a custom color pallette
+years_color <- c(
+  "2019" = "aquamarine3",
+  "2020" = "cornflowerblue",
+  "2021" = "darkmagenta"
+)
+ 
+ggplot(cyanobacteria, aes(x = temp, y = log(phyco), color = as.factor(year))) +
+    geom_point() +
+    facet_wrap(~year) +
+    scale_color_manual(values = years_color, name = "Year") +
+    labs(x = "Temperature (ºC)", 
+         y = "log(Phycocyanin) ", 
+         title = "Temperature vs Phycocyanin, by Year", 
+         caption = "Figure 6a: Relationship between temperature and phycocyanin in 2019, 2020, and 2021.\nAll years show a slight positive relationship between temperature and phycocyanin.\n 2019 experienced lower temperatures than in 2020.\nIn both 2019 and 2020, most of the data is within 20-25ºC and most log(Phycocyanin) are below zero") +
+    theme(legend.position = "none") 
+
+ggplot(cyanobacteria, aes(x = temp, y = log(ratio), color = as.factor(year))) +
+    geom_point() +
+    facet_wrap(~year) +
+    scale_color_manual(values = years_color, name = "Year") +
+    labs(x = "Temperature", 
+         y = "log(Phycocyanin/Chlorophyll)", 
+         title = "Temperature vs Cyanobacteria Ratio, by Year",
+         caption = "Figure 6b: Relationship between temperature and cyanobacteria ratio in 2019, 2020, and 2021.\n2019 shows a stronger negative relationship than in 2020.\n2019 has the greatest variability and cyanobacteria abundance values.") +
+    theme(legend.position = "none") 
+```
+All years show the same general relationship between temperature and the response variables. For phycocyanin, all show a weak, positve relationship. For cyanobacteria ratio, all show a weak, negative relationship. Though, there was a noticeable difference in the relationship between temperature and cyanobacteria ratio in 2019 to 2020. In 2020, there was almost no relationship between the variables. There were only 5 data points for 2021, thus no conclusions could be drawn for that year. 
+
+
+
+
+
+
+# Statistical Model
+
+
+$\text{cyanobacteria biomass} = \beta_0 + \beta_1 \text{Temperature} + \beta_2\text{Wetland} + \beta_3\text{June} + \beta_4\text{July} + \beta_5\text{August}$
+
+$\text{cyanobacteria dominance} = \beta_0 + \beta_1 \text{Temperature} + \beta_2\text{Wetland} + \beta_3\text{June} + \beta_4\text{July} + \beta_5\text{August}$
+
+This analysis requires two statistical models as temperature is expected to increase with cyanobacteria, but it is unknown if temperature increases cyanobacterial dominance in the Tualatin River Basin. Based on the graphs, accounting for site type reveals different relationships between temperature and both cyanobacteria biomass and dominance and should therefore be included in the model. Similarly, the graphs for months indicate that there are different expected temperatures for each month. Since month explains a lot of variation in the data, the variable should be included. The year variable should not be included as both 2019 and 2020 have similar distributions and variation. The year 2021 has too little data to have year serve as a meaningful predictor variable. 
+
+
+## Potential limitations
+
+It is important to note that the model uses log-transformed phycocyanin and phycocyanin/chlorophyll values to perform linear regression. 
+A limitation of the model is that it does not account for water levels as there is no variable in the data that measures water levels. Although nutrients do impact cyanobacteria, there is no direct "before and after" of the nutrient levels. Thus, the nutrient columns in the data reflect more the result of the current cyanobacteria biomass and abundance, rather than influencing either or both. There may also be an interaction between temperature and site type that the additive model does not account for (should I make it interactive?).
+
+
+I also used ANOVA first to determine which variables provide meaningful information. Was that a good move? Or is this cheating?
+```{r}
+#  ANOVA for including or not incluing month 
+site_no_month <- lm(log(phyco) ~ temp + site_type, data = cyanobacteria)
+site_month <- lm(log(phyco) ~ temp + site_type + month, data = cyanobacteria)
+
+anova(site_no_month, site_month)
+# F = 10.675, p = 1.07e-06, include month 
+
+#  ANOVA for including or not incluing year 
+site_year <- lm(log(phyco) ~ temp + site_type + month + year, data = cyanobacteria)
+anova(site_month, site_year)
+# F = 1.1474, p = 0.3188 , do not include year
+
+#  ANOVA for including interactive term 
+site_interactive <- lm(log(phyco) ~ temp*site_type + month + year, data = cyanobacteria)
+anova(site_month, site_interactive)
+# F = 3.419, p = 0.01769 , maybe I should include?
+```
+
+
+
+# Inference 
+
+## Hypotheses are stated 
+
+$H_0: \text{There is no effect of temperature on cyanobacteria in the Tualatin River Basin}$
+$H_A: \text{There is an effect of temperature on cyanobacteria in the Tualatin River Basin}$
+
+
+$H_0: \text{There is no effect of temperature on cyanobacteria dominance in the Tualatin River Basin}$
+$H_A: \text{There is an effect of temperature on cyanobacteria dominance in the Tualatin River Basin}$
+
+
+```{r}
+# Visualization of the null hypotheses
+
+ggplot(cyanobacteria, aes(x = temp, y = log(phyco))) +
+    geom_point(color = "cyan4") +
+    geom_abline(
+        aes(intercept = mean(log(cyanobacteria$phyco)), slope = 0,  color = "firebrickred"), 
+            linewidth = 1.5, linetype = "dashed") +
+    labs(x = "Temperature (ºC)", 
+         y = "log(Phycocyanin)", 
+         title = "Null Hypothesis of Temperature vs Phycocyanin", 
+         caption = "Figure 7a: The dashed red line indicates the null hypothesis: there is no relationship\nbetween temperature and cyanobacteria. It is a horizontal line placed on\nthe mean of the log-transformed phycocyanin values (approx. -0.5) indicating no relationship.") +   
+    theme(legend.position = "none")
+
+
+ggplot(cyanobacteria, aes(x = temp, y = log(ratio))) +
+    geom_point(color = "cyan4") +
+    geom_abline(
+        aes(intercept = mean(log(cyanobacteria$ratio)), slope = 0, color = "firebrickred"), 
+            linewidth = 1.5, linetype = "dashed") +
+    labs(x = "Temperature (ºC)", 
+         y = "log(Phycocyanin/Chlorophyll) ", 
+         title = "Null Hypothesis of Temperature vs Cyanobacteria Ratio",
+         caption = "Figure 7b: The dashed red line indicates the null hypothesis: there is no relationship\nbetween temperature and cyanobacteria dominance. It is a horizontal line placed on\nthe mean of the log-transformed ratio values (approx. -3) indicating no relationship.") +
+    theme(legend.position = "none")
+```
+
+
+```{r}
+# Visualization of the alternative hypotheses
+
+ggplot(cyanobacteria, aes(x = temp, y = log(phyco))) +
+    geom_point(color = "cyan4") +
+    geom_smooth(method = "lm", color = "darkmagenta", se = TRUE) +
+    labs(x = "Temperature (ºC)", 
+         y = "log(Phycocyanin)", 
+         title = "Alternative Hypothesis of Temperature vs Phycocyanin", 
+         caption = "Figure 8a: The purple line indicates the alternative hypothesis: there is a relationship \nbetween temperature and cyanobacteria. It is a positive straight line and is moderately steep,\nindicating a positive relationship between temperature and cyanobacteria. The confidence\nbands are shaded in gray and are indicate greater uncertainty at extreme temperatures") +   
+    theme(legend.position = "none")
+
+
+ggplot(cyanobacteria, aes(x = temp, y = log(ratio))) +
+    geom_point(color = "cyan4") +
+    geom_smooth(method = "lm", color = "darkmagenta", se = TRUE) +
+    labs(x = "Temperature (ºC)", 
+         y = "log(Phycocyanin/Chlorophyll) ", 
+         title = "Alternative Hypothesis of Temperature vs Cyanobacteria Ratio",
+         caption = "Figure 8b: The purple line indicates the alternative hypothesis: there is a relationship between\ntemperature and cyanobacteria dominance. It is a negative straight line and is moderately steep,\nindicating a negative relationship between temperature and cyanobacteria. The confidence\nbands are shaded in gray and are indicate greater uncertainty at extreme temperatures") +
+    theme(legend.position = "none")
+```
+
+## Model estimates
+
+
+```{r}
+# Models
+phyco_lm   <- lm(log(phyco) ~ temp + site_type + month, data = cyanobacteria)   
+ratio_lm <- lm(log(ratio) ~ temp + site_type + month, data = cyanobacteria)   
+
+# Model outputs
+summary(phyco_lm)
+summary(ratio_lm)
+```
+
+### Cyanobacteria abundance
+`temp`
+
+Holding all other variables constant, each 1ºC increase in water temperature is associated with a 0.08885 increase in log(phycocyanin). It's p value = 3.52e-09 which means that there is a 3.52e-09 probability that we observe a slope at least as extreme as 0.08885 if there were no relationship between temperature and cyanobacteria biomass. Thus we reject the null hypothesis and conclude there is evidence for a relationship between temperature and cyanobacteria biomass. 
+
+`site_typewetland`
+
+Holding all other variables constant, wetland sampling locations have log(phycocyanin) values 1.47915 higher than river sampling locations.
+
+`month6`
+
+Holding all other variables constant, samples in June have log(phycocyanin) values 0.60394 lower than samples in May.
+
+`month7`
+
+Holding all other variables constant, samples in July have log(phycocyanin) values 0.52578 lower than samples in May.
+
+`month8`
+
+Holding all other variables constant, samples in August have log(phycocyanin) values 1.13085 lower than samples in May.
+
+All coefficients have p-values less than 0.05 making them all statistically different from 0. 
+
+
+
+### Cyanobacteria dominance
+`temp`
+
+Holding all other variables constant, each 1ºC increase in water temperature is associated with a 0.03044 decrease in log(ratio). It's p value = 0.04984 which means that there is a 0.04984 probability that we observe a slope at least as extreme as -0.03044 if there were no relationship between temperature and cyanobacteria dominance. Thus we reject the null hypothesis and conclude there is evidence for a relationship between temperature and cyanobacteria dominance. 
+
+`site_typewetland`
+
+Holding all other variables constant, wetland sampling locations have log(ratio) values 0.33368 lower than river sampling locations. It's p-value is 0.00731, meaning that there is a 0.00731 probability that we observe a value at least as extreme as 0.33368 if site type had no effect on log(ratio) values.
+
+`month6`
+
+Holding all other variables constant, samples in June have log(ratio) values 0.13994 lower than samples in May.
+
+`month7`
+
+Holding all other variables constant, samples in July have log(ratio) values 0.02440 greater than samples in May.
+
+`month8`
+
+Holding all other variables constant, samples in August have log(ratio) values 0.02418 lower than samples in May.
+
+`month6`, `month7`, `month8` have p-values greater than 0.05 making them all not statistically different from 0. 
+
+
+# Questions for feedback
+
+Should I tone down the DAG? What is okay to remove, if anything?
+
+I thought it would be best to use the log-transformation because the data were not normally distributed. In other papers I have read regarding algal blooms, most analyses conduct the log-transformation for this reason. Though, even after I applied the log transformation, I don't think the `phyco` variable is super normal. Should I do something else? How should I go about this?
+
+```{r}
+shapiro.test(log(cyanobacteria$phyco))
+qqnorm(log(cyanobacteria$phyco)) 
+qqline(log(cyanobacteria$phyco), col = "red", lwd = 2)
+
+```
+
+Since I am using log-transformed data, should my statistical model include log in the response variable? By that I mean
+$\log(\text{cyanobacteria biomass}) = \beta_0 + \beta_1 \text{Temperature} + \beta_2\text{Wetland} + \beta_3\text{June} + \beta_4\text{July} + \beta_5\text{August}$
+
+I also have to transform it back to be able to interpret the results?
+
+Should I have not used geom_smooth() for visualizing the alternative hypotheses.
+
+
+
+
+
+# References
+Bonilla, Sylvia, et al. “Nutrients and Not Temperature Are the Key Drivers for Cyanobacterial Biomass in the Americas.” Harmful Algae, vol. 121, Jan. 2023, p. 102367. ScienceDirect, https://doi.org/10.1016/j.hal.2022.102367.
+CDC. “Harmful Algal Blooms and Your Health.” Harmful Algal Bloom (HAB)-Associated Illness, 10 Nov. 2026, https://www.cdc.gov/harmful-algal-blooms/about/index.html.
+
+
+“Types of Harmful Algal Blooms.” Harmful Algal Bloom (HAB)-Associated Illness, 10 Nov. 2026, https://www.cdc.gov/harmful-algal-blooms/about/types-of-harmful-algal-blooms.html.
+
+Han, Pyo Il, et al. “Seasonal Dynamics of Algal Communities and Key Environmental Drivers in the Subpolar Front Zone off Eastern Korea.” Biology, vol. 14, no. 7, June 2025, p. 738. PubMed Central, https://doi.org/10.3390/biology14070738.
+
+Killam, Daniel, et al. Long-Term Forcings: Generating and Searching for Trends in a Whole-Bay Remote Sensed Turbidity Record from 2002-Present.
+
+Lürling, Miquel, et al. “Response of Natural Cyanobacteria and Algae Assemblages to a Nutrient Pulse and Elevated Temperature.” Frontiers in Microbiology, vol. 9, Aug. 2018, p. 1851. PubMed Central, https://doi.org/10.3389/fmicb.2018.01851.
+
+Poor, E.K., and Carpenter, K., 2024, Plankton taxonomy and water quality in the Tualatin River Basin to the west of Portland, Oregon, during the summers of 2018-21: U.S. Geological Survey data release, https://doi.org/10.5066/P9HJ8JH5.
+
+Striebel, Maren, et al. “Phytoplankton Responses to Temperature Increases Are Constrained by Abiotic Conditions and Community Composition.” Oecologia, vol. 182, no. 3, Nov. 2016, pp. 815–27. Springer Link, https://doi.org/10.1007/s00442-016-3693-3.
+
+Traver-Azuara, Judith, et al. “Complex Interplay between the Microalgae and Their Microbiome in Production Raceways.” Bioresource Technology, vol. 432, Sept. 2025, p. 132650. ScienceDirect, https://doi.org/10.1016/j.biortech.2025.132650.
+
+Tualatin Riverkeepers. Cyanobacteria and the Tualatin River - What to Know. https://tualatinriverkeepers.org/about-us/news-updates/cyanobacteria-and-the-tualatin-river-what-to-know. Accessed 26 Nov. 2026.
+
+US EPA. Climate Change and Freshwater Harmful Algal Blooms. Overviews and Factsheets. 5 Sept. 2013, https://www.epa.gov/habs/climate-change-and-freshwater-harmful-algal-blooms.
+
+US EPA, OW. Learn about Harmful Algae, Cyanobacteria and Cyanotoxins. Overviews and Factsheets. 6 June 2018, https://www.epa.gov/habs/learn-about-harmful-algae-cyanobacteria-and-cyanotoxins.
+
+U.S. Geological Survey. Harmful Algal Blooms and Drinking Water in Oregon. 20 Nov. 2025, https://www.usgs.gov/centers/oregon-water-science-center/science/harmful-algal-blooms-and-drinking-water-oregon.
