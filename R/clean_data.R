@@ -1,10 +1,11 @@
 library(tidyverse)
+library(sf)
 
 
 # Load seperate data sets 
 
-water_quality <- read_csv("data/Water_Quality_Data.csv")
-site_info <- read_csv("data/Site_Information.csv")
+water_quality <- read_csv("data/Water_Quality_Data.csv") 
+site_info <- read_csv("data/Site_Information.csv") 
 
 
 # Clean 
@@ -30,12 +31,26 @@ wetland <- site_info$Site_Number[1:24]
 # not necessary to make a river vector, as the rest of the columns (site_info$Site_Number[25:32]) are river 
 cyanobacteria$site_type <- ifelse(cyanobacteria$Site_Number %in% wetland, "wetland", "river")
 
-# Create column for blooms 
-# Setting phycocyanin values over the 0.90 quantile as a bloom
-bloom_cutoff <- quantile(cyanobacteria$phyco, 0.90)
-cyanobacteria$bloom <- as.integer(cyanobacteria$phyco > bloom_cutoff)
+sites_sf <- st_as_sf(site_info, coords = c("Longitude", "Latitude"), crs = "EPSG:4326")
+
+river_sites_sf <- sites_sf |> 
+  filter(!str_detect(Site_Name, "WETLAND"))
+
+river_sites_sf <- river_sites_sf[order(st_coordinates(river_sites_sf)[, 1]), ]
+river_sites_sf <- rbind(sites_sf[sites_sf$Site_Number == "USGS_453021123051800", ], river_sites_sf)
+
+difference <- st_distance(river_sites_sf[-nrow(river_sites_sf), ], river_sites_sf[-1, ], by_element = TRUE)
+river_sites_sf$distance <- c(0, cumsum(as.numeric(difference))) / 1000
+
+
+
+cyanobacteria <- cyanobacteria |> 
+  left_join(st_drop_geometry(river_sites_sf)[, c("Site_Number", "distance")], by = "Site_Number") |> 
+  mutate(distance = if_else(site_type == "wetland", 0, distance))
+
 
 
 
 # Write csv
-write_csv(cyanobacteria, "cyanobacteria-tualatin/output/output.csv")
+write_csv(cyanobacteria, "output/output.csv")
+

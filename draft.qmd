@@ -1,0 +1,744 @@
+---
+title: "Cyanobacteria Abundance and Dominance"
+description:  Temperature & Cyanobacteria in the Tualatin River Basin
+date: 12-09-26
+categories: [MEDS, Algae, R, Statistics]
+format: 
+  html:
+    code-fold: true
+    toc: true
+draft: false
+---
+
+# Context and background
+
+![Source: [FERNHILL](https://fernhillnts.org/)](https://images.squarespace-cdn.com/content/v1/589e00d1cd0f68b476429ca0/1521835981181-42R01R781GGRYCXR472S/FernhillWetlands16.jpg)
+
+
+
+Algae are ubiquitous aquatic organisms, present in nearly every water body[^1]. In fact, most bodies of water comtain some mixture of algal taxa (commonly known as diatoms, cyanobacteria, cryptonomads, dinoflagellates, euglenoids, green-algae) and it is referred to as community composition. Because taxa differ substantially in their resource acquisition strategies, community composition is constantly fluctuating[^2]. Different taxa and species also create different types of algal bloom. These range from nuisance blooms, which generally pose no direct poisoning but create aesthetic concerns, to harmful algal blooms (HABs) which produce toxins and pose threats to aquatic ecosystems and public health[^3].
+
+Toxins from harmful cyanobacteria species such as *Microcystis*, *Dolichospermum*, *Planktothrix*, are called cyanotoxins, and pose serious ecological and public health concerns[^4]. Specifically, cyanotoxins cause mortality among aquatic organisms, including endangered species, and can contaminate drinking water supplies [^4]. In Oregon, the Tualatin River Basin's HABs come from cyanobacteria[^5], also known as blue-green algae. The abundance and dominance of cyanobacteria in the Tualatin River Basin can differ between sites, seasons, and years, as different environmental factors create conditions that either encourage or hinder algal growth for based on the species's biological sensitivities.
+
+The Fernhill Wetlands are a natural water treatment system that purifies and cools wastewater in Washington County, Oregon[^6]. After an initial purification process, the system uses ammonia-eating microbes to serve as the nutrient filter, waterfalls to aerate the water, plants to remove more nutrients, and evapotranspiration to cool the water[^7]. Managed by [Clean Water Services](https://cleanwaterservices.org/our-water/treatment-process/forest-grove/) (CWS), the treatment system prioritizes biological remediation at every step. Nevertheless, Oregon's hot summer months make even the most ecologically sound ecosystems succesptible to some algal bloom events. An estimate of 7 million gallons of water flow through the wetlands and into the Tualatin River each day[^8]. Discharges of such magnitude contianing potentially large amounts of cyanobacteria have the ability to reshape the downstream river conditions. 
+
+
+Temperature is known to be a major contributor to algal blooms, and consequently, HABs[^9]. Among environmental variables, temperature's affect on algal community composition remains most notable[^10][^11]. Warmer water generally increases algal growth, but whether it specifically favors cyanobacteria over other algae is contested. Some researchers argue cyanobacteria gain a competitive advantage at higher temperatures, while others find their growth optima are not consistently higher than those of other algae[^12][^13]. Thus, it is important to understand the relationship between temperature and cyanobacteria. In the Basin, CWS partners with the U.S. Geological Survey (USGS) to monitor cyanobacteria[^5]. Though not all cyanobacteria release cyanotoxins, all of them release phycocyanin, which makes phycocyanin an effective relative proxy of cyanobacterial presence and abundance. This information may provide insight on harmful algal blooms.
+
+
+In this analysis, I estimate the effect of water temperature on cyanobacteria at sites in the Tualatin River, accounting for distance from the wetlands. First, I estimate the effect temperaure has on cyanobacteria abundance, using phycocyanin as a proxy. Then, I use the ratio of phycocynanin to chlorophyll-a, the pigment present in all algal taxa, to measure relative cyanobacterial dominance. More concisely, I ask: **Does water temperature affect cyanobacteria abundance and/or dominance in the Tualatin River?**
+
+
+## Theorized causal relationships
+
+```{mermaid}
+flowchart LR
+
+temperature([Temperature])
+  phycocyanin{{Phycocyanin}}
+  dist([Distance to Wetland])
+  algal_species(HABs)
+  month[Month]
+  DO[DO]
+  pH[pH]
+  nutrients(Nutrients)
+
+  
+  month --> temperature
+  month --> nutrients
+  month --> phycocyanin
+  dist --> phycocyanin
+  dist --> temperature
+  dist --> nutrients
+  nutrients --> phycocyanin
+  temperature --> phycocyanin
+  phycocyanin --> algal_species
+  phycocyanin --> DO
+  phycocyanin --> pH
+  
+
+  classDef explanatory fill:#F2D7EE,stroke:#A5668B
+  classDef response fill:#B8EBD0,stroke:#16A34A
+  classDef mediator fill:#F0FAF7,stroke:#F0FAF7
+  classDef other fill:#E5FCFF,stroke:#8CC7A1
+  class temperature explanatory
+  class phycocyanin response
+  class nutrients mediator
+  class dist explanatory
+  class month explanatory
+  class algal_species other
+  class DO other
+  class pH other
+```
+
+```{mermaid}
+flowchart LR
+
+temperature([Temperature])
+  phyco_chl{{Phycocyanin/Chlorophyll }}
+  dist([Distance to Wetland])
+  algal_species(HABs)
+  month[Month]
+  DO[DO]
+  pH[pH]
+  nutrients(Nutrients)
+
+  
+  month --> temperature
+  month --> nutrients
+  month --> phyco_chl
+  dist --> phyco_chl
+  dist --> temperature
+  dist --> nutrients
+  nutrients --> phyco_chl
+  temperature --> phyco_chl
+  phyco_chl --> algal_species
+  phyco_chl --> DO
+  phyco_chl --> pH
+  
+
+  classDef explanatory fill:#F2D7EE,stroke:#A5668B
+  classDef response fill:#B8EBD0,stroke:#16A34A
+  classDef mediator fill:#F0FAF7,stroke:#F0FAF7
+  classDef other fill:#E5FCFF,stroke:#8CC7A1
+  class temperature explanatory
+  class phyco_chl response
+  class nutrients mediator
+  class dist explanatory
+  class month explanatory
+  class algal_species other
+  class DO other
+  class pH other
+```
+
+## About the Data
+
+```{r, results='hide', echo=FALSE}
+# Load packages
+library(tidyverse)
+library(tmap)
+library(stars)
+library(sf)
+set_theme(theme_bw())
+
+
+# Load water quality 
+water_quality <- read_csv("data/Water_Quality_Data.csv") 
+unique(water_quality$Parameter)
+unique(water_quality$Unit)
+```
+
+
+```{r, results='hide', echo=FALSE}
+# Load site data
+sites_df <- read_csv("data/Site_Information.csv") 
+# Create new column 
+wetland <- sites_df$Site_Number[1:24]
+sites_df$site_type <- ifelse(sites_df$Site_Number %in% wetland, "wetland", "river")
+
+# Make the df a stars object 
+sites <- st_as_sf(sites_df, coords = c("Longitude", "Latitude"), crs =4269)
+
+# Number of sites per site type 
+print(sum(str_detect(sites$Site_Name, "WETLAND")))
+print(sum(!str_detect(sites$Site_Name, "WETLAND")))
+
+```
+
+The data, *Plankton taxonomy and water quality in the Tualatin River Basin to the west of Portland, Oregon, during the summers of 2019-21*, were collected by the USGS to monitor water quality in the Tualatin River Basin.  The data were collected with the purpose to understand how water discharged from the upstream Fernhill Wetlands (natural water treatment wetland) affect algal species and water quality in the Tualatin River. The water quality parameters the dataset records are: chlorophyll a (ug/L), dissolved oxygen (mg/L), oxygen saturation (%) , pH, phycocyanin (ug/L), specific conductance (uS/cm), turbidity (FNU), and water temperature (ºC). Each row in the dataset represents a value of a singular water quality parameter at a site on a specific date. Although the dataset includes dissolved oxygen, oxygen saturation, and pH, algal activity directly alters these parameters. These measured parameters should be interpreted as a response to cyanobacterial abundance and dominance as opposed to a driver of either.
+
+Since site generally influences algal community composition[^14], I mapped the sites colored by site type (i.e. river or wetland) to see the spatial extent of the data.
+```{r, sampling_area_map}
+# Map the sites 
+tm_basemap("Esri.WorldTopoMap") +
+tm_shape(sites) +
+    tm_dots(size = 1, fill = "site_type", fill_alpha = 0.6, 
+    fill.legend = tm_legend(title = "Site Type", 
+    position = tm_pos_out("right", "center"), frame.lwd = 0.4)) +
+tm_title("Water Sampling Locations") + 
+tm_grid(lines = FALSE, labels.size = 0.4) +
+tm_scalebar(position = tm_pos_out("center", "bottom")) +     
+tm_compass(position = c("right", "top")) + 
+tm_credits("Source: USGS", position = tm_pos_out("center", "bottom")) + 
+tm_layout(frame.lwd = 0.4)
+```
+The dataset measures water quality parameters at 32 sites: there are 24 wetland sites and 8 river sites. From this map, it is clear that river sites have greater spatial variation than wetland sites.  
+
+
+Data citation:
+
+Poor, E.K., and Carpenter, K., 2024, Plankton taxonomy and water quality in the Tualatin River Basin to the west of Portland, Oregon, during the summers of 2018-21: U.S. Geological Survey data release, https://doi.org/10.5066/P9HJ8JH5.
+
+
+## Reading in the data 
+
+As mentioned, the original data had a single row per parameter as opposed to a column per water quality parameter for each site. This caused the same site and date combination to be repeated multiple times. Thus, I had to preform some data wrangling. I grouped the water quality data by site number, date, and parameter and calculated the mean of the values. I then pivoted wider to create columns for water temperature, phycocyanin, and chlorophyll a. After this step, I created a new column called ratio that divided phycocyanin by chlorophyll to estimate cyanobacteria abundance. I created another column called site_type to distinguish between wetland and river sites.  
+
+Because the water quality dataset did not contain each site's distance from the wetland, I calculated it from the site's coordinates. I converted the site information dataset into a simple feature (sf) object and calculated each river site's cummualative distance (km) downstream from the USGS_453021123051800 wetland site. Every wetland site recieved a distance of 0. Detailed looka at the calculations can be found on [GitHub](https://github.com/edengonzalezz/cyanobacteria-tualatin/tree/aa27fa21eeac0f93e49697ccd857978e88db1aaf/R). Although this approach ignores the river's meanders, it provides a reasonable relative measure of the site's distance from the wetland for an analysis of this scale. 
+
+Since I am most interested in the relationship between temperature at the river sites, I filtered the for the river sites. 
+```{r}
+# Load river data
+river <- read_csv("output/output.csv") |> 
+    filter(site_type == "river") |> 
+    select(-site_type) |> 
+    mutate(month = as.character(month),
+           year = as.character(year))
+```
+
+
+# Prelimary data exploration
+
+## Response Variables
+
+```{r}
+# Visualize the distribution of the response variables: phyco and ratio
+
+# Response variable: phycocyanin
+ggplot(river, aes(x = phyco)) +
+    geom_histogram(binwidth = 0.05, fill = "cyan4") + 
+    geom_vline(xintercept = mean(river$phyco),
+             linetype = "dashed",
+             linewidth = 1.5,
+             color = "orchid2",
+             size = 0.8) + 
+    geom_vline(xintercept = mean(river$phyco) + (2 * sd(river$phyco)),
+             linetype = "dotted",
+             size = 0.8) + 
+    geom_vline(xintercept = mean(river$phyco) - (2 * sd(river$phyco)),
+             linetype = "dotted",
+             size = 0.8) + 
+    labs(x = "Phycocyanin (ug/L)", 
+        y = "Count", 
+        title = "Distribution of Phycocyanin",
+        caption = "Figure 1a: Distribution of phycocyanin, the data are bounded by zero and right skewed.") 
+
+    
+# Response variable: ratio (phycocyanin/chlorophyll)
+ggplot(river, aes(x = ratio)) +
+    geom_histogram(binwidth = 0.05, fill = "cyan4") + 
+        geom_vline(xintercept = mean(river$ratio),
+             linetype = "dashed",
+             linewidth = 1.5,
+             color = "orchid2",
+             size = 0.8) + 
+        geom_vline(xintercept = mean(river$ratio) + (2 * sd(river$ratio)),
+             linetype = "dotted",
+             size = 0.8) + 
+        geom_vline(xintercept = mean(river$ratio) - (2 * sd(river$ratio)),
+             linetype = "dotted",
+             size = 0.8) + 
+
+    labs(x = "Phycocyanin/Chlorophyll", 
+        y = "Count", 
+        title = "Distribution of Cyanobacteria Ratio", 
+        caption = "Figure 1b: Distribution of the cyanobacteria ratio, the data are bounded by zero and right skewed.") 
+```
+The response variables are not normally distributed. In order to perform linear regression, I will log-transform the phycocyanin and ratio values. 
+
+```{r}
+# Visualize the distribution of the response variables after log-transforming
+
+# Response variable: log(phycocyanin)
+ggplot(river, aes(x = log(phyco))) +
+    geom_histogram(binwidth = 0.5, fill = "cyan4") + 
+    geom_vline(xintercept = mean(log(river$phyco)),
+             linetype = "dashed",
+             linewidth = 1.5,
+             color = "orchid2",
+             size = 0.8) + 
+    geom_vline(xintercept = mean(log(river$phyco)) + (2 * sd(log(river$phyco))),
+             linetype = "dotted",
+             size = 0.8) + 
+    geom_vline(xintercept = mean(log(river$phyco)) - (2 * sd(log(river$phyco))),
+             linetype = "dotted",
+             size = 0.8) + 
+
+    labs(x = "log(Phycocyanin)", 
+        y = "Count", 
+        title = "Distribution of Log-transformed Phycocyanin", 
+        caption = "Figure 2a: Phycocyanin values are no longer right skewed.\nThe distribution is wide and its values are bounded by -4.") 
+
+# Response variable: log(ratio)
+ggplot(river, aes(x = log(ratio))) +
+    geom_histogram(binwidth = 0.5, fill = "cyan4") + 
+    geom_vline(xintercept = mean(log(river$ratio)),
+             linetype = "dashed",
+             linewidth = 1.5,
+             color = "orchid2",
+             size = 0.8) + 
+        geom_vline(xintercept = mean(log(river$ratio)) + (2 * sd(log(river$ratio))),
+             linetype = "dotted",
+             size = 0.8) + 
+    geom_vline(xintercept = mean(log(river$ratio)) - (2 * sd(log(river$ratio))),
+             linetype = "dotted",
+             size = 0.8) + 
+    labs(x = "log(Phycocyanin/Chlorophyll)", 
+        y = "Count", 
+        title = "Distribution of Log-transformed Cyanobacteria Ratio ", 
+        caption = "Figure 2b: Cyanobacteria ratio values are no longer right skewed.\n The distibution is also wide and its values are bounded by -5.")
+```
+
+After applying the log-transfomation to the response variables, the data are no longer right skewed. It may appear to not be normally distributed, however it is important to consider that the river data only contains 44 rows. It is difficult to get normally distributed data to take shape of the bell curve with smaller sample sizes. Since it worked, I will continue the analysis with log-transformed response variables. 
+
+## Response and explanatory variables
+
+Temperature is my main variable of interest. 
+
+```{r}
+# Visualize the relationship between the response and explanatory variables 
+
+ggplot(river, aes(x = temp, y = log(phyco))) +
+    geom_point(color = "cyan4") +
+    labs(x = "Temperature (ºC)", 
+         y = "log(Phycocyanin)", 
+         title = "Temperature vs Log-transforned Phycocyanin", 
+         caption = "Figure 3a: There is a noticable, negative relationship between temperature and\nphycocyanin values. There is an increase in variation as temperature increases.\n When temeratures are above 20ºC, phycocyanin values may be higher than the negative trend suggests.") 
+
+ggplot(river, aes(x = temp, y = log(ratio))) +
+    geom_point(color = "cyan4") +
+    labs(x = "Temperature (ºC)", 
+         y = "log(Phycocyanin/Chlorophyll) ", 
+         title = "Temperature vs Log-transforned Cyanobacteria Ratio", 
+         caption = "Figure 3b: There is a strong, negative relationship between temperature and ratio.\n Variation appears consistent regardless of temperature, unlike in Figure 3a.")
+```
+
+Temperature appears to impact cyanobacteria abundance and dominance differently. Though there is a negative relationship between temperature and phycocyanin, as temperature increases, there is more variation in the values of phycocyanin. This is not the case for the phycocyanin/chlorophyll ratio. As temperature increases, there is a stronger decrease in the ratio values. Additionally, variation does not appear to change with the increase of temperature. 
+
+
+Next, let's add another dimension to this analysis. Distance from the cool Fernhill wetland waters must influence the system. Let's have a look. 
+```{r}
+# Visualize the relationship between the response and explanatory variables
+# Add site type variable
+
+ggplot(river, aes(x = temp, y = log(phyco), color = distance)) +
+    geom_point(size = 3) +
+    scale_color_gradient(low = "deepskyblue4", high = "paleturquoise1") + 
+    labs(x = "Temperature (ºC)", 
+         y = "log(Phycocyanin) ", 
+         color = "Distance (km)",
+         title = "Temperature vs Log-transformed Phycocyanin and Distance from Wetlands", 
+         caption = "Figure 4a: There is a negative relationship between temperature and phycocyanin with increasing variation.\nGenerally, values with higher temperatures also have a greater distance from the wetlands.") 
+ggplot(river, aes(x = temp, y = log(ratio), color = distance)) +
+    geom_point(size = 3) +
+    scale_color_gradient(low = "deepskyblue4", high = "paleturquoise1") + 
+    labs(x = "Temperature (ºC)", 
+         y = "log(Phycocyanin/Chlorophyll) ", 
+         color = "Distance (km)",
+         title = "Temperature vs Log-transformed Cyanobacteria Ratio and Distance from Wetlands", 
+         caption = "Figure 4b: There is a strong, negative relationship between temperature and ratio.\nGenerally, values with higher temperatures also have a greater distance from the wetlands.") 
+```
+The relationship between temperature and cyanobacterial abundance and dominance is relatively mirrored by the relationship with distance. As temperatures increase, the points become lighter indicating that distance is also increasing, all the while the response variables decrease. We would expect both cyanobacteria to increase as temperature increases. 
+
+In the case of phycocyanin, the measure of cyanobacterial abundance, once temperatures exceed 20ºC and distance exeeds 30 km, there is more variation in the possible values of phycocyanin. For the ratio, the measure of cyanobacterial dominance, this is not the case, there is a clear, negative relationship between temperature, distance, and cyanobacterial dominance. 
+
+In tandem, this suggests that phycocyanin decreases up until certain temperature and distance thresholds are met, cyanobacterial dominance decreases. Since we know that it is a cyanobacterial dominance is a measure of the phycocyanin values over the chlorophyll values, and the phycocyanin values mainly decrease even if they increase,the increasing temperatures favor other algal species other than cyanobacteria.   
+
+
+```{r}
+ggplot(river, aes(temp, log(chl), color = distance))+
+    geom_point(size = 3) +
+    scale_color_gradient(low = "deepskyblue4", high = "paleturquoise1") +
+    labs(x = "Temperature (ºC)", 
+         y = "log(Chlorophyll) ", 
+         color = "Distance (km)",
+         title = "Temperature vs Log-transformed Chlorophyll and Distance from Wetlands", 
+         caption = "Figure 4c: There is a positive relationship between temperature and chlorophyll values.\nAdditionally, the values appear curved, hinting at a non-linear relationship."
+```
+
+I also considered distance from the wetland to be confounding the realtionship we see between temperature and cyanobacteria. The Fernhill Wetlands not only purify the water but also cool the water that passes through its system. There is a fundamental underlying connection between temperature and distance. Before adding the response variables, let's take a look at both of these together. 
+
+There are distinct relationships between temperature and the response variables between site types. Generally, the river sites have negative relationships between temperature and phycocyanin and the cyanobacteria ratio. Wetland sites have weaker, positive relationships between the variables. The wetland sites also appear to have higher variation than the river sites. There are also more wetland observations than river.
+
+
+
+temperature increases the further we are from the wetland. but as temp increases, the amount of river decreases still
+
+```{r}
+cor(river$temp, river$distance)
+```
+
+
+Further we get from the wetland, , the warmer it is, and we decrease cyanobacteria abundance and dominance. Although it appeats that the change is greater with cyanobacterial dominance.
+
+```{r}
+# Visualize the relationship between the response and explanatory variables
+# Add month variable, a proxy for season 
+ 
+# Create a custom color pallette
+months_color <- c(
+  "5" = "aquamarine3",
+  "6" = "cornflowerblue",
+  "7" = "darkmagenta",
+  "8" = "deeppink2")
+
+# Relabel names
+month_names <- c("5" = "May", "6" = "June", "7" = "July", "8" = "August")
+
+ggplot(river, aes(x = temp, y = log(phyco), color = as.factor(month))) +
+    geom_point() +
+    facet_wrap(~month, labeller = as_labeller(month_names)) +
+    scale_color_manual(values = months_color, name = "Month") +
+    labs(x = "Temperature (ºC)", 
+         y = "log(Phycocyanin) ", 
+         title = "Temperature vs Phycocyanin by Month", 
+         caption = "Figure 5a: Relationship between temperature and phycocyanin in May to August.\nAll months show a slight positive relationship between temperature and phycocyanin.\nThere is more variability among the data in May and July.\nMay has the highest phycocyanin values. July has the highest temperatures.") +
+    theme(legend.position = "none")
+
+ggplot(river, aes(x = temp, y = log(ratio), color = as.factor(month))) +
+    geom_point() +
+    facet_wrap(~month, labeller = as_labeller(month_names)) +
+    scale_color_manual(values = months_color, name = "Month") +
+    labs(x = "Temperature (ºC)", 
+         y = "log(Phycocyanin/Chlorophyll) ", 
+         title = "Temperature vs Cyanobacteria Ratio by Month", 
+         caption = "Figure 5b: Relationship between temperature and cyanobacteria ratio in May to August.\nAll months show a slight negative relationship between temperature and cyanobacteria ratio.\nMay has the greatest variability and cyanobacteria abundance values.") +
+    theme(legend.position = "none")
+
+```
+
+All months show the same general relationship between temperature and the response variables. For phycocyanin, all show a weak, positve relationship. For cyanobacteria ratio, all show a weak, negative relationship. July had the most variability among both analyses. Data points in June and August were closer to each other. All months have relatively similar amounts of data.
+
+```{r}
+river |>  filter(site_type == "river") |> 
+ggplot( aes(x = distance, y = log(phyco), color = temp)) +
+    geom_point() +
+    facet_wrap(~month, labeller = as_labeller(month_names)) +
+    labs(x = "distance", 
+         y = "log(phyco) ", 
+         title = "temp vs phyco and Site Type and temp")
+
+river |>  filter(site_type == "river") |> 
+ggplot( aes(x = distance, y = log(ratio), color = temp)) +
+    geom_point() +
+    facet_wrap(~month, labeller = as_labeller(month_names)) +
+    labs(x = "distance", 
+         y = "log(ratio) ", 
+         title = "distance vs ratio and Site Type and temp")
+
+
+river |>  filter(site_type == "river") |> 
+ggplot( aes(x = temp, y = log(phyco), color = distance)) +
+    geom_point() +
+    facet_wrap(~month, labeller = as_labeller(month_names)) +
+    labs(x = "distance", 
+         y = "log(phyco) ", 
+         title = "temp vs phyco and Site Type and Distance")
+river |>  filter(site_type == "river") |> 
+ggplot( aes(x = distance, y = log(ratio), color = temp)) +
+    geom_point() +
+    facet_wrap(~month, labeller = as_labeller(month_names)) +
+    labs(x = "distance", 
+         y = "log(ratio ) ", 
+         title = "temp vs ratio and Site Type and Distance")
+```
+
+```{r}
+# Visualize the relationship between the response and explanatory variables
+# Add the year variable 
+# Create a custom color pallette
+years_color <- c(
+  "2019" = "aquamarine3",
+  "2020" = "cornflowerblue",
+  "2021" = "darkmagenta"
+)
+ 
+ggplot(river, aes(x = temp, y = log(phyco), color = as.factor(year))) +
+    geom_point() +
+    facet_wrap(~year) +
+    scale_color_manual(values = years_color, name = "Year") +
+    labs(x = "Temperature (ºC)", 
+         y = "log(Phycocyanin) ", 
+         title = "Temperature vs Phycocyanin, by Year", 
+         caption = "Figure 6a: Relationship between temperature and phycocyanin in 2019, 2020, and 2021.\nAll years show a slight positive relationship between temperature and phycocyanin.\n 2019 experienced lower temperatures than in 2020.\nIn both 2019 and 2020, most of the data is within 20-25ºC and most log(Phycocyanin) are below zero") +
+    theme(legend.position = "none") 
+
+ggplot(river, aes(x = temp, y = log(ratio), color = as.factor(year))) +
+    geom_point() +
+    facet_wrap(~year) +
+    scale_color_manual(values = years_color, name = "Year") +
+    labs(x = "Temperature", 
+         y = "log(Phycocyanin/Chlorophyll)", 
+         title = "Temperature vs Cyanobacteria Ratio, by Year",
+         caption = "Figure 6b: Relationship between temperature and cyanobacteria ratio in 2019, 2020, and 2021.\n2019 shows a stronger negative relationship than in 2020.\n2019 has the greatest variability and cyanobacteria abundance values.") +
+    theme(legend.position = "none") 
+```
+
+All years show the same general relationship between temperature and the response variables. For phycocyanin, all show a weak, positve relationship. For cyanobacteria ratio, all show a weak, negative relationship. Though, there was a noticeable difference in the relationship between temperature and cyanobacteria ratio in 2019 to 2020. In 2020, there was almost no relationship between the variables. There were only 5 data points for 2021, thus no conclusions could be drawn for that year.
+
+# Statistical Model
+
+$\text{cyanobacteria biomass} = \beta_0 + \beta_1 \text{Temperature} + \beta_2\text{Wetland} + \beta_3\text{June} + \beta_4\text{July} + \beta_5\text{August}$
+
+$\text{cyanobacteria dominance} = \beta_0 + \beta_1 \text{Temperature} + \beta_2\text{Wetland} + \beta_3\text{June} + \beta_4\text{July} + \beta_5\text{August}$
+
+This analysis requires two statistical models as temperature is expected to increase with cyanobacteria, but it is unknown if temperature increases cyanobacterial dominance in the Tualatin River Basin. Based on the graphs, accounting for site type reveals different relationships between temperature and both cyanobacteria biomass and dominance and should therefore be included in the model. Similarly, the graphs for months indicate that there are different expected temperatures for each month. Since month explains a lot of variation in the data, the variable should be included. The year variable should not be included as both 2019 and 2020 have similar distributions and variation. The year 2021 has too little data to have year serve as a meaningful predictor variable.
+
+## Potential limitations
+
+It is important to note that the model uses log-transformed phycocyanin and phycocyanin/chlorophyll values to perform linear regression. A limitation of the model is that it does not account for water levels as there is no variable in the data that measures water levels. Although nutrients do impact cyanobacteria, there is no direct "before and after" of the nutrient levels. Thus, the nutrient columns in the data reflect more the result of the current cyanobacteria biomass and abundance, rather than influencing either or both. There may also be an interaction between temperature and site type that the additive model does not account for (should I make it interactive?).
+
+I also used ANOVA first to determine which variables provide meaningful information. Was that a good move? Or is this cheating?
+
+```{r}
+#  ANOVA for including or not incluing month 
+site_no_month <- lm(log(phyco) ~ temp + site_type, data = river)
+site_month <- lm(log(phyco) ~ temp + site_type + month, data = river)
+
+anova(site_no_month, site_month)
+# F = 10.675, p = 1.07e-06, include month 
+
+#  ANOVA for including or not incluing year 
+site_year <- lm(log(phyco) ~ temp + site_type + month + year, data = river)
+anova(site_month, site_year)
+# F = 1.1474, p = 0.3188 , do not include year
+
+#  ANOVA for including interactive term 
+site_interactive <- lm(log(phyco) ~ temp*site_type + month + year, data = river)
+anova(site_month, site_interactive)
+# F = 3.419, p = 0.01769 , maybe I should include?
+```
+
+# Inference
+
+## Hypotheses are stated
+
+$H_0: \text{There is no effect of temperature on cyanobacteria in the Tualatin River Basin}$ $H_A: \text{There is an effect of temperature on cyanobacteria in the Tualatin River Basin}$
+
+$H_0: \text{There is no effect of temperature on cyanobacteria dominance in the Tualatin River Basin}$ $H_A: \text{There is an effect of temperature on cyanobacteria dominance in the Tualatin River Basin}$
+
+```{r}
+# Visualization of the null hypotheses
+
+ggplot(river, aes(x = temp, y = log(phyco))) +
+    geom_point(color = "cyan4") +
+    geom_abline(
+        aes(intercept = mean(log(river$phyco)), slope = 0,  color = "firebrickred"), 
+            linewidth = 1.5, linetype = "dashed") +
+    labs(x = "Temperature (ºC)", 
+         y = "log(Phycocyanin)", 
+         title = "Null Hypothesis of Temperature vs Phycocyanin", 
+         caption = "Figure 7a: The dashed red line indicates the null hypothesis: there is no relationship\nbetween temperature and river. It is a horizontal line placed on\nthe mean of the log-transformed phycocyanin values (approx. -0.5) indicating no relationship.") +   
+    theme(legend.position = "none")
+
+
+ggplot(river, aes(x = temp, y = log(ratio))) +
+    geom_point(color = "cyan4") +
+    geom_abline(
+        aes(intercept = mean(log(river$ratio)), slope = 0, color = "firebrickred"), 
+            linewidth = 1.5, linetype = "dashed") +
+    labs(x = "Temperature (ºC)", 
+         y = "log(Phycocyanin/Chlorophyll) ", 
+         title = "Null Hypothesis of Temperature vs Cyanobacteria Ratio",
+         caption = "Figure 7b: The dashed red line indicates the null hypothesis: there is no relationship\nbetween temperature and cyanobacteria dominance. It is a horizontal line placed on\nthe mean of the log-transformed ratio values (approx. -3) indicating no relationship.") +
+    theme(legend.position = "none")
+```
+
+```{r}
+# Visualization of the alternative hypotheses
+
+ggplot(river, aes(x = temp, y = log(phyco))) +
+    geom_point(color = "cyan4") +
+    geom_smooth(method = "lm", color = "darkmagenta", se = TRUE) +
+    labs(x = "Temperature (ºC)", 
+         y = "log(Phycocyanin)", 
+         title = "Alternative Hypothesis of Temperature vs Phycocyanin", 
+         caption = "Figure 8a: The purple line indicates the alternative hypothesis: there is a relationship \nbetween temperature and cyanobacteria. It is a positive straight line and is moderately steep,\nindicating a positive relationship between temperature and cyanobacteria. The confidence\nbands are shaded in gray and are indicate greater uncertainty at extreme temperatures") +   
+    theme(legend.position = "none")
+
+
+ggplot(river, aes(x = temp, y = log(ratio))) +
+    geom_point(color = "cyan4") +
+    geom_smooth(method = "lm", color = "darkmagenta", se = TRUE) +
+    labs(x = "Temperature (ºC)", 
+         y = "log(Phycocyanin/Chlorophyll) ", 
+         title = "Alternative Hypothesis of Temperature vs Cyanobacteria Ratio",
+         caption = "Figure 8b: The purple line indicates the alternative hypothesis: there is a relationship between\ntemperature and cyanobacteria dominance. It is a negative straight line and is moderately steep,\nindicating a negative relationship between temperature and cyanobacteria. The confidence\nbands are shaded in gray and are indicate greater uncertainty at extreme temperatures") +
+    theme(legend.position = "none")
+```
+
+## Model estimates
+
+```{r}
+# Models
+phyco_lm   <- lm(log(phyco) ~ temp + site_type + month, data = river)   
+ratio_lm <- lm(log(ratio) ~ temp + site_type + month, data = river)   
+
+# Model outputs
+summary(phyco_lm)
+summary(ratio_lm)
+```
+
+### Cyanobacteria abundance
+
+`temp`
+
+Holding all other variables constant, each 1ºC increase in water temperature is associated with a 0.08885 increase in log(phycocyanin). It's p value = 3.52e-09 which means that there is a 3.52e-09 probability that we observe a slope at least as extreme as 0.08885 if there were no relationship between temperature and cyanobacteria biomass. Thus we reject the null hypothesis and conclude there is evidence for a relationship between temperature and cyanobacteria biomass.
+
+`site_typewetland`
+
+Holding all other variables constant, wetland sampling locations have log(phycocyanin) values 1.47915 higher than river sampling locations.
+
+`month6`
+
+Holding all other variables constant, samples in June have log(phycocyanin) values 0.60394 lower than samples in May.
+
+`month7`
+
+Holding all other variables constant, samples in July have log(phycocyanin) values 0.52578 lower than samples in May.
+
+`month8`
+
+Holding all other variables constant, samples in August have log(phycocyanin) values 1.13085 lower than samples in May.
+
+All coefficients have p-values less than 0.05 making them all statistically different from 0.
+
+### Cyanobacteria dominance
+
+`temp`
+
+Holding all other variables constant, each 1ºC increase in water temperature is associated with a 0.03044 decrease in log(ratio). It's p value = 0.04984 which means that there is a 0.04984 probability that we observe a slope at least as extreme as -0.03044 if there were no relationship between temperature and cyanobacteria dominance. Thus we reject the null hypothesis and conclude there is evidence for a relationship between temperature and cyanobacteria dominance.
+
+`site_typewetland`
+
+Holding all other variables constant, wetland sampling locations have log(ratio) values 0.33368 lower than river sampling locations. It's p-value is 0.00731, meaning that there is a 0.00731 probability that we observe a value at least as extreme as 0.33368 if site type had no effect on log(ratio) values.
+
+`month6`
+
+Holding all other variables constant, samples in June have log(ratio) values 0.13994 lower than samples in May.
+
+`month7`
+
+Holding all other variables constant, samples in July have log(ratio) values 0.02440 greater than samples in May.
+
+`month8`
+
+Holding all other variables constant, samples in August have log(ratio) values 0.02418 lower than samples in May.
+
+`month6`, `month7`, `month8` have p-values greater than 0.05 making them all not statistically different from 0.
+
+```{r}
+wetland <- river |> filter((site_type == "wetland") & (year == 2020))
+```
+
+```{r}
+ggplot(wetland, aes(x= Date, y = phyco)) +
+    geom_point()
+```
+
+```{r}
+river <- river |> filter((site_type == "river"))
+
+ggplot(river, aes(x= Date, y = phyco)) +
+    geom_point() 
+```
+
+```{r}
+ggplot(river, aes(x= distance, y = temp)) +
+    geom_point()
+```
+
+```{r}
+ggplot(river, aes(x= distance, y = log(phyco))) +
+    geom_point()
+```
+
+```{r}
+ggplot(river, aes(x= temp, y = log(ratio), color = distance)) +
+    geom_point()
+
+ggplot(river, aes(x= distance, y = log(ratio), color = temp)) +
+    geom_point()
+```
+
+```{r}
+phyco_distance_lm <- lm(log(phyco) ~ temp + distance, data = river)
+summary(phyco_distance_lm)
+
+ratio_distance_lm <- lm(log(ratio) ~ temp + distance, data = river)
+summary(ratio_distance_lm)
+```
+
+```{r}
+phyco_distance_month_lm <- lm(log(phyco) ~ temp + distance + month, data = river)
+summary(phyco_distance_month_lm)
+ratio_distance_month_lm <- lm(log(ratio) ~ temp + distance + month, data = river)
+summary(ratio_distance_month_lm)
+
+```
+
+```{r}
+anova(phyco_distance_lm, phyco_distance_month_lm)
+anova(ratio_distance_lm, ratio_distance_month_lm)
+```
+
+```{r}
+phyco_distance_lm <- lm(log(phyco) ~ temp + distance, data = river)
+summary(phyco_distance_lm)
+
+ratio_distance_lm <- lm(log(ratio) ~ temp + distance, data = river)
+summary(ratio_distance_lm)
+```
+
+```{r}
+phyco_distance_lm <- lm(log(phyco) ~ temp + distance, data = river)
+summary(phyco_distance_lm)
+
+ratio_distance_lm <- lm(log(ratio) ~ temp + distance, data = river)
+summary(ratio_distance_lm)
+```
+
+```{r}
+phyco_distance_lm <- lm(log(phyco) ~ temp + distance + site_type, data = river)
+summary(phyco_distance_lm)
+
+ratio_distance_lm <- lm(log(ratio) ~ temp + distance + site_type, data = river)
+summary(ratio_distance_lm)
+```
+
+# Questions for feedback
+
+Should I tone down the DAG? What is okay to remove, if anything?
+
+I thought it would be best to use the log-transformation because the data were not normally distributed. In other papers I have read regarding algal blooms, most analyses conduct the log-transformation for this reason. Though, even after I applied the log transformation, I don't think the `phyco` variable is super normal. Should I do something else? How should I go about this?
+
+```{r}
+shapiro.test(log(river$phyco))
+qqnorm(log(river$phyco)) 
+qqline(log(river$phyco), col = "red", lwd = 2)
+```
+
+```{r}
+shapiro.test(log(river$ratio))
+qqnorm(log(river$ratio)) 
+qqline(log(river$ratio), col = "red", lwd = 2)
+```
+
+Since I am using log-transformed data, should my statistical model include log in the response variable? By that I mean $\log(\text{cyanobacteria biomass}) = \beta_0 + \beta_1 \text{Temperature} + \beta_2\text{Wetland} + \beta_3\text{June} + \beta_4\text{July} + \beta_5\text{August}$
+
+I also have to transform it back to be able to interpret the results?
+
+Should I have not used geom_smooth() for visualizing the alternative hypotheses.
+
+# References
+
+
+
+
+
+[^1]: Markov, Sergei A. “Algae | Environmental Sciences | Research Starters | EBSCOhost.” EBSCO, 2021, https://www.ebsco.com/research-starters/environmental-sciences/algae/.
+[^2]: Traver-Azuara, Judith, et al. “Complex Interplay between the Microalgae and Their Microbiome in Production Raceways.” Bioresource Technology, vol. 432, Sept. 2025, p. 132650. ScienceDirect, https://doi.org/10.1016/j.biortech.2025.132650.
+[^3]: US EPA, OW. Learn about Harmful Algae, Cyanobacteria and Cyanotoxins. Overviews and Factsheets. 6 June 2018, https://www.epa.gov/habs/learn-about-harmful-algae-cyanobacteria-and-cyanotoxins.
+[^4]: U.S. Geological Survey. Harmful Algal Blooms and Drinking Water in Oregon. 20 Nov. 2025, https://www.usgs.gov/centers/oregon-water-science-center/science/harmful-algal-blooms-and-drinking-water-oregon.
+[^5]: Tualatin Riverkeepers. Cyanobacteria and the Tualatin River - What to Know. https://tualatinriverkeepers.org/about-us/news-updates/cyanobacteria-and-the-tualatin-river-what-to-know. Accessed 26 Nov. 2026.
+[^6]: Tree for All Patners. “Fernhill Case Study.” Tree for All, https://www.jointreeforall.org/fernhill. Accessed 9 Dec. 2026.
+[^7]: “Treatment System.” Fernhill, https://fernhillnts.org/watertreatment. Accessed 9 Dec. 2026.
+[^8]: Forest Grove Water Resource Recovery Facility - Clean Water Services. https://cleanwaterservices.org/our-water/treatment-process/forest-grove/. Accessed 9 Dec. 2026.
+[^9]: US EPA. Climate Change and Freshwater Harmful Algal Blooms. Overviews and Factsheets. 5 Sept. 2013, https://www.epa.gov/habs/climate-change-and-freshwater-harmful-algal-blooms.
+[^10]: Han, Pyo Il, et al. “Seasonal Dynamics of Algal Communities and Key Environmental Drivers in the Subpolar Front Zone off Eastern Korea.” Biology, vol. 14, no. 7, June 2025, p. 738. PubMed Central, https://doi.org/10.3390/biology14070738.
+[^11]: Striebel, Maren, et al. “Phytoplankton Responses to Temperature Increases Are Constrained by Abiotic Conditions and Community Composition.” Oecologia, vol. 182, no. 3, Nov. 2016, pp. 815–27. Springer Link, https://doi.org/10.1007/s00442-016-3693-3.
+[^12]: Bonilla, Sylvia, et al. “Nutrients and Not Temperature Are the Key Drivers for Cyanobacterial Biomass in the Americas.” Harmful Algae, vol. 121, Jan. 2023, p. 102367. ScienceDirect, https://doi.org/10.1016/j.hal.2022.102367. CDC. “Harmful Algal Blooms and Your Health.” Harmful Algal Bloom (HAB)-Associated Illness, 10 Nov. 2026, https://www.cdc.gov/harmful-algal-blooms/about/index.html.
+[^13]: Lürling, Miquel, et al. “Response of Natural Cyanobacteria and Algae Assemblages to a Nutrient Pulse and Elevated Temperature.” Frontiers in Microbiology, vol. 9, Aug. 2018, p. 1851. PubMed Central, https://doi.org/10.3389/fmicb.2018.01851.
+[^14]: de Souza, Yasmin Rodrigues, et al. “Determinants of Cyanobacteria and Algae Diversity in Natural Freshwater Micro‐Ecosystems.” Environmental Microbiology, vol. 27, no. 8, Aug. 2025, p. e70157. PubMed Central, https://doi.org/10.1111/1462-2920.70157.
+
+
