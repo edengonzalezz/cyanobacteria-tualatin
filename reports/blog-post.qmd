@@ -557,9 +557,19 @@ The interecepts represents the predicted log(response variable) for a May sample
 
  
 
-# Conclusion
+# Discussion & Conclusion
 
-In the Tualatin River 
+Blooms like it hot[^17] has come to shape how scientists and the public percieve cyanobacteria in the warming world. As water temperatures rise, cyanobacteria are expected to take over. However, in the Tualatin River Basin, this pattern hider to find that I initally expected. 
+
+After accounting for distance from the Fernhill wetlands and month, temperature had no clear effect on cyanobacterial abundance. Each 1 ºC increase corresponded to a 3.6% change in phycocyanin, with a wide  95% confidence interval (−8.9% to 17.7%) that suggests that temperature can easily be associated with increases or decreases in cyanobacterial abundance. In the case of cyanobacterial dominance, the relationship between temperature and the ratio of phycocyanin to chlorophyll-a was much clearer and surprising. Each 1 ºC increase corresponded to a 20% decrease in the ratio (95% CI: −27% to −12%). Cyanobacteria remained relatively constant while total chlorophyll increased rapidly. This suggests that the other algae taxa responded to warmer water much faster and decreased the proportion of cyanobacteria in the river's community composition.
+
+Though interesting, there are some key details about cyanobacteria's biological properties to keep in mind. Cyanobacteria are often thought to gain their competitive edge at higher temperatures[^18]. The data hint at this as once temperatures hit above 20 ºC, phycocyanin becomes noticeably more variable (Figure 4a). In this graph, samples above that 20 ºC threshold appear to contradict the negative relationship that appeared before. Linear models treat every degree the same and cannot capture a threshold such as this. Nevertheless, the rapidly increasing chlorophyll-a values kept cyanobacteria from growing. 
+
+
+The results are encouraging for the Fernhill Wetlands. The wetlands release cool water into the Tualatin river, and the river sites closest to the never warmed bast about 19 ºC which is below the range where cyanobacteria have competitive advantages. Although this analysis in it of itself cannot say that the wetlands present blooms, but it appears that the cooling water hinders their growth to some extent. Several next steps could sharpen the analysis. Implemeting a mixed effects model could help account for the repeated sampling, and flow data would address the largest unmeasured confounder. Additionally looking at the USGS plankton taxonmy data could confirm that the algae that are thriving in the further warmer environments are non-toxic. Blooms do like it hot, but in the Tualatin River Basin, there is competition for these warm waters. 
+
+
+
 
 
 [^1]: Markov, Sergei A. “Algae | Environmental Sciences | Research Starters | EBSCOhost.” EBSCO, 2021, https://www.ebsco.com/research-starters/environmental-sciences/algae/.
@@ -578,3 +588,5 @@ In the Tualatin River
 [^14]: de Souza, Yasmin Rodrigues, et al. “Determinants of Cyanobacteria and Algae Diversity in Natural Freshwater Micro‐Ecosystems.” Environmental Microbiology, vol. 27, no. 8, Aug. 2025, p. e70157. PubMed Central, https://doi.org/10.1111/1462-2920.70157.
 [^15]: U.S. Geological Survey. Fernhill Natural Treatment Wetlands: https://www.usgs.gov/centers/oregon-water-science-center/science/fernhill-natural-treatment-wetlands&ved=2ahUKEwj8mtG748qYAxUvAYAAHYSGM7MQFnoECCEQAQ&usg=AOvVaw2PosMMYX94rR76sD_QgchE
 [^16]: “Oregon Weather by Season: Climate Guide by Region & City.” Oregon Information, 23 Oct. 2026, https://oregoninformation.com/blog/oregon-weather-seasons/.
+[^17]: Paerl, Hans W., and Jef Huisman. "Blooms Like It Hot." *Science*, vol. 320, no. 5872, Apr. 2008, pp. 57–58, https://doi.org/10.1126/science.1155398.
+[^18]: Berg, Mine, and Martha Sutula. Factors Affecting Growth of Cyanobacteria.
