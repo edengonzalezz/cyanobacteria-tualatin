@@ -1,11 +1,10 @@
 # Cyanobacteria in the Tualatin River Basin
 ## Statistics for Environmental Data Science
 
-https://edengonzalezz.github.io/cyanobacteria-tualatin/reports/blog-post.html
+[GitHub Pages](https://edengonzalezz.github.io/cyanobacteria-tualatin/reports/blog-post.html)
 
 
-![Kayaking in the Tualatin River](https://mountain-trail.transforms.svdcdn.com/dev/images/4001__tualatin_river_water_trail_01.jpg?w=785&h=420&auto=compress%2Cformat&fit=crop&dm=1673476739&s=08af7225216396875dec37ab58c3edad)
-*Source: [National Recreation Trail & National Water Trail](https://www.nationalrecreationtrails.com/trails/tualatin-river-water-trail)*
+![Kayaking in the Tualatin River. Source: [National Recreation Trail & National Water Trail](https://www.nationalrecreationtrails.com/trails/tualatin-river-water-trail)](https://mountain-trail.transforms.svdcdn.com/dev/images/4001__tualatin_river_water_trail_01.jpg?w=785&h=420&auto=compress%2Cformat&fit=crop&dm=1673476739&s=08af7225216396875dec37ab58c3edad) 
 
 
 
@@ -34,7 +33,8 @@ cyanobacteria-tualatin
 ├── data/ 
    └── Site_Information.csv   
    └──Water_Quality_Data.csv   
-├── docs/      
+├── docs/    
+├── images/      
 ├── output/    
    └── output.csv
 ├── R/     
@@ -45,6 +45,8 @@ cyanobacteria-tualatin
 ```
 
 The `data` folder contains the two files from the USGS dataset that were crucial for testing if there is a relationship between temperature and cyanobacteria in the Tualatin River. 
+
+The `images` folder contains the two images used in the `blog-post.qmd`. 
 
 The `output` folder contains the cleaned data for this analysis called `output.csv`.  It combines information from both the site and water quality datasets. 
 

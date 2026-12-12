@@ -13,26 +13,34 @@ execute:
 draft: false
 ---
 
+
+![Kayaking in the Tualatin River. Source: [Clean Water Services](https://cleanwaterservices.org/about/a-leader-in-water/)](images/IMG_0724.JPG)
+
+
 # Context and background
 
-![Source: [Fernhill](https://fernhillnts.org/)](https://images.squarespace-cdn.com/content/v1/589e00d1cd0f68b476429ca0/1521835981181-42R01R781GGRYCXR472S/FernhillWetlands16.jpg)
+Algae are ubiquitous, aquatic organisms that are present in nearly every body of water[^1]. Most water bodies contain some mixture of algal taxa (such as diatoms, cyanobacteria, cryptonomads, dinoflagellates, euglenoids, green algae). This mixture is referred to as algal community composition. Because taxa differ substantially in their resource acquisition strategies, community composition constantly fluctuates[^2]. The rapid increase of an algal biomass in a body of water is called an algal bloom. Different taxa and species also create different types of algal blooms. These range from nuisance blooms, which generally pose no direct poisoning but create aesthetic concerns, to harmful algal blooms (HABs) that may produce toxins, deplete water oxygen, which and pose threats to aquatic ecosystems and public health[^3]. 
 
 
-
-Algae are ubiquitous aquatic organisms, present in nearly every water body[^1]. In fact, most bodies of water comtain some mixture of algal taxa (commonly known as diatoms, cyanobacteria, cryptonomads, dinoflagellates, euglenoids, green-algae) and it is referred to as community composition. Because taxa differ substantially in their resource acquisition strategies, community composition is constantly fluctuating[^2]. Different taxa and species also create different types of algal bloom. These range from nuisance blooms, which generally pose no direct poisoning but create aesthetic concerns, to harmful algal blooms (HABs) which produce toxins and pose threats to aquatic ecosystems and public health[^3].
-
-Toxins from harmful cyanobacteria species such as *Microcystis*, *Dolichospermum*, *Planktothrix*, are called cyanotoxins, and pose serious ecological and public health concerns[^4]. Specifically, cyanotoxins cause mortality among aquatic organisms, including endangered species, and can contaminate drinking water supplies [^4]. In Oregon, the Tualatin River Basin's HABs come from cyanobacteria[^5], also known as blue-green algae. The abundance and dominance of cyanobacteria in the Tualatin River Basin can differ between sites, seasons, and years, as different environmental factors create conditions that either encourage or hinder algal growth for based on the species's biological sensitivities.
-
-The Fernhill Wetlands are a natural water treatment system that purifies and cools wastewater in Washington County, Oregon[^6]. After an initial purification process, the system uses ammonia-eating microbes to serve as the nutrient filter, waterfalls to aerate the water, plants to remove more nutrients, and evapotranspiration to cool the water[^7]. Managed by [Clean Water Services](https://cleanwaterservices.org/our-water/treatment-process/forest-grove/) (CWS), the treatment system prioritizes biological remediation at every step. Nevertheless, Oregon's hot summer months make even the most ecologically sound ecosystems succesptible to some algal bloom events. An estimate of 7 million gallons of water flow through the wetlands and into the Tualatin River each day[^8]. Discharges of such magnitude contianing potentially large amounts of cyanobacteria have the ability to reshape the downstream river conditions. 
+Cyanobacteria species such as *Microcystis*, *Dolichospermum*, *Planktothrix* are often responsible for HAB events. These species, among others, release toxic compounds, and pose serious ecological and public health concerns[^4]. Specifically their toxins - also called cyanotoxins - cause mortality among aquatic organisms, including endangered species, and can contaminate drinking water supplies[^4]. In Oregon, the Tualatin River Basin's cyanobacteria blooms are often responsible for algal bloom occurrences[^5]. The abundance and dominance of cyanobacteria in the Tualatin River Basin can differ between sites, seasons, and years, as different environmental factors create conditions that either encourage or hinder algal growth for based on the species' biological sensitivities.
 
 
-Temperature is known to be a major contributor to algal blooms, and consequently, HABs[^9]. Among environmental variables, temperature's affect on algal community composition remains most notable[^10][^11]. Warmer water generally increases algal growth, but whether it specifically favors cyanobacteria over other algae is contested. Some researchers argue cyanobacteria gain a competitive advantage at higher temperatures, while others find their growth optima are not consistently higher than those of other algae[^12][^13]. Thus, it is important to understand the relationship between temperature and cyanobacteria. In the Basin, CWS partners with the U.S. Geological Survey (USGS) to monitor cyanobacteria[^5]. Though not all cyanobacteria release cyanotoxins, all of them release phycocyanin, which makes phycocyanin an effective relative proxy of cyanobacterial presence and abundance. This information may provide insight on harmful algal blooms.
+![Light microscopy images of algal taxa. (a) Cyanobacteria (*Microcystis*); (b) green algae; (c) diatoms; (d) dinoflagellates; (e) euglenoids; (f) cryptonomads. I took these images for my undergraduate senior thesis.](images/algal_taxa_eden_thesis.png)
 
 
-In this analysis, I ask, **Does water temperature affect cyanobacteria abundance and/or dominance in the Tualatin River?**. To investigate this, I estimate the effect of water temperature on cyanobacteria at sites in the Tualatin River, accounting for distance from the wetlands. First, I estimate the effect temperaure has on cyanobacteria abundance, using phycocyanin as a proxy. Then, I use the ratio of phycocynanin to chlorophyll-a, the pigment present in all algal taxa, to measure relative cyanobacterial dominance.  
+Temperature is known to be a major contributor to algal blooms, and consequently, HABs[^9]. Among environmental variables, temperature's effect on algal community composition remains most notable[^10][^11]. Warmer water generally increases algal growth, but whether it specifically favors cyanobacteria over other algae is contested. Some researchers argue cyanobacteria gain a competitive advantage at higher temperatures, while others find their growth optima are not consistently higher than those of other algae[^12][^13]. Thus, it is important to understand the relationship between temperature and cyanobacteria. In the Basin, [Clean Water Services](https://cleanwaterservices.org/our-water/treatment-process/forest-grove/) (CWS) partners with the U.S. Geological Survey ([USGS](https://www.usgs.gov/centers/oregon-water-science-center/science/tualatin-river-basin-water-quality-assessment)) to monitor cyanobacteria[^5]. Though not all cyanobacteria release cyanotoxins, all of them release phycocyanin, which makes phycocyanin an effective relative proxy of cyanobacterial presence and abundance. This information may provide insight on harmful algal blooms.
+
+The influence of temperature on cyanobacteria in the Tualatin River increases in complexity when we consider its unique river flow. Formally sewage lagoons, the Fernhill Wetlands are a natural water treatment system that purifies and cools wastewater that is then discharged into the Tualatin River[^6].  After an initial purification process, the system uses ammonia-eating microbes to serve as the nutrient filter, waterfalls to aerate the water, plants to remove more nutrients, and evapotranspiration to cool the water[^7]. Managed by CWS, the treatment system prioritizes biological remediation at every step. As a result of their efforts, the Fernhill Wetlands serve as a bird and wildlife diversity hub[^6]. Nevertheless, Oregon's hot summer months make even the most ecologically sound ecosystems susceptible to some algal bloom events. An estimate of 7 million gallons of water flow through the wetlands and into the Tualatin River each day[^8]. Fluxes of such magnitude potentially containing remnants of a cyanobacteria bloom can introduce large amounts of cyanobacteria as has the ability to reshape the downstream river conditions. 
+
+
+In this analysis, I ask, **Does water temperature affect cyanobacteria abundance and/or dominance in the Tualatin River?**. To investigate this, I estimate the effect of water temperature on cyanobacteria at sites in the Tualatin River, accounting for distance from the wetlands. First, I estimate the effect temperature has on cyanobacteria abundance, using phycocyanin as a proxy. Then, I use the ratio of phycocyanin to chlorophyll-a, the pigment present in all algal taxa, to measure relative cyanobacterial dominance. Understanding the role of temperature in a system where temperature is no longer solely an artifact of seasonal variation can reveal how restoration projects impact cyanobacteria and overall community composition. Rising temperatures and changing hydrology continue to separate water temperatures from predictable seasonal cycles. Decoupling the effects of temperature from restoration project can identify strategies to effectively suppress recurrent bloom events under ever-changing climate conditions. 
+
+
 
 
 ## Theorized causal relationships
+
+Temperature is the treatment of interest as it is often the most influential environmental variable on the growth of cyanobacteria. Month and distance from the wetlands are the confounders as they affect both water temperature and cyanobacteria so they should be included in the model. Nutrients are also influential on cyanobacteria growth, however, they are not measured independently of algal growth. Though, their influence on cyanobacteria is mediated by temperature, month, and distance from the wetlands. Unfortunately, flow is unmeasured in the dataset but may be a possible confounder. The relationships described in this section can be drawn using a directed acyclic graph (DAG).
 
 ```{mermaid}
 flowchart LR
@@ -60,22 +68,22 @@ temperature([Temperature])
   flow --> cyano
   
 
-  classDef explanatory fill:#F2D7EE,stroke:#A5668B
+  classDef explanatory fill:#D2D7EF,stroke:#A5668B
   classDef response fill:#B8EBD0,stroke:#16A34A
   classDef mediator fill:#F0FAF7,stroke:#F0FAF7
   classDef other fill:#E5FCFF,stroke:#8CC7A1
+  classDef confounder fill:#EEE1EF,stroke:#A5668B
   classDef flow fill:#E5E5E5,stroke:#8CC7A1
   class temperature explanatory
   class cyano response
   class nutrients other
-  class dist other
-  class month other
+  class dist confounder
+  class month confounder
   class DO other
   class pH other
   class flow flow
 ```
 
-Temperature is the treatment of interest as it is often the most influential environmental variable on the growth of cyanobacteria. Month and distance from the wetlands are the confounders as they affect both water temperature and cyanobacteria so they should be included in the model. Nutrients are also influential on cyanobacteria growth, however, they are not measured independently of algal growth. Though, their influence on cyanobacteria is mediated by temperature, month, and distance from the wetlands. Unfortunately, flow is unmeasured in the dataset but may be a possible confounder. 
 
 ## About the Data
 
@@ -98,10 +106,12 @@ sites_df$site_type <- ifelse(sites_df$Site_Number %in% wetland, "wetland", "rive
 sites <- st_as_sf(sites_df, coords = c("Longitude", "Latitude"), crs =4269)
 ```
 
-The data, *Plankton taxonomy and water quality in the Tualatin River Basin to the west of Portland, Oregon, during the summers of 2019-21*, were collected by the USGS to monitor water quality in the Tualatin River Basin.  The data were collected with the purpose to understand how water discharged from the upstream Fernhill Wetlands (natural water treatment wetland) affect algal species and water quality in the Tualatin River. The water quality parameters the dataset records are: chlorophyll-a (ug/L), dissolved oxygen (mg/L), oxygen saturation (%) , pH, phycocyanin (ug/L), specific conductance (uS/cm), turbidity (FNU), and water temperature (ºC). Each row in the dataset represents a value of a singular water quality parameter at a site on a specific date. Although the dataset includes dissolved oxygen, oxygen saturation, and pH, algal activity directly alters these parameters. These measured parameters should be interpreted as a response to cyanobacterial abundance and dominance as opposed to a driver of either.
+The data, *[Plankton taxonomy and water quality in the Tualatin River Basin to the west of Portland, Oregon, during the summers of 2019-21](https://doi.org/10.5066/P9HJ8JH5)*, were collected by the USGS to monitor water quality in the Tualatin River Basin. The data were collected with the purpose to understand how water discharged from the upstream Fernhill Wetlands (natural water treatment wetland) affect algal species and water quality in the Tualatin River. The dataset records the following water quality parameters: chlorophyll-a (ug/L), dissolved oxygen (mg/L), oxygen saturation (%), pH, phycocyanin (ug/L), specific conductance (uS/cm), turbidity (FNU), and water temperature (ºC). Each row in the dataset represents a value of a singular water quality parameter at a site on a specific date. Although the dataset includes dissolved oxygen, oxygen saturation, and pH, algal activity directly alters these parameters. These measured parameters should be interpreted as a response to cyanobacterial abundance and dominance as opposed to a driver of either. Although the data did contain information of algal taxa and species, the data was sparse and generally not necessary to test if there is a relationship between temperature and cyanobacteria.
+
 
 Since site generally influences algal community composition[^14], I mapped the sites colored by site type (i.e. river or wetland) to see the spatial extent of the data.
-```{r, sampling_area_map}
+
+```{r}
 #| fig-cap: "Figure 1: Water sampling locations in the Fernhill wetlands and the Tualatin River."
 # Map the sites 
 tm_basemap("Esri.WorldTopoMap") +
@@ -116,7 +126,15 @@ tm_compass(position = c("right", "top")) +
 tm_credits("Source: USGS", position = tm_pos_out("center", "bottom")) + 
 tm_layout(frame.lwd = 0.4)
 ```
-The dataset measures water quality parameters at 32 sites: there are 24 wetland sites and 8 river sites. From this map, it is clear that river sites have greater spatial variation than wetland sites.  
+
+From this map, it is clear that river sites have greater spatial variation than wetland sites. We can see that all wetland sites are located in the Northwest of the map, while the river sites vary spatially along the Tualatin River. Additionally, the river sites are not equidistant from one another.
+```{r}
+cat("There are ", length(sites$Site_Number), "total sites.", "\n")
+cat("There are ", sum(sites$site_type == "wetland"), " wetland sites.", "\n")
+cat("There are ", sum(sites$site_type != "wetland"), " river sites.")
+```
+
+The dataset measures water quality parameters at 32 sites, with 75% of them being wetland locations and only 25% being river locations. The researchers prioritized collecting samples from the wetland. A possible reason for this distribution of water sampling locations is that wetlands have higher algal activity relative to running water. Additionally, consistently sampling multiple locations that are many km away is labor-intensive. 
 
 
 **Data citation:** Poor, E.K., and Carpenter, K., 2024, Plankton taxonomy and water quality in the Tualatin River Basin to the west of Portland, Oregon, during the summers of 2018-21: U.S. Geological Survey data release, https://doi.org/10.5066/P9HJ8JH5.
@@ -127,10 +145,9 @@ The dataset measures water quality parameters at 32 sites: there are 24 wetland 
 The original data had a single row per parameter which caused the same site and date to be repeated multiple times. I grouped the water quality data by site number, date, and parameter and calculated the mean of the parameter values. I then pivoted wider to create columns for water temperature, phycocyanin, and chlorophyll-a. After this step, I added a `ratio` column (phycocyanin ÷ chlorophyll-a) to measure cyanobacteria dominance. I created another column called site_type to distinguish between wetland and river sites.  
 
 
-The water quality dataset did not include each site's distance from the wetland, so I calculated it from the site's coordinates. I converted the site information dataset into a simple feature (sf) object and calculated each river site's cumulative distance (km) downstream from the USGS_453021123051800 wetland site. The full calculations can be found on [GitHub](https://github.com/edengonzalezz/cyanobacteria-tualatin/tree/aa27fa21eeac0f93e49697ccd857978e88db1aaf/R). Although this approach ignores the river's meanders, it provides a reasonable relative measure of the site's distance from the wetland. 
+The water quality dataset did not include each site's distance from the wetland, so I calculated using the site's coordinates. I converted the site information dataset into a simple feature (`sf`) object and calculated each river site's cumulative distance in kilometers downstream from the USGS_453021123051800 wetland site. The full calculations can be found on [GitHub](https://github.com/edengonzalezz/cyanobacteria-tualatin/tree/aa27fa21eeac0f93e49697ccd857978e88db1aaf/R). Although this approach ignores the river's meanders, it provides a reasonable relative measure of the site's distance from the wetland. 
 
 Since the question is about the relationship between temperature at the river sites, I only kept river sites. 
-
 
 ```{r}
 # Load river data
@@ -143,7 +160,6 @@ river <- read_csv("output/output.csv") |>
 # Color palette for months
 months_color <- c("5" = "aquamarine3", "6" = "cornflowerblue", 
                   "7" = "darkmagenta", "8" = "deeppink2")
-
 # Relabel months
 month_names <- c("5" = "May", "6" = "June", "7" = "July", "8" = "August")
 ```
@@ -153,6 +169,16 @@ The river data contains 44 observations from 8 sites along the Tualatin River Ba
 # Exploratory data analysis
 
 ## Response Variables
+
+I have two response variables for this analysis: 
+
+* Phycocyanin (`phyco`)
+    * Estimate of cyanobacteria abundance 
+
+* Phycocyanin/chlorophyll-a  (`ratio`)
+    * Estimate of cyanobacterial dominance
+
+I plotted the response variables to visualize their distributions. 
 
 ```{r}
 #| fig-cap:
@@ -245,14 +271,19 @@ ggplot(river, aes(x = log(ratio))) +
         title = "Distribution of Log-transformed Cyanobacteria Ratio")
 ```
 
+```{r}
+cat("There are", nrow(river), "water quality observations.")
+```
+
 After applying the log-transfomation to the response variables, the data still do not look perfectly bell shaped. However, with only 44 observations, this is not unexpected. More importantly, the assumptions of linear regression require the residuals to be normally distributed.  I will check the residuals after fitting the model. I will continue the analysis with the log-transformed response variables.
 
 ## Temperature and distance
 
+As mentioned previously, the Fernhill wetlands cool the river. I plotted both continuous variables to best visualize the relationships simultaneously.
 
 ```{r}
 #| fig-cap:
-#|  - "Figure 4a: Phycocyanin decreases with temperature. The spread of the data increases as temeratures are above 20ºC, Warmer temperatures are futher from the wetland."
+#|  - "Figure 4a: Phycocyanin decreases with temperature. The spread of the data increases as temeratures are above 20 ºC. Warmer temperatures are futher from the wetland."
 #|  - "Figure 4b: The cyanobacteria ratio decreases with temperature, unlike the phycocyanin, the spread is constant and modest."
 # Visualize the relationship between the response and explanatory variables
 
@@ -272,12 +303,12 @@ ggplot(river, aes(x = temp, y = log(ratio), color = distance)) +
          title = "Temperature vs  Cyanobacteria Ratio and Distance from Wetlands") 
 ```
 
-In general, as temperature increses both response variables decrease. However, the relationship between temperature and phycocyanin is not as clear as the relationship between temperature and the ratio. It also appears that the sites futhter than those closer to the sites are warmer. This is a reasonable result as the Fernhill Wetlands cool the water that passes through its system. As the water travels downstream, water temperature is likely to increase. The wetlands are also a source of cyanobacteria[^15], so it is reasonable to expect that sites closer to the wetlands have higher phycocyanin values.
+In general, as temperature increases both response variables decrease. However, the relationship between temperature and phycocyanin is not as clear as the relationship between temperature and the ratio. It also appears that the sites further from the wetland are warmer. This is a reasonable result as the Fernhill Wetlands cool the water that passes through its system. As the water travels downstream, water temperature is likely to increase. The wetlands are also a source of cyanobacteria[^15], so it is also reasonable to see that sites closer to the wetlands have higher phycocyanin values, despite the lower temperatures. 
 
-Additionally, as temperatures exceed 20ºC and distance exeeds 30 km, there is more variation in the possible values of phycocyanin. For the ratio, the measure of cyanobacterial dominance, this is not the case, there is a clear, negative relationship between temperature, distance, and cyanobacterial dominance. 
+Additionally, as temperatures exceed 20ºC and distance exceeds 30 km, there is more variation in the possible values of phycocyanin. For the ratio, the measure of cyanobacterial dominance, this is not the case, there is a clear, negative relationship between temperature, distance, and cyanobacterial dominance. 
 
 
-
+The previous plot made the relationship appear almost exact. I plotted the continuous predictors to see how correlated the variables are.  
 ```{r}
 #| fig-cap:
 #|   - "Figure 5: Temperature increases with distance of the wetland."
@@ -286,13 +317,15 @@ ggplot(river, aes(distance, temp)) +
     labs(x = "Distance from wetland (km)", 
          y = "Temperature (ºC)", 
          title = "Distance from Wetlands vs Temperature")
-
-cor(river$temp, river$distance)
+# Correlation 
+cat("Correlation coefficient of temperature and distance:", round(cor(river$temp, river$distance), 2))
 ```
 
-As expected, temperature is correlated with distance from the wetland. This means that there is less independent variation in temperature and will lead to collinearilty in the model. However, since distance is a clear confounder, it must be included in the model. 
+As expected, temperature is correlated with distance from the wetland. The variables have a correlation coefficient of 0.73, meaning they have a strong, positive, linear relationship.  However, since distance is a clear confounder, it must be included in the model. 
 
 
+
+The relationship between temperature and ratio appears much more "Well-behaved." There is a much clearer negative relationship between the variables. Since the ratio depends on the values of chlorophyll, I plotted chlorophyll as we did with phycocyanin and ratio.
 ```{r}
 #| fig-cap:
 #|  - "Figure 6: Chlorophyll-a inreases with temperature and distance from wetland. Unlike the ratio response variable, the values appear curved. The relationship may be non-linear. "
@@ -304,10 +337,12 @@ ggplot(river, aes(temp, log(chl), color = distance))+
          color = "Distance (km)",
          title = "Temperature vs Log-transformed Chlorophyll and Distance from Wetlands")
 ```
-Total chlorophyll-a, which is the pigment that is present in all algal taxa, increases with temperature and distance from the wetland. This is an interesting as it suggests that other algae grow faster than cyanobacteria as water temperatures increase. This is contrary to common beleif that cyanobacteria thrive at higher temperatures. 
+Total chlorophyll-a, which is the pigment that is present in all algal taxa, increases with temperature and distance from the wetland. This is an interesting as it suggests that other algae grow faster than cyanobacteria as water temperatures increase. This is contrary to common belief that cyanobacteria thrive at higher temperatures. 
 
 
 ## Months 
+
+Since given temperatures in May are intuitively much different than temperatures in July, I explored if the data agreed with this inkling.
 ```{r}
 #| fig-cap:
 #|  - "Figure 7a: All months show a negative relationship between temperature and phycocyanin. There is more variability among the data in July. June has the highest phycocyanin values. July has the highest temperatures."
@@ -315,7 +350,7 @@ Total chlorophyll-a, which is the pigment that is present in all algal taxa, inc
 # Visualize the relationship between the response and explanatory variables
 # Add month variable, a proxy for season 
  
-
+# Phycocyanin
 ggplot(river, aes(x = temp, y = log(phyco), color = distance)) +
     geom_point() +
     facet_wrap(~month, labeller = as_labeller(month_names)) +
@@ -324,7 +359,7 @@ ggplot(river, aes(x = temp, y = log(phyco), color = distance)) +
          y = "log(Phycocyanin) ", 
          color = "Distance (km)",
          title = "Temperature vs Phycocyanin by Month") 
-
+# Ratio
 ggplot(river, aes(x = temp, y = log(ratio), color = distance)) +
     geom_point() +
     facet_wrap(~month, labeller = as_labeller(month_names)) +
@@ -338,9 +373,10 @@ ggplot(river, aes(x = temp, y = log(ratio), color = distance)) +
 
 All months show the same general relationship between temperature and the response variables. For both phycocyanin and cyanobacteria ratio, there is a negative relationship between temperature and the response variables in every month. Within each month the warmest temperatures are the sites furthest from the wetland. This means that month does not necessarily explain variation in the data. 
 
-Looking a bit closer, May is particularly interesting. The sites measured during May still span the range of distances from the wetland but the water does not reach high temepratures as other months nor do the response variables strongly decrease. If distance soley frove the negative relationships we have observing thus far, May should show the same negatice relatipnship as the other months. This may suggest that temperature influences the response variables. However, with only 8 observations, this is not a strong conclusion. 
+Looking a bit closer, May is particularly interesting. The sites measured during May still span the range of distances from the wetland, but the water does not reach high temperatures as other months nor do the response variables strongly decrease. If distance solely drove the negative relationships we have observing thus far, May should show the same negative relationship as the other months. This may suggest that temperature influences the response variables. However, with only 8 observations, this is not a strong conclusion. 
 
 
+### Months and sites 
 
 ```{r} 
 #| fig-cap:
@@ -348,7 +384,7 @@ Looking a bit closer, May is particularly interesting. The sites measured during
 #|  - "Figure 8b: Cyanobacteria ratio vs temperature at each site, by month."
 ggplot(river, aes(x = temp, y = log(phyco), color = as.factor(month))) +
     geom_point() +
-    facet_wrap(~Site_Number) +
+    facet_wrap(~Site_Number, nrow = 4, ncol = 2, ) +
     scale_color_manual(values = months_color, labels = month_names) + 
     labs(x = "Temperature (ºC)", 
          y = "log(Phycocyanin) ", 
@@ -358,39 +394,48 @@ ggplot(river, aes(x = temp, y = log(phyco), color = as.factor(month))) +
 ggplot(river, aes(x = temp, y = log(ratio), color = as.factor(month))) +
     geom_point() +
     scale_color_manual(values = months_color, labels = month_names) +
-    facet_wrap(~Site_Number) +
+    facet_wrap(~Site_Number, nrow = 4, ncol = 2,) +
     labs(x = "Temperature (ºC)", 
          y = "log(Phycocyanin/Chlorophyll) ", 
          color = "Month",
          title = "Temperature vs Cyanobacteria Ratio by Site") 
-
-
 ```
-At sites farther from the wetlands, the negative realtionship that we have been observing depends mainly on a cooler sample in May. May is a transitional period in Oregon that feels noticeably different than the following summer months[^16]. As the snow begins to melt, temepratues are cooler, water flow is higher, and light levels are lower. Thus, month is included as a proxy for seasonal variation. Excluding may artifically inflate the effect of temperature on cyanobacteria abundance and dominance. Though, this may yield a more conservative estimate of the effect of temperature on cyanobacteria. 
+At sites farther from the wetlands, the negative relationship that we have been observing depends mainly on a cooler sample in May. May is a transitional period in Oregon that feels noticeably different than the following summer months[^16]. As the snow begins to melt, temperatures are cooler, water flow is higher, and light levels are lower. Thus, month is included as a proxy for seasonal variation. Excluding month may artificially inflate the effect of temperature on cyanobacteria abundance and dominance. Though, this may yield a more conservative estimate of the effect of temperature on cyanobacteria. 
 
-Based on the graphs, distance from the wetland should be included in the models. Temperature increases with distances downstream (Figure 5). Within each month, these low ratio observations also come from sites farthest froom the wetland (Figure 7b). Month should also be included in the models. Each month covers a different range of temperaures, and a the downstream sites much of the negative relationship depends on the observations from the cooler month of May (Figure 8).
+Based on this exploratory analysis, the model will include the variables we expected to include when we drew the DAG. The key difference between then and now is that I know the limitations of each variable. `temp` is highly correlated with `distance` from wetland (Figure 5). Since they share similar trends, this means that the individual regression coefficients unstable. The output must be taken with caution. In the case of the `month`, low ratio observations also come from sites farthest from the wetland (Figure 7b). Also, each month covers a different range of temperatures and much of the negative relationship depends on the observations from the cooler month of May (Figure 8) which is helpful for interpreting out model estimates.
 
 
-# Statistical Model
+# Statistical Models
 
 I fit two multiple linear regressions for each response variable where temperature is my variable of interest and with distance and month as confounders: 
 
-$\log(\text{cyanobacteria biomass}) = \beta_0 + \beta_1 \text{Temperature} + \beta_2\text{Distance} + \beta_3\text{June} + \beta_4\text{July} + \beta_5\text{August} + \epsilon$ 
-
-$\log(\text{cyanobacteria dominance}) = \beta_0 + \beta_1 \text{Temperature} + \beta_2\text{Distance} + \beta_3\text{June} + \beta_4\text{July} + \beta_5\text{August} + \epsilon$
-
-$\epsilon \sim N(0, \sigma^2)$
 
 
-Because the response variables are log-transformed, a one unit change in a predictor vairable multiples the response by $e^{\beta}$ which is a percent change of $100 \times (e^{\beta} - 1)$. $\beta_1$ is the percent change in the response variables (cyanobacteria abundance or dominace) per 1 ºC, holding distance and month constant.
-$\beta_2$ is the percent change in the response per 1 km increase in distance from the wetlands, holding temperature and month constant. Since May is the reference month both models, the remaining betas,  $\beta_3$,  $\beta_4$,  $\beta_5$ are the percent change in the response variables for each month compared to May, holding temperature and distance constant. 
 
+$$
+\begin{aligned}
+\log(\text{cyano abundance}) &= \beta_0 + \beta_1 \text{Temperature} +  \beta_2\text{Distance} + \\ 
+                             & \space \beta_3\text{June} + \beta_4\text{July} + \beta_5\text{August} + \epsilon, \\
+&  \epsilon \sim N(0, \sigma)
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+\log(\text{cyano dominance}) &= \beta_0 + \beta_1 \text{Temperature} + \beta_2\text{Distance} +  \\ 
+& \beta_3\text{June} + \beta_4\text{July} + \beta_5\text{August} + \epsilon, \\
+& \epsilon \sim N(0, \sigma)
+\end{aligned}
+$$
 
 
 ```{r}
 phyco_lm <- lm(log(phyco) ~ temp + distance + month, data = river)
 ratio_lm <- lm(log(ratio) ~ temp + distance + month, data = river)
 ```
+
+
+Because the response variables are log-transformed, a one unit change in a predictor vairable multiples the response by $e^{\beta}$ which is a percent change of $100 \times (e^{\beta} - 1)$. $\beta_1$ is the percent change in the response variables (cyanobacteria abundance or dominace) per 1 ºC, holding distance and month constant. $\beta_2$ is the percent change in the response per 1 km increase in distance from the wetlands, holding temperature and month constant. Since May is the reference month both models, the remaining betas, $\beta_3$,  $\beta_4$,  $\beta_5$ are the percent change in the response variables for each month compared to May, holding temperature and distance constant. 
 
 
 ```{r}
@@ -402,7 +447,10 @@ plot(ratio_lm, which = 1:2)
 par(mfrow = c(1, 1))
 ```
 
-The residual vs fitted plots (right) check the assumption of linearity and homoscedasticity. The Q-Q plots (left) check if the data are normally distributed. This was necessary seeing as Figure 4a suggests increasing variance in phycocyanin as temperature increases. The plots suggests that the cyanobacteria ratio model meats the assumptions of linearity and homoscedasticity reasonably well. The phycocyanin model fits these assumptions less well, as the residuals show a slight curve and an uneven spread in the residuals. The estimates gained from the phycocyanin model are likely still informative but should be interpreted with cuation. 
+The residual vs fitted plots (right) check the assumption of linearity and homoscedasticity. The Q-Q plots (left) check if the data are normally distributed. This was necessary seeing as Figure 4a suggests increasing variance in phycocyanin as temperature increases. The plots suggests that the cyanobacteria ratio model meats the assumptions of linearity and homoscedasticity reasonably well. The phycocyanin model fits these assumptions less well, as the residuals show a slight curve and an uneven spread in the residuals. The estimates gained from the phycocyanin model are likely still informative but should be interpreted with caution 
+
+
+I used linear regression because both response variables are continuous and after the log-transforming them to correct for the right skew. The residuals showed that the model reasonably met the model's assumptions of linearity, homoscedasticity, and normality. Though there are limitations in this analysis.
 
 
 ## Potential limitations
@@ -410,9 +458,9 @@ The residual vs fitted plots (right) check the assumption of linearity and homos
 Working with real environmental datasets poses limitations. 
 
 - **Sample size:** Although the water quality dataset contains 316 observations, only 44 observations are from river sites. This small sample size limits the statistical power of the dataset. 
-- **Repeated sampling:** The 44 observations of the river come from 8 sites that are sampled repeatedly over 3 years. This means that the observations are not independent of one another which causes causing standard errors to be too small. 
+- **Repeated sampling:** The 44 observations of the river come from 8 sites that are sampled repeatedly over 3 years. This means that the observations are not independent of one another which causes standard errors to be too small. 
 - **Overlaps in predictors:** Temperature and distance are correlated which means it can cause collinearity in the model. This can make it difficult to estimate the individual effect of either temperature or distance on the response variables. However, as seen with the DAG, distance is a confounder and must be included in the model. 
-- **Unmeasured variables:** The growth of algal taxa are influenced by a multitude of environmental variables such as nutrients and light availability. In the Tualatin River Basin specifically, algal growth is influenced by water flow. All of which influence algal growth and temperature. Unfortunately none of these variables are measured in the dataset.
+- **Unmeasured variables:** The growth of algal taxa is influenced by a multitude of environmental variables such as nutrients and light availability. In the Tualatin River Basin specifically, algal growth is influenced by water flow. All of which influence algal growth and temperature. Unfortunately none of these variables are measured in the dataset.
 - **Distance calculation:** Distance was calculated using the straight line distance between the points. This largely ignores the Tualatin River's meanders.  
 
 
@@ -431,7 +479,7 @@ $H_A:$ Temperature has an effect on phycocyanin in the Tualatin River Basin, hol
 
 **Dominance**
 
-$H_0$: Temperature has no effect on the phycocyanin:chlorophll-a ratio in the Tualatin River Basin, holding distance and month constant ($\beta_1 = 0$)
+$H_0$: Temperature has no effect on the phycocyanin:chlorophyll-a ratio in the Tualatin River Basin, holding distance and month constant ($\beta_1 = 0$)
 
 $H_0$: Temperature has an effect on the ratio in the Tualatin River Basin, holding distance and month constant ($\beta_1 \neq 0$)
 
@@ -494,7 +542,7 @@ ggplot(river, aes(temp, log(ratio), color = as.factor(month))) +
 
 ## Model estimates
 
-The right-skewed response variables were modeled on the log scale which helps the values adhere to the model assumptions but it makes the coefficients difficult to interpret. A change of 0.035 in log(phycocyanin) is hard to grasp. To makes the results of this analysis, I converted each coefficient and the bounds of the 95% confidence interval to a percent change using  $100 \times (e^{\beta} - 1)$. A consequence of undoing the log-transformation is that the intervals are no longer symmetric around the estimate like we are accustomed to seeing. Now increases can exceed 100% while decreases never fall below -100%.
+The right-skewed response variables were modeled on the log scale which helps the values adhere to the model assumptions, but it makes the coefficients difficult to interpret. A change of 0.035 in log(phycocyanin) is hard to grasp. To makes the results of this analysis, I converted each coefficient and the bounds of the 95% confidence interval to a percent change using $100 \times (e^{\beta} - 1)$. A consequence of undoing the log-transformation is that the intervals are no longer symmetric around the estimate like we are accustomed to seeing. Now increases can exceed 100% while decreases never fall below -100%.
 
 If interested, the table containing the log scale coefficients are below. 
 <details>
@@ -512,7 +560,7 @@ coef_table(ratio_lm)
 
 </details>
 
-### Regresstion Interpretation: Cyanobacteria abundance
+### Regression Interpretation: Cyanobacteria abundance
 
 
 **Table 1: Phycocyanin model (percent change)**
@@ -529,10 +577,11 @@ percent_table(phyco_lm)
 
 *June, July, August*
 
-- `month6`: Holding temperature and distance constant, phycocyanin in June is 28.39% lower than in May (95% CI: -71.38% to 79.17%). The p-value is 0.47 which means that June is not singificantly different from May. 
+- `month6`: Holding temperature and distance constant, phycocyanin in June is 28.39% lower than in May (95% CI: -71.38% to 79.17%). The p-value is 0.47 which means that June is not significantly different from May. 
 - `month7`: Holding temperature and distance constant, phycocyanin in July is 64.86% lower than in May (95% CI: -85.69% to -14.33%, p = 0.023). 
 - `month8`: Holding temperature and distance constant, phycocyanin in August is 67.33% lower than in May (95% CI: -84.54% to -30.945%, p = 0.004).
-### Regresstion Interpretation: Cyanobacteria dominance
+
+### Regression Interpretation: Cyanobacteria dominance
 
 **Table 2: Cyanobacterial ratio model (percent change)**
 ```{r}
@@ -553,20 +602,43 @@ percent_table(ratio_lm)
 - `month8`: Holding temperature and distance constant, phycocyanin in August is 34.81% greater than in May (95% CI: -23.64% to -137.992%, p = 0.294).
 
 
-The interecepts represents the predicted log(response variable) for a May sample at 0 km from the wetland and at ºC. Since no observation had temperatures that low, the intercept was not interpreted further. 
+The intercepts represent the predicted log(response variable) for a May sample at 0 km from the wetland and at ºC. Since no observation had temperatures that low, the intercept was not interpreted further. 
 
  
+## Robustness check
+
+Although I do believe that the assumptions for linearity were reasonably met by the data making values as correct as possible, seeing the heteroscedasticity made me want to explore all possible avenues. I conducted a robustness check below to tests whether the increasing variance affected my conclusions I compared these results to a Gamma Generalized Linear Model. 
+
+
+```{r}
+# Gamms GLMs
+phyco_gamma <- glm(phyco ~ temp + distance + month, family = Gamma(link = "log"), data = river)
+
+ratio_gamma <- glm(ratio ~ temp + distance + month, family = Gamma(link = "log"), data = river)
+```
+
+Gamma models fit positive right skewed data that allows variance to increase with the mean. As there are log-transformations going on under the hood, the same percent change interpretations follow for these models. 
+
+```{r}
+# Coefficient tables in percent change per 1 ºC, as the ones for the LMs
+percent_table(phyco_gamma)
+percent_table(ratio_gamma)
+```
+
+The results were consistent with the linear models. As before, temperature was strongly associated with lower cyanobacterial dominance (-18.5% per ºC, 95% CI: -27.17% to -9.3%, p-value = 0.001). Temperature's effect on abundance remained unclear (7.2% per ºC, 95% CI: -4.6% to 20.2%, p-value = 0.296). This suggests that the previous conclusions were not driven by the model's assumptions. 
+
 
 # Discussion & Conclusion
 
-Blooms like it hot[^17] has come to shape how scientists and the public percieve cyanobacteria in the warming world. As water temperatures rise, cyanobacteria are expected to take over. However, in the Tualatin River Basin, this pattern hider to find that I initally expected. 
+Blooms like it hot[^17] has come to shape how scientists and the public perceive cyanobacteria in the warming world. As water temperatures rise, cyanobacteria are expected to increase in frequency and intensity. In the Tualatin River Basin, however, this pattern hider to find that I initially expected. 
 
-After accounting for distance from the Fernhill wetlands and month, temperature had no clear effect on cyanobacterial abundance. Each 1 ºC increase corresponded to a 3.6% change in phycocyanin, with a wide  95% confidence interval (−8.9% to 17.7%) that suggests that temperature can easily be associated with increases or decreases in cyanobacterial abundance. In the case of cyanobacterial dominance, the relationship between temperature and the ratio of phycocyanin to chlorophyll-a was much clearer and surprising. Each 1 ºC increase corresponded to a 20% decrease in the ratio (95% CI: −27% to −12%). Cyanobacteria remained relatively constant while total chlorophyll increased rapidly. This suggests that the other algae taxa responded to warmer water much faster and decreased the proportion of cyanobacteria in the river's community composition.
+After accounting for month and the distance from the Fernhill wetlands, temperature had no clear effect on cyanobacterial abundance. Each 1 ºC increase corresponded to a 3.6% change in phycocyanin, with a wide 95% confidence interval (−8.9% to 17.7%) that suggests that temperature can just likely be associated with increases or decreases in cyanobacterial abundance. In the case of cyanobacterial dominance, the relationship between temperature and the ratio of phycocyanin to chlorophyll-a was much clearer and surprising. Each 1 ºC increase corresponded to a 20% decrease in the ratio (95% CI: −27% to −12%). Cyanobacteria remained relatively constant while total chlorophyll-a increased rapidly. This suggests that the other algal taxa responded to warmer water much faster than cyanobacteria and consequently decreased its proportion in the river's relative algal community composition.
 
-Though interesting, there are some key details about cyanobacteria's biological properties to keep in mind. Cyanobacteria are often thought to gain their competitive edge at higher temperatures[^18]. The data hint at this as once temperatures hit above 20 ºC, phycocyanin becomes noticeably more variable (Figure 4a). In this graph, samples above that 20 ºC threshold appear to contradict the negative relationship that appeared before. Linear models treat every degree the same and cannot capture a threshold such as this. Nevertheless, the rapidly increasing chlorophyll-a values kept cyanobacteria from growing. 
+Though interesting, there are some key details about cyanobacteria's biological properties to keep in mind. Cyanobacteria are often thought to gain their competitive edge at higher temperatures[^18]. The data hint at this, as once temperatures hit above 20 ºC, phycocyanin increases and becomes noticeably more variable (Figure 4a). In that figure, samples above that 20 ºC threshold appear to contradict the negative relationship that appeared before. Linear models treat every degree the same and cannot capture such a threshold. Nevertheless, the rapidly increasing chlorophyll-a values kept cyanobacteria from growing. 
 
 
-The results are encouraging for the Fernhill Wetlands. The wetlands release cool water into the Tualatin river, and the river sites closest to the never warmed bast about 19 ºC which is below the range where cyanobacteria have competitive advantages. Although this analysis in it of itself cannot say that the wetlands present blooms, but it appears that the cooling water hinders their growth to some extent. Several next steps could sharpen the analysis. Implemeting a mixed effects model could help account for the repeated sampling, and flow data would address the largest unmeasured confounder. Additionally looking at the USGS plankton taxonmy data could confirm that the algae that are thriving in the further warmer environments are non-toxic. Blooms do like it hot, but in the Tualatin River Basin, there is competition for these warm waters. 
+The results are encouraging for the Fernhill Wetlands. The wetlands release cool water into the Tualatin river, and the river sites closest to the never warmed past about 19 ºC, which is below the range where cyanobacteria have competitive advantages. Although this analysis in it of itself cannot say that the wetlands prevent blooms, it appears that the cooling water hinders their growth to some extent. Several next steps could sharpen the analysis. Implementing a mixed effects model could help account for the repeated sampling. Adding flow data for each date would address the largest unmeasured confounder. Additionally, looking at the USGS plankton taxonomy data could confirm that the algae that are thriving in the further warmer environments are non-toxic. Blooms do like it hot, but in the Tualatin River Basin, there is competition for these warm waters. 
+
 
 
 
@@ -577,7 +649,7 @@ The results are encouraging for the Fernhill Wetlands. The wetlands release cool
 [^3]: US EPA, OW. Learn about Harmful Algae, Cyanobacteria and Cyanotoxins. Overviews and Factsheets. 6 June 2018, https://www.epa.gov/habs/learn-about-harmful-algae-cyanobacteria-and-cyanotoxins.
 [^4]: U.S. Geological Survey. Harmful Algal Blooms and Drinking Water in Oregon. 20 Nov. 2025, https://www.usgs.gov/centers/oregon-water-science-center/science/harmful-algal-blooms-and-drinking-water-oregon.
 [^5]: Tualatin Riverkeepers. Cyanobacteria and the Tualatin River - What to Know. https://tualatinriverkeepers.org/about-us/news-updates/cyanobacteria-and-the-tualatin-river-what-to-know. Accessed 26 Nov. 2026.
-[^6]: Tree for All Patners. “Fernhill Case Study.” Tree for All, https://www.jointreeforall.org/fernhill. Accessed 9 Dec. 2026.
+[^6]: Tree for All Partners. “Fernhill Case Study.” Tree for All, https://www.jointreeforall.org/fernhill. Accessed 9 Dec. 2026.
 [^7]: “Treatment System.” Fernhill, https://fernhillnts.org/watertreatment. Accessed 9 Dec. 2026.
 [^8]: Forest Grove Water Resource Recovery Facility - Clean Water Services. https://cleanwaterservices.org/our-water/treatment-process/forest-grove/. Accessed 9 Dec. 2026.
 [^9]: US EPA. Climate Change and Freshwater Harmful Algal Blooms. Overviews and Factsheets. 5 Sept. 2013, https://www.epa.gov/habs/climate-change-and-freshwater-harmful-algal-blooms.
@@ -588,5 +660,6 @@ The results are encouraging for the Fernhill Wetlands. The wetlands release cool
 [^14]: de Souza, Yasmin Rodrigues, et al. “Determinants of Cyanobacteria and Algae Diversity in Natural Freshwater Micro‐Ecosystems.” Environmental Microbiology, vol. 27, no. 8, Aug. 2025, p. e70157. PubMed Central, https://doi.org/10.1111/1462-2920.70157.
 [^15]: U.S. Geological Survey. Fernhill Natural Treatment Wetlands: https://www.usgs.gov/centers/oregon-water-science-center/science/fernhill-natural-treatment-wetlands&ved=2ahUKEwj8mtG748qYAxUvAYAAHYSGM7MQFnoECCEQAQ&usg=AOvVaw2PosMMYX94rR76sD_QgchE
 [^16]: “Oregon Weather by Season: Climate Guide by Region & City.” Oregon Information, 23 Oct. 2026, https://oregoninformation.com/blog/oregon-weather-seasons/.
-[^17]: Paerl, Hans W., and Jef Huisman. "Blooms Like It Hot." *Science*, vol. 320, no. 5872, Apr. 2008, pp. 57–58, https://doi.org/10.1126/science.1155398.
+[^17]: Paerl, Hans W., and Jef Huisman. "Blooms Like It Hot." Science, vol. 320, no. 5872, Apr. 2008, pp. 57–58, https://doi.org/10.1126/science.1155398.
 [^18]: Berg, Mine, and Martha Sutula. Factors Affecting Growth of Cyanobacteria.
+
