@@ -14,7 +14,7 @@ draft: false
 ---
 
 
-![Kayaking in the Tualatin River. Source: [Clean Water Services](https://cleanwaterservices.org/about/a-leader-in-water/)](images/IMG_0724.JPG)
+![Kayaking in the Tualatin River. Source: [Clean Water Services](https://cleanwaterservices.org/about/a-leader-in-water/)](../images/IMG_0724.JPG)
 
 
 # Context and background
@@ -25,7 +25,7 @@ Algae are ubiquitous, aquatic organisms that are present in nearly every body of
 Cyanobacteria species such as *Microcystis*, *Dolichospermum*, *Planktothrix* are often responsible for HAB events. These species, among others, release toxic compounds, and pose serious ecological and public health concerns[^4]. Specifically their toxins - also called cyanotoxins - cause mortality among aquatic organisms, including endangered species, and can contaminate drinking water supplies[^4]. In Oregon, the Tualatin River Basin's cyanobacteria blooms are often responsible for algal bloom occurrences[^5]. The abundance and dominance of cyanobacteria in the Tualatin River Basin can differ between sites, seasons, and years, as different environmental factors create conditions that either encourage or hinder algal growth for based on the species' biological sensitivities.
 
 
-![Light microscopy images of algal taxa. (a) Cyanobacteria (*Microcystis*); (b) green algae; (c) diatoms; (d) dinoflagellates; (e) euglenoids; (f) cryptonomads. I took these images for my undergraduate senior thesis.](images/algal_taxa_eden_thesis.png)
+![Light microscopy images of algal taxa. (a) Cyanobacteria (*Microcystis*); (b) green algae; (c) diatoms; (d) dinoflagellates; (e) euglenoids; (f) cryptonomads. I took these images for my undergraduate senior thesis.](../images/algal_taxa_eden_thesis.png)
 
 
 Temperature is known to be a major contributor to algal blooms, and consequently, HABs[^9]. Among environmental variables, temperature's effect on algal community composition remains most notable[^10][^11]. Warmer water generally increases algal growth, but whether it specifically favors cyanobacteria over other algae is contested. Some researchers argue cyanobacteria gain a competitive advantage at higher temperatures, while others find their growth optima are not consistently higher than those of other algae[^12][^13]. Thus, it is important to understand the relationship between temperature and cyanobacteria. In the Basin, [Clean Water Services](https://cleanwaterservices.org/our-water/treatment-process/forest-grove/) (CWS) partners with the U.S. Geological Survey ([USGS](https://www.usgs.gov/centers/oregon-water-science-center/science/tualatin-river-basin-water-quality-assessment)) to monitor cyanobacteria[^5]. Though not all cyanobacteria release cyanotoxins, all of them release phycocyanin, which makes phycocyanin an effective relative proxy of cyanobacterial presence and abundance. This information may provide insight on harmful algal blooms.
